@@ -44,7 +44,11 @@
     "fecha": "2026-12-12"
    },
    "fecha": null,
-   "facebook": null
+   "facebook": {
+    "id": "465435402",
+    "via": "metricool",
+    "fecha": "2026-12-12"
+   }
   },
   {
    "n": 3,
@@ -55,7 +59,10 @@
    "leyenda": "Estás desempañando el coche al revés. 🚗💨\nTu aliento y la ropa mojada llenan el coche de vapor: al tocar el cristal helado baja de su punto de rocío y se convierte en gotas diminutas. Frotar con la mano solo lo emborrona y la recirculación vuelve a meter la misma humedad.\nEl truco es secar el aire: aire acondicionado (también en invierno) + calor al parabrisas + sin recircular. Y no arranques hasta que veas bien.\nFuentes: RACE (race.es), Motor Mapfre, Carglass, AAA.\n\n#fyp #coches #invierno #trucos",
    "estado": "pendiente",
    "youtube": null,
-   "instagram": null,
+   "instagram": {
+    "id": "(publicado; id no devuelto por tiempo de espera)",
+    "fecha": "2026-12-12"
+   },
    "tiktok": null,
    "fecha": null,
    "facebook": null
@@ -1351,7 +1358,11 @@
     "fecha": "2026-12-12"
    },
    "instagram": "omitido: episodio largo",
-   "tiktok": null,
+   "tiktok": {
+    "id": "465434778",
+    "via": "metricool",
+    "fecha": "2026-12-12"
+   },
    "facebook": {
     "id": "465308774",
     "via": "metricool",
