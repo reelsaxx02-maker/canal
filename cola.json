@@ -1415,7 +1415,8 @@
    "youtube": {
     "id": "Fb1UcS_N2NM",
     "estado": "publico",
-    "fecha": "2026-12-12"
+    "fecha": "2026-12-12",
+    "miniatura": "puesta"
    },
    "instagram": "omitido: episodio largo",
    "tiktok": {
@@ -1443,13 +1444,13 @@
    "youtube": null,
    "instagram": "omitido: episodio largo",
    "tiktok": {
-    "id": "465456195",
+    "id": "465481207",
     "via": "metricool",
     "fecha": "2026-12-13",
     "estado": "programado"
    },
    "facebook": {
-    "id": "465456195",
+    "id": "465481207",
     "via": "metricool",
     "fecha": "2026-12-13",
     "estado": "programado"
@@ -1469,13 +1470,13 @@
    "youtube": null,
    "instagram": "omitido: episodio largo",
    "tiktok": {
-    "id": "465456458",
+    "id": "465481306",
     "via": "metricool",
     "fecha": "2026-12-14",
     "estado": "programado"
    },
    "facebook": {
-    "id": "465456458",
+    "id": "465481306",
     "via": "metricool",
     "fecha": "2026-12-14",
     "estado": "programado"
@@ -1495,13 +1496,13 @@
    "youtube": null,
    "instagram": "omitido: episodio largo",
    "tiktok": {
-    "id": "465456600",
+    "id": "465481414",
     "via": "metricool",
     "fecha": "2026-12-15",
     "estado": "programado"
    },
    "facebook": {
-    "id": "465456600",
+    "id": "465481414",
     "via": "metricool",
     "fecha": "2026-12-15",
     "estado": "programado"
