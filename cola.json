@@ -1429,7 +1429,8 @@
     "fecha": "2026-12-12"
    },
    "fecha": null,
-   "largo": true
+   "largo": true,
+   "miniatura": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/miniaturas/genesis-01.jpg"
   },
   {
    "n": 96,
@@ -1454,7 +1455,8 @@
     "estado": "programado"
    },
    "fecha": null,
-   "largo": true
+   "largo": true,
+   "miniatura": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/miniaturas/genesis-02.jpg"
   },
   {
    "n": 97,
@@ -1479,7 +1481,8 @@
     "estado": "programado"
    },
    "fecha": null,
-   "largo": true
+   "largo": true,
+   "miniatura": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/miniaturas/genesis-03.jpg"
   },
   {
    "n": 98,
@@ -1504,7 +1507,8 @@
     "estado": "programado"
    },
    "fecha": null,
-   "largo": true
+   "largo": true,
+   "miniatura": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/miniaturas/genesis-04.jpg"
   },
   {
    "n": 99,
@@ -1519,7 +1523,8 @@
    "tiktok": null,
    "facebook": null,
    "fecha": null,
-   "largo": true
+   "largo": true,
+   "miniatura": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/miniaturas/genesis-05.jpg"
   },
   {
    "n": 100,
@@ -1534,7 +1539,8 @@
    "tiktok": null,
    "facebook": null,
    "fecha": null,
-   "largo": true
+   "largo": true,
+   "miniatura": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/miniaturas/genesis-06.jpg"
   },
   {
    "n": 101,
@@ -1549,7 +1555,8 @@
    "tiktok": null,
    "facebook": null,
    "fecha": null,
-   "largo": true
+   "largo": true,
+   "miniatura": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/miniaturas/genesis-07.jpg"
   },
   {
    "n": 102,
@@ -1564,7 +1571,8 @@
    "tiktok": null,
    "facebook": null,
    "fecha": null,
-   "largo": true
+   "largo": true,
+   "miniatura": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/miniaturas/genesis-08.jpg"
   }
  ]
 }
