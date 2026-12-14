@@ -28,3 +28,10 @@ Como `plantillas/corto-D15` (escena.sh + voz12.sh + skill `render.mjs ... video 
 Verificar fotogramas (ffprobe -count_frames), LUFS (−14), MB. `python3 prepara_cola.py` → commit + push del repo canal.
 Marcar `hecho:true` en produccion.json. Si quedan < 3 temas de un tipo, añadir los siguientes de la Biblia en orden.
 Antes de generar voz: `account_get_usage`; si no llega para todo, hacer lo que quepa (prioridad: largo) y avisar.
+
+## Variedad (para que YouTube no lo vea como contenido en serie)
+- Largo: usar el `formato` de produccion.json (rotan: mapa del viaje, texto original, mitos y realidad, cronología, 5 preguntas, maqueta).
+- Estilo visual y música según `estilo_por_libro` (Bolt siempre igual).
+- Cortos: duración entre 30 y 60 s, alternando el tipo de gancho; nunca la misma estructura dos días seguidos.
+- Títulos únicos, SIN «| La Biblia explicada · …» al final (la serie va en la descripción y en la lista de reproducción).
+- Leyenda: añadir al final (antes de los hashtags) nada; la pregunta para el público va como primer comentario (campo `pregunta` de la entrada; prepara_cola la saca de la línea `PREGUNTA: …` de leyenda.txt si existe).
