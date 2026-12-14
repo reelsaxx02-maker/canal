@@ -27,8 +27,7 @@
    "titulo": "La primera Pascua y la salida de Egipto",
    "caps": "Éx 12–13",
    "hecho": false,
-   "formato": "cronología paso a paso",
-   "estilo": "cómic con tramas, viñetas y contornos gruesos"
+   "formato": "cronología paso a paso"
   },
   {
    "ep": "Éxodo 5",
@@ -56,8 +55,7 @@
    "titulo": "El becerro de oro",
    "caps": "Éx 32–34",
    "hecho": false,
-   "formato": "mitos y realidad",
-   "estilo": "pizarra con tiza (fondo verde oscuro, trazos blancos y de colores a mano)"
+   "formato": "mitos y realidad"
   },
   {
    "ep": "Éxodo 9",
@@ -196,7 +194,7 @@
   "Números": "campamento nocturno: azules y fuego; música lofi"
  },
  "variedad": "Cada vídeo distinto: alternar formato del largo; cortos de 30 a 60 s con ganchos distintos (pregunta, dato chocante, «¿sabías que…?», reto); títulos únicos sin coletilla de serie (la serie va en la descripción); no reutilizar escenas.",
- "regla_variedad": "Ciclos de 4: tras 3 cortos normales (voz David Martin, estilo habitual), el 4.º es ESPECIAL: otra voz (rotan las de 'voces_alternativas') y un estilo de dibujo totalmente distinto (rotan los de 'estilos_alternativos'). En los largos, cada 4.º episodio usa también un estilo de dibujo totalmente distinto (voz David Martin). Bolt sale siempre, igual, en todos.",
+ "regla_variedad": "Ciclos de 4 SOLO en los cortos: tras 3 cortos normales (voz David Martin, estilo habitual), el 4.º es ESPECIAL: otra voz (rotan las de 'voces_alternativas') y un estilo de dibujo totalmente distinto (rotan los de 'estilos_alternativos'). Los episodios largos NUNCA cambian de estilo ni de voz (lo pidió el usuario: mantienen la esencia de la serie). Bolt sale siempre, igual, en todos.",
  "voces_alternativas": [
   [
    "t9LRTh3y1ioN00e9wsNh",

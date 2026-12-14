@@ -39,4 +39,4 @@ Antes de generar voz: `account_get_usage`; si no llega para todo, hacer lo que q
 ## Vídeos especiales (cada 4.º)
 Ver `regla_variedad` en produccion.json. Los cortos marcados `especial` usan la voz de su campo `voz` (id ElevenLabs, eleven_v4, prompt "[curious] " + texto)
 y el estilo de su campo `estilo`: fondo, paleta, trazo y texturas completamente distintos (crear el estilo en la escena, no en kit.js),
-sin perder a Bolt. Los largos con campo `estilo` usan ese estilo de dibujo con la voz habitual.
+sin perder a Bolt. Los largos NUNCA cambian: siempre el estilo habitual y la voz de David Martin.
