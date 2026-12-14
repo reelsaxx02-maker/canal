@@ -1,0 +1,10 @@
+{"defs": "",
+ "titular": "Esta torre pudo tener<br><em>un modelo real</em>",
+ "calls": [["cBib", "#C08BFF", "SEGÚN LA BIBLIA", "GÉNESIS 11"],
+  ["cHis", "#FFC23B", "HISTORIA", "EL NOMBRE EN ACADIO"],
+  ["cBib2", "#C08BFF", "SEGÚN LA BIBLIA", "GÉNESIS 10"],
+  ["cArq", "#FFC23B", "ARQUEOLOGÍA", "ZIGURAT DE UR"],
+  ["cArq2", "#FFC23B", "ARQUEOLOGÍA", "ETEMENANKI · BABILONIA"],
+  ["cArq3", "#FFC23B", "ARQUEOLOGÍA", "KOLDEWEY · 1913"],
+  ["cArq4", "#FFC23B", "ARQUEOLOGÍA", "ESTELA DE LA TORRE"],
+  ["cHip", "#7BD88F", "HIPÓTESIS", "INSPIRACIÓN, NO PRUEBA"]]}

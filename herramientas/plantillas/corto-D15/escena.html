@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Una tormenta de 14 días</title>
+<link rel="stylesheet" href="motor/explica.css">
+<script src="voz/timeline.js"></script>
+<script src="motor/explica.js"></script>
+<script src="motor/materiales.js"></script>
+<script src="bolt.js"></script><script src="kit.js"></script>
+<style>
+  #lienzo { background: #08101C; }
+  #mundo-svg { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+  .wl { font-family: 'Bricolage'; font-weight: 700; font-size: 44px; letter-spacing: -1px; paint-order: stroke; stroke: rgba(0,0,0,.7); stroke-width: 12px; stroke-linejoin: round; fill: #F3EEE6; }
+  .callout { position: absolute; padding: 14px 26px 14px 20px; border-radius: 20px; background: rgba(8,14,26,.84); backdrop-filter: blur(10px);
+    border: 2px solid rgba(255,255,255,.16); font-family: 'Bricolage'; font-weight: 700; font-size: 58px; letter-spacing: -1px; white-space: nowrap; line-height: 1.02;
+    box-shadow: 0 18px 40px -12px rgba(0,0,0,.75), inset 0 1px 0 rgba(255,255,255,.18); display: flex; align-items: center; gap: 16px; }
+  .callout .dot { width: 24px; height: 24px; border-radius: 50%; flex: none; box-shadow: 0 0 18px currentColor; }
+  .callout small { font-family: 'Mono'; font-size: 26px; letter-spacing: 3px; color: var(--tenue); display: block; font-weight: 700; margin-bottom: 4px; }
+</style></head>
+</style></head>
+<body><div id="lienzo">
+  <svg id="mundo-svg" viewBox="0 0 1080 1920"><defs>
+      <radialGradient id="g-fondo" cx=".5" cy=".35" r=".75"><stop offset="0" stop-color="#141C26"/><stop offset="1" stop-color="#030508"/></radialGradient>
+      <linearGradient id="g-mar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A6A8A"/><stop offset="1" stop-color="#0A2A40"/></linearGradient>
+      <g id="barco"><path d="M-220 0 L220 0 L180 80 L-180 80 Z" fill="#7A4A22" stroke="#3A2010" stroke-width="6"/><path d="M-220 0 Q-250 -30 -240 -60" fill="none" stroke="#7A4A22" stroke-width="16"/>
+        <rect x="-8" y="-260" width="16" height="260" fill="#5A3418"/><path d="M8 -240 Q120 -150 8 -40 Z" fill="#E8DCC0" stroke="#8A7A58" stroke-width="5"/><rect x="-140" y="-40" width="90" height="40" fill="#A8784A"/><rect x="60" y="-40" width="90" height="40" fill="#A8784A"/></g>
+      <g id="persona"><circle cx="0" cy="-70" r="18" fill="#C8B49A"/><path d="M-20 -48 Q0 -56 20 -48 L24 0 L-24 0 Z" fill="#8A6A4A"/></g>
+    </defs>
+    <g id="cam"><g id="contenido">
+      <rect x="-1500" y="-1500" width="16500" height="5000" fill="url(#g-fondo)"/>
+      <g id="motas"></g>
+      <!-- 0 · tormenta -->
+      <g id="s0" transform="translate(540 960)">
+        <g id="bar0"><use href="#barco"/></g>
+        <path id="ola0" d="" fill="url(#g-mar)"/>
+        <path id="ray0" d="M260 -460 L200 -330 L250 -330 L180 -200" fill="none" stroke="#FFE38A" stroke-width="10" opacity="0"/>
+        <text id="t14" x="-250" y="-330" text-anchor="middle" style="font-family:Bricolage;font-size:110px;fill:#FFC23B;font-weight:800">14 DÍAS</text>
+      </g>
+      <!-- 1 · Hechos 27: Pablo preso -->
+      <g id="s1" transform="translate(1940 900)">
+        <rect x="-520" y="80" width="1040" height="300" fill="url(#g-mar)"/>
+        <use href="#barco" transform="translate(0 40) scale(1.3)"/>
+        <g id="pab1" transform="translate(-60 -10)"><use href="#persona" transform="scale(1.3)"/><circle cx="0" cy="-34" r="10" fill="none" stroke="#C8C8C8" stroke-width="5"/></g>
+        <text id="tHe" class="wl" x="0" y="-360" text-anchor="middle" style="font-size:52px;fill:#C08BFF;font-weight:800">HECHOS 27</text>
+        <text id="tRom" class="wl" x="0" y="-290" text-anchor="middle" style="font-size:46px;fill:#F4F0E6;font-weight:800">PRESO, RUMBO A ROMA</text>
+        <text id="n276" x="0" y="470" text-anchor="middle" style="font-family:Bricolage;font-size:72px;fill:#FFC23B;font-weight:800">0 A BORDO</text>
+      </g>
+      <!-- 2 · otoño, viento del nordeste -->
+      <g id="s2" transform="translate(3340 900)">
+        <rect x="-520" y="80" width="1040" height="300" fill="url(#g-mar)"/>
+        <g id="bar2"><use href="#barco" transform="translate(0 40)"/></g>
+        <g id="vie2" stroke="#C8E8F8" stroke-width="12" stroke-linecap="round" fill="none"><path id="v1" d="M400 -260 Q200 -200 0 -260"/><path id="v2" d="M440 -160 Q240 -100 40 -160"/><path id="v3" d="M380 -360 Q180 -300 -20 -360"/></g>
+        <g id="oto2" transform="translate(-320 -260)"><rect x="-110" y="-80" width="220" height="160" rx="14" fill="#2A1E14" stroke="#E87A2A" stroke-width="6"/><text x="0" y="16" text-anchor="middle" style="font-family:Bricolage;font-size:52px;fill:#E87A2A;font-weight:800">OTOÑO</text></g>
+        <text id="tNE" class="wl" x="140" y="-440" text-anchor="middle" style="font-size:48px;fill:#C8E8F8;font-weight:800">VIENTO DEL NORDESTE</text>
+        <text id="tMal" class="wl" x="0" y="470" text-anchor="middle" style="font-size:44px;fill:#E2504A;font-weight:800">MALA ÉPOCA PARA NAVEGAR</text>
+      </g>
+      <!-- 3 · a la deriva -->
+      <g id="s3" transform="translate(4740 900)">
+        <rect x="-520" y="80" width="1040" height="300" fill="url(#g-mar)"/>
+        <g id="bar3"><use href="#barco" transform="translate(0 40) scale(.9)"/></g>
+        <text id="dia3" x="0" y="-300" text-anchor="middle" style="font-family:Bricolage;font-size:120px;fill:#FFC23B;font-weight:800">DÍA 1</text>
+        <text id="tDer" class="wl" x="0" y="470" text-anchor="middle" style="font-size:54px;fill:#F4F0E6;font-weight:800">A LA DERIVA</text>
+      </g>
+      <!-- 4 · cables y carga -->
+      <g id="s4" transform="translate(6140 900)">
+        <rect x="-520" y="60" width="1040" height="320" fill="url(#g-mar)"/>
+        <use href="#barco" transform="translate(0 20) scale(1.4)"/>
+        <g id="cab4" stroke="#E8C870" stroke-width="10" fill="none"><path d="M-200 -30 Q-210 150 -180 140"/><path d="M-60 -30 Q-60 180 -40 160"/><path d="M80 -30 Q80 180 100 160"/><path d="M210 -30 Q220 150 190 140"/></g>
+        <g id="car4"><rect id="caja4" x="220" y="-120" width="70" height="60" fill="#A8784A" stroke="#5A3418" stroke-width="5"/></g>
+        <text id="tTec" class="wl" x="0" y="-340" text-anchor="middle" style="font-size:50px;fill:#FFC23B;font-weight:800">DETALLES DE MARINERO</text>
+        <text id="tCab" class="wl" x="-140" y="300" text-anchor="middle" style="font-size:40px;fill:#E8C870;font-weight:800">CABLES BAJO EL CASCO</text>
+        <text id="tCar" class="wl" x="0" y="440" text-anchor="middle" style="font-size:42px;fill:#F4F0E6;font-weight:800">LA CARGA, AL MAR</text>
+      </g>
+      <!-- 5 · la sonda -->
+      <g id="s5" transform="translate(7540 900)">
+        <rect x="-520" y="-120" width="1040" height="560" fill="url(#g-mar)"/>
+        <use href="#barco" transform="translate(-180 -160) scale(.8)"/>
+        <path id="son5" d="M-60 -110 V340" stroke="#E8DCC0" stroke-width="6" stroke-dasharray="20 10"/>
+        <path d="M-520 380 Q0 330 520 300 V440 H-520 Z" fill="#B89A60"/>
+        <text id="b20" x="240" y="60" text-anchor="middle" style="font-family:Bricolage;font-size:72px;fill:#7FD4FF;font-weight:800">20 BRAZAS</text>
+        <text id="b15" x="240" y="200" text-anchor="middle" style="font-family:Bricolage;font-size:72px;fill:#E2504A;font-weight:800">15 BRAZAS</text>
+        <text id="tSon" class="wl" x="0" y="-300" text-anchor="middle" style="font-size:50px;fill:#F4F0E6;font-weight:800">DE NOCHE, SONDEAN</text>
+      </g>
+      <!-- 6 · cuatro anclas -->
+      <g id="s6" transform="translate(8940 900)">
+        <rect x="-520" y="40" width="1040" height="400" fill="url(#g-mar)"/>
+        <use href="#barco" transform="translate(60 0) scale(1.1)"/>
+        <g id="anc6" stroke="#B8C0C8" stroke-width="6" fill="none"><path d="M-160 40 L-300 330"/><path d="M-150 40 L-240 340"/><path d="M-140 40 L-180 350"/><path d="M-130 40 L-120 350"/>
+          <g fill="#B8C0C8" stroke="none"><path d="M-320 320 h40 l-20 30 z"/><path d="M-260 330 h40 l-20 30 z"/><path d="M-200 340 h40 l-20 30 z"/><path d="M-140 340 h40 l-20 30 z"/></g></g>
+        <path d="M300 -60 L400 -150 L480 -40 L520 -120 L520 40 L280 40 Z" fill="#4A4038"/>
+        <text id="tRoc" class="wl" x="330" y="-190" text-anchor="middle" style="font-size:42px;fill:#E2504A;font-weight:800">ROCAS</text>
+        <text id="tAnc" class="wl" x="-60" y="-300" text-anchor="middle" style="font-size:52px;fill:#FFC23B;font-weight:800">4 ANCLAS POR LA POPA</text>
+      </g>
+      <!-- 7 · la bahía y el banco de arena -->
+      <g id="s7" transform="translate(10340 900)">
+        <rect x="-520" y="-500" width="1040" height="420" fill="#E8A860" opacity=".25"/>
+        <circle id="sol7" cx="300" cy="-300" r="80" fill="#FFC23B" opacity=".8"/>
+        <rect x="-520" y="-80" width="1040" height="520" fill="url(#g-mar)"/>
+        <path d="M-520 160 Q-200 60 120 180 L520 120 V440 H-520 Z" fill="#D8B878"/>
+        <g id="bar7" transform="translate(-120 40) rotate(-12) scale(.9)"><use href="#barco"/></g>
+        <g id="nad7"><use href="#persona" transform="translate(140 240) scale(1.4)"/><use href="#persona" transform="translate(260 260) scale(1.4)"/><use href="#persona" transform="translate(380 240) scale(1.4)"/></g>
+        <text id="tBah" class="wl" x="0" y="-380" text-anchor="middle" style="font-size:50px;fill:#F4F0E6;font-weight:800">BAHÍA CON PLAYA</text>
+        <text id="tNad" class="wl" x="-120" y="380" text-anchor="middle" style="font-size:52px;fill:#5FD38A;font-weight:800">NADIE MURIÓ ✓</text>
+      </g>
+      <!-- 8 · Malta -->
+      <g id="s8" transform="translate(11740 900)">
+        <rect x="-520" y="-320" width="1040" height="700" fill="url(#g-mar)" rx="20"/>
+        <path id="mal8" d="M-300 60 Q-260 -60 -120 -90 Q40 -140 200 -60 Q300 0 260 80 Q180 160 0 150 Q-180 160 -300 60 Z" fill="#C8A870" stroke="#7A6440" stroke-width="6"/>
+        <path d="M-360 -110 Q-320 -160 -250 -150 Q-220 -110 -270 -80 Q-330 -70 -360 -110 Z" fill="#C8A870" stroke="#7A6440" stroke-width="5"/>
+        <g id="pin8" transform="translate(-40 -110)"><path d="M0 0 C-30 -40 -30 -80 0 -90 C30 -80 30 -40 0 0 Z" fill="#E2504A"/><circle cy="-62" r="12" fill="#FFF"/></g>
+        <text id="tMlt" class="wl" x="0" y="-380" text-anchor="middle" style="font-size:70px;fill:#FFC23B;font-weight:800">MALTA</text>
+        <text id="tSP" class="wl" x="-40" y="-230" text-anchor="middle" style="font-size:38px;fill:#F4F0E6;font-weight:800">BAHÍA DE SAN PABLO</text>
+        <text id="tDis" class="wl" x="-90" y="300" text-anchor="middle" style="font-size:48px;fill:#C8C0B0;font-weight:800">PUNTO EXACTO: EN DEBATE</text>
+      </g>
+    </g></g></svg>
+  <div id="titular" class="titular" style="top:110px;font-size:76px;text-shadow:0 8px 30px rgba(0,0,0,.65)">Una tormenta<br><em>de 14 días</em></div>
+  <div id="cBib" class="callout"><span class="dot" style="background:#C08BFF;color:#C08BFF"></span><div><small>SEGÚN LA BIBLIA</small>HECHOS 27–28</div></div>
+  <div id="cHis" class="callout"><span class="dot" style="background:#FFC23B;color:#FFC23B"></span><div><small>HISTORIA</small>NAVEGACIÓN ROMANA</div></div>
+  <div id="cHip" class="callout"><span class="dot" style="background:#C8C0B0;color:#C8C0B0"></span><div><small>HIPÓTESIS</small>¿DÓNDE ENCALLÓ?</div></div>
+  <div id="subs"></div><div id="barraP" class="progreso"></div>
+</div>
+<script>
+X.listo(() => {
+  const $ = K.$, S = X.seg, C = X.C;
+  const e = (f, n) => X.debe(X.en(f, n), f);
+  const A = { marinero: e('marinero.'), hechos: e('Hechos'), pablo: e('Pablo'), preso: e('preso'), roma: e('Roma'), carga: e('carga,'), doscientas: e('doscientas'), bordo: e('bordo.'), era: e('Era'), otono: e('otoño,'), navegar: e('navegar,'), viento: e('viento'), nordeste: e('nordeste.'),
+    durante: e('Durante'), deriva: e('deriva.'), relato: e('relato'), tecnicos: e('técnicos:'), cables: e('cables'), casco: e('casco'), echaron: e('echaron'), mar: e('mar'), noche: e('noche,'), sondearon: e('sondearon'), veinte: e('veinte'), quince: e('quince.'),
+    chocar: e('chocar'), rocas: e('rocas,'), cuatro: e('cuatro'), anclas: e('anclas'), amanecer: e('amanecer'), bahia: e('bahía'), encallaron: e('encallaron'), arena: e('arena.'), nadie: e('Nadie'), nadando: e('nadando'), estaban: e('Estaban'), malta: e('Malta.'), hoy: e('Hoy'), pablo2: e('Pablo,', 2), discute: e('discute.') };
+  K.motas($('motas'), 90, 8151, -1400, 13500);
+  const cam = [
+    { t: 0, x: 540, y: 960, z: 1.0, r: -0.6, rx: 3, ry: -4 },
+    { t: 0.3, x: 540, y: 940, z: 1.06, r: 0.6, rx: 2, ry: 4, dur: 2.2 },
+    { t: A.hechos - 0.6, x: 1940, y: 900, z: 0.92, r: -0.3, rx: 3, ry: 4, dur: 1.1 },
+    { t: A.era - 0.4, x: 3340, y: 900, z: 0.92, r: 0.3, rx: 0, ry: -3, dur: 1.1 },
+    { t: A.durante - 0.4, x: 4740, y: 900, z: 0.92, r: -0.3, rx: 2, ry: 4, dur: 1.1 },
+    { t: A.relato - 0.4, x: 6140, y: 900, z: 0.9, r: 0.3, rx: 0, ry: -3, dur: 1.1 },
+    { t: A.noche - 0.5, x: 7540, y: 900, z: 0.92, r: -0.2, rx: 1, ry: 2, dur: 1.1 },
+    { t: A.chocar - 0.6, x: 8940, y: 900, z: 0.92, r: 0.3, rx: 2, ry: -3, dur: 1.1 },
+    { t: A.amanecer - 0.4, x: 10340, y: 900, z: 0.9, r: -0.3, rx: 2, ry: 3, dur: 1.1 },
+    { t: A.estaban - 0.4, x: 11740, y: 900, z: 0.92, r: 0.2, rx: 1, ry: -2, dur: 1.1 },
+  ];
+  [A.hechos, A.preso, A.roma, A.bordo, A.otono, A.nordeste, A.deriva, A.cables, A.echaron, A.veinte, A.quince, A.anclas, A.bahia, A.encallaron, A.nadie, A.malta, A.discute].forEach((t) => X.sonido(t, 'pop', 0.42));
+  X.sonido(0.9, 'whoosh', 0.5); X.sonido(1.4, 'feedback', 0.25); X.sonido(A.viento, 'swoosh', 0.45); X.sonido(A.malta, 'notificacion', 0.4);
+  const base = K.base({ cam, color: '#7FD4FF', semilla: 8152,
+    claves: ['tormenta', 'marinero.', 'Hechos', 'Pablo', 'preso', 'Roma', 'personas', 'otoño,', 'nordeste.', 'deriva.', 'técnicos:', 'cables', 'carga', 'sondearon', 'veinte', 'quince.', 'anclas', 'encallaron', 'murió:', 'Malta.', 'discute.'],
+    callouts: [['cBib', A.hechos - 0.2, A.relato - 0.3], ['cHis', A.relato, A.estaban - 0.3], ['cHip', A.hoy, A.discute + 1.0]],
+    bolt: { sale: A.hechos - 0.4, mid: [A.relato, A.noche - 0.6, 'piensa', 'investiga'], fin: A.amanecer - 0.2, adios: A.discute - 0.4 } });
+  const ola = (w, a, f, ph, y) => { let d = `M${-w} ${y}`; for (let x = -w; x <= w; x += 30) d += ` L${x} ${(y + Math.sin(x * f + ph) * a).toFixed(1)}`; return d + ` L${w} 420 L${-w} 420 Z`; };
+  return (t) => {
+    base(t);
+    $('ola0').setAttribute('d', ola(560, 50, 0.012, t * 3, 60)); $('bar0').setAttribute('transform', `translate(${(Math.sin(t * 1.3) * 30).toFixed(1)} ${(Math.sin(t * 2.4) * 24).toFixed(1)}) rotate(${(Math.sin(t * 2.0) * 9).toFixed(2)})`);
+    $('ray0').setAttribute('opacity', (t > 1.3 && t < 1.6) || (t > 3.1 && t < 3.3) ? 1 : 0);
+    K.vis('tHe', t, A.hechos - 0.3, null); K.vis('pab1', t, A.pablo - 0.3, null); K.vis('tRom', t, A.preso - 0.3, null);
+    const kn = C.out(S(t, A.doscientas - 0.2, A.bordo)); $('n276').textContent = Math.round(276 * kn) + ' A BORDO'; K.vis('n276', t, A.doscientas - 0.3, null);
+    K.vis('oto2', t, A.otono - 0.3, null); K.vis('tMal', t, A.navegar - 0.6, null); K.vis('tNE', t, A.viento - 0.2, null); ['v1', 'v2', 'v3'].forEach((id, i) => K.trazo(id, t, A.viento + i * 0.15, A.viento + 0.6 + i * 0.15));
+    $('bar2').setAttribute('transform', `rotate(${(Math.sin(t * 2.2) * 6 * S(t, A.viento, A.viento + 0.5)).toFixed(2)})`);
+    const kd = S(t, A.durante, A.deriva + 0.6); $('dia3').textContent = 'DÍA ' + Math.max(1, Math.round(1 + 13 * kd)); K.vis('tDer', t, A.deriva - 0.4, null);
+    $('bar3').setAttribute('transform', `translate(${(-200 + 400 * kd).toFixed(0)} ${(Math.sin(t * 2) * 14).toFixed(1)}) rotate(${(Math.sin(t * 1.7) * 7).toFixed(2)})`);
+    K.vis('tTec', t, A.tecnicos - 0.6, null); K.vis('cab4', t, A.cables - 0.2, null); K.vis('tCab', t, A.casco - 0.4, null); K.vis('tCar', t, A.echaron - 0.2, null);
+    const kc = S(t, A.echaron, A.mar + 0.4); $('caja4').setAttribute('transform', `translate(${(160 * kc).toFixed(0)} ${(300 * kc * kc).toFixed(0)}) rotate(${(60 * kc).toFixed(1)})`);
+    K.vis('tSon', t, A.noche - 0.3, null); K.trazo('son5', t, A.sondearon - 0.1, A.sondearon + 0.8); K.vis('b20', t, A.veinte - 0.3, null); K.vis('b15', t, A.quince - 0.3, null);
+    K.vis('tRoc', t, A.rocas - 0.4, null); K.vis('anc6', t, A.anclas - 0.4, null); K.vis('tAnc', t, A.chocar - 0.2, null);
+    K.vis('sol7', t, A.amanecer - 0.2, null); K.vis('tBah', t, A.bahia - 0.4, null); const ke = C.out(S(t, A.encallaron - 0.3, A.arena)); $('bar7').setAttribute('transform', `translate(${(-320 + 200 * ke).toFixed(0)} ${(40 + 30 * ke).toFixed(0)}) rotate(${(-12 * ke).toFixed(1)}) scale(.9)`);
+    K.vis('tNad', t, A.nadie - 0.3, null); K.vis('nad7', t, A.nadando - 0.4, null);
+    K.vis('tMlt', t, A.malta - 0.4, null); K.vis('tSP', t, A.pablo2 - 0.4, null); K.vis('pin8', t, A.pablo2 - 0.3, null); K.vis('tDis', t, A.discute - 0.7, null);
+  };
+});
+</script>
+</body></html>

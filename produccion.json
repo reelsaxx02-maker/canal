@@ -1,0 +1,35 @@
+{
+ "nota": "Producción diaria automática: 1 episodio largo (>8 min, horizontal) + 3 cortos (verticales ~50-60 s) siguiendo la Biblia en orden. Marcar 'hecho' al terminar cada uno.",
+ "largos": [
+  {"ep": "Éxodo 1", "titulo": "Moisés: del Nilo al palacio del faraón", "caps": "Éx 1–2", "hecho": false},
+  {"ep": "Éxodo 2", "titulo": "La zarza ardiente y el nombre de Dios", "caps": "Éx 3–4", "hecho": false},
+  {"ep": "Éxodo 3", "titulo": "Las diez plagas de Egipto", "caps": "Éx 5–11", "hecho": false},
+  {"ep": "Éxodo 4", "titulo": "La primera Pascua y la salida de Egipto", "caps": "Éx 12–13", "hecho": false},
+  {"ep": "Éxodo 5", "titulo": "El cruce del mar Rojo", "caps": "Éx 14–15", "hecho": false},
+  {"ep": "Éxodo 6", "titulo": "Maná, codornices y agua de la roca", "caps": "Éx 16–18", "hecho": false},
+  {"ep": "Éxodo 7", "titulo": "El Sinaí y los diez mandamientos", "caps": "Éx 19–24", "hecho": false},
+  {"ep": "Éxodo 8", "titulo": "El becerro de oro", "caps": "Éx 32–34", "hecho": false},
+  {"ep": "Éxodo 9", "titulo": "El tabernáculo y el arca de la alianza", "caps": "Éx 25–31; 35–40", "hecho": false},
+  {"ep": "Levítico 1", "titulo": "Levítico: sacrificios, pureza y el Día de la Expiación", "caps": "Lv 1–16", "hecho": false}
+ ],
+ "cortos": [
+  {"titulo": "¿Por qué Moisés acabó en una cesta en el río?", "caps": "Éx 2", "hecho": false},
+  {"titulo": "Ladrillos sin paja: así trabajaban los esclavos", "caps": "Éx 5", "hecho": false},
+  {"titulo": "Pitón y Ramsés: las ciudades almacén", "caps": "Éx 1", "hecho": false},
+  {"titulo": "Los magos del faraón y las serpientes", "caps": "Éx 7", "hecho": false},
+  {"titulo": "Qué se comía en la primera Pascua", "caps": "Éx 12", "hecho": false},
+  {"titulo": "La columna de nube y de fuego", "caps": "Éx 13", "hecho": false},
+  {"titulo": "Los brazos en alto de Moisés contra Amalec", "caps": "Éx 17", "hecho": false},
+  {"titulo": "Jetró: el suegro que organizó a Moisés", "caps": "Éx 18", "hecho": false},
+  {"titulo": "¿Por qué Moisés tiene cuernos en las estatuas?", "caps": "Éx 34", "hecho": false},
+  {"titulo": "Las tablas de piedra: ¿cómo eran?", "caps": "Éx 31–34", "hecho": false},
+  {"titulo": "El becerro de oro y el dios toro de Egipto", "caps": "Éx 32", "hecho": false},
+  {"titulo": "El incienso del templo: una receta prohibida", "caps": "Éx 30", "hecho": false},
+  {"titulo": "Las vestiduras del sumo sacerdote", "caps": "Éx 28", "hecho": false},
+  {"titulo": "Urim y Tumim: el misterio del pectoral", "caps": "Éx 28", "hecho": false},
+  {"titulo": "Cuarenta años en el desierto: ¿por qué tanto?", "caps": "Nm 14", "hecho": false},
+  {"titulo": "El chivo expiatorio: de dónde sale la expresión", "caps": "Lv 16", "hecho": false},
+  {"titulo": "Por qué la Biblia prohibía comer cerdo", "caps": "Lv 11", "hecho": false},
+  {"titulo": "El año del jubileo: perdonar todas las deudas", "caps": "Lv 25", "hecho": false}
+ ]
+}

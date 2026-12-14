@@ -1,0 +1,120 @@
+{
+ "dur": 169.23600000000002,
+ "eventos": [
+  {
+   "t": 164.243,
+   "tipo": "click",
+   "ganancia": 0.6
+  },
+  {
+   "t": 156.663,
+   "tipo": "notificacion",
+   "ganancia": 0.4
+  },
+  {
+   "t": 0,
+   "tipo": "whoosh",
+   "ganancia": 0.7
+  },
+  {
+   "t": 5.88,
+   "tipo": "whoosh",
+   "ganancia": 0.4
+  },
+  {
+   "t": 12.92,
+   "tipo": "whoosh",
+   "ganancia": 0.4
+  },
+  {
+   "t": 19.96,
+   "tipo": "whoosh",
+   "ganancia": 0.4
+  },
+  {
+   "t": 30.36,
+   "tipo": "whoosh",
+   "ganancia": 0.4
+  },
+  {
+   "t": 36.6,
+   "tipo": "whoosh",
+   "ganancia": 0.4
+  },
+  {
+   "t": 41.24,
+   "tipo": "whoosh",
+   "ganancia": 0.4
+  },
+  {
+   "t": 47.227,
+   "tipo": "whoosh",
+   "ganancia": 0.4
+  },
+  {
+   "t": 56.854,
+   "tipo": "whoosh",
+   "ganancia": 0.4
+  },
+  {
+   "t": 60.614,
+   "tipo": "whoosh",
+   "ganancia": 0.4
+  },
+  {
+   "t": 68.774,
+   "tipo": "whoosh",
+   "ganancia": 0.4
+  },
+  {
+   "t": 77.854,
+   "tipo": "whoosh",
+   "ganancia": 0.4
+  },
+  {
+   "t": 85.494,
+   "tipo": "whoosh",
+   "ganancia": 0.4
+  },
+  {
+   "t": 95.663,
+   "tipo": "whoosh",
+   "ganancia": 0.4
+  },
+  {
+   "t": 103.743,
+   "tipo": "whoosh",
+   "ganancia": 0.4
+  },
+  {
+   "t": 108.703,
+   "tipo": "whoosh",
+   "ganancia": 0.4
+  },
+  {
+   "t": 118.543,
+   "tipo": "whoosh",
+   "ganancia": 0.4
+  },
+  {
+   "t": 124.623,
+   "tipo": "whoosh",
+   "ganancia": 0.4
+  },
+  {
+   "t": 136.543,
+   "tipo": "whoosh",
+   "ganancia": 0.4
+  },
+  {
+   "t": 149.743,
+   "tipo": "whoosh",
+   "ganancia": 0.4
+  },
+  {
+   "t": 155.503,
+   "tipo": "whoosh",
+   "ganancia": 0.4
+  }
+ ]
+}

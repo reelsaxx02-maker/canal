@@ -1,0 +1,155 @@
+{
+ "dur": 56.8,
+ "eventos": [
+  {
+   "t": 5.76,
+   "tipo": "pop",
+   "ganancia": 0.42
+  },
+  {
+   "t": 7.64,
+   "tipo": "pop",
+   "ganancia": 0.42
+  },
+  {
+   "t": 8.16,
+   "tipo": "pop",
+   "ganancia": 0.42
+  },
+  {
+   "t": 12.04,
+   "tipo": "pop",
+   "ganancia": 0.42
+  },
+  {
+   "t": 13.28,
+   "tipo": "pop",
+   "ganancia": 0.42
+  },
+  {
+   "t": 17.92,
+   "tipo": "pop",
+   "ganancia": 0.42
+  },
+  {
+   "t": 20.96,
+   "tipo": "pop",
+   "ganancia": 0.42
+  },
+  {
+   "t": 25.4,
+   "tipo": "pop",
+   "ganancia": 0.42
+  },
+  {
+   "t": 28.16,
+   "tipo": "pop",
+   "ganancia": 0.42
+  },
+  {
+   "t": 32.8,
+   "tipo": "pop",
+   "ganancia": 0.42
+  },
+  {
+   "t": 34.64,
+   "tipo": "pop",
+   "ganancia": 0.42
+  },
+  {
+   "t": 38.16,
+   "tipo": "pop",
+   "ganancia": 0.42
+  },
+  {
+   "t": 41.12,
+   "tipo": "pop",
+   "ganancia": 0.42
+  },
+  {
+   "t": 42.36,
+   "tipo": "pop",
+   "ganancia": 0.42
+  },
+  {
+   "t": 44.52,
+   "tipo": "pop",
+   "ganancia": 0.42
+  },
+  {
+   "t": 49.76,
+   "tipo": "pop",
+   "ganancia": 0.42
+  },
+  {
+   "t": 55.4,
+   "tipo": "pop",
+   "ganancia": 0.42
+  },
+  {
+   "t": 0.9,
+   "tipo": "whoosh",
+   "ganancia": 0.5
+  },
+  {
+   "t": 1.4,
+   "tipo": "feedback",
+   "ganancia": 0.25
+  },
+  {
+   "t": 16.693,
+   "tipo": "swoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 49.76,
+   "tipo": "notificacion",
+   "ganancia": 0.4
+  },
+  {
+   "t": 0,
+   "tipo": "whoosh",
+   "ganancia": 0.7
+  },
+  {
+   "t": 4.5,
+   "tipo": "whoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 11.9,
+   "tipo": "whoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 17.98,
+   "tipo": "whoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 21.5,
+   "tipo": "whoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 29.08,
+   "tipo": "whoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 34.7,
+   "tipo": "whoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 38.94,
+   "tipo": "whoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 48.1,
+   "tipo": "whoosh",
+   "ganancia": 0.45
+  }
+ ]
+}
