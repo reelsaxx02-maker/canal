@@ -1,5 +1,5 @@
 {
- "nota": "Producción diaria automática: 1 episodio largo (>8 min, horizontal) + 3 cortos (verticales ~50-60 s) siguiendo la Biblia en orden. Marcar 'hecho' al terminar cada uno.",
+ "nota": "Producción diaria automática: 1 episodio largo (>8 min, horizontal) + 2 cortos (verticales ~50-60 s) siguiendo la Biblia en orden. Marcar 'hecho' al terminar cada uno.",
  "largos": [
   {"ep": "Éxodo 1", "titulo": "Moisés: del Nilo al palacio del faraón", "caps": "Éx 1–2", "hecho": false},
   {"ep": "Éxodo 2", "titulo": "La zarza ardiente y el nombre de Dios", "caps": "Éx 3–4", "hecho": false},

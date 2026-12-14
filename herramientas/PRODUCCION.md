@@ -1,4 +1,4 @@
-# Producción diaria (1 largo + 3 cortos de la Biblia)
+# Producción diaria (1 largo + 2 cortos de la Biblia)
 
 Todo lo del contenedor es temporal. Si falta algo, restaurar desde aquí:
 - `skill/` → `~/.claude/skills/videos-explicativos-claude/`
@@ -8,7 +8,7 @@ Todo lo del contenedor es temporal. Si falta algo, restaurar desde aquí:
 - Comprobar `node`, `ffmpeg`, `python3` (numpy/scipy), Playwright (`require('playwright')`).
 
 ## Qué toca hoy
-`/home/user/canal/produccion.json`: el primer largo con `hecho:false` y los 3 primeros cortos con `hecho:false`.
+`/home/user/canal/produccion.json`: el primer largo con `hecho:false` y los 2 primeros cortos con `hecho:false`.
 Carpetas de proyecto: `/home/user/Videos explicativos/<AAAA-MM-DD> · E<nn> <tema>` (largos) y `... · F<nn> <tema>` (cortos),
 para que `prepara_cola.py` (orden alfabético) los meta en orden.
 
