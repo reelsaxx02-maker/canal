@@ -27,7 +27,8 @@
    "titulo": "La primera Pascua y la salida de Egipto",
    "caps": "Éx 12–13",
    "hecho": false,
-   "formato": "cronología paso a paso"
+   "formato": "cronología paso a paso",
+   "estilo": "cómic con tramas, viñetas y contornos gruesos"
   },
   {
    "ep": "Éxodo 5",
@@ -55,7 +56,8 @@
    "titulo": "El becerro de oro",
    "caps": "Éx 32–34",
    "hecho": false,
-   "formato": "mitos y realidad"
+   "formato": "mitos y realidad",
+   "estilo": "pizarra con tiza (fondo verde oscuro, trazos blancos y de colores a mano)"
   },
   {
    "ep": "Éxodo 9",
@@ -91,7 +93,13 @@
   {
    "titulo": "Los magos del faraón y las serpientes",
    "caps": "Éx 7",
-   "hecho": false
+   "hecho": false,
+   "especial": true,
+   "voz": [
+    "t9LRTh3y1ioN00e9wsNh",
+    "Aaron Abad"
+   ],
+   "estilo": "pizarra con tiza (fondo verde oscuro, trazos blancos y de colores a mano)"
   },
   {
    "titulo": "Qué se comía en la primera Pascua",
@@ -111,7 +119,13 @@
   {
    "titulo": "Jetró: el suegro que organizó a Moisés",
    "caps": "Éx 18",
-   "hecho": false
+   "hecho": false,
+   "especial": true,
+   "voz": [
+    "SDVJaMLoJa7wc3s2sn7d",
+    "Lydia"
+   ],
+   "estilo": "pergamino antiguo con tinta sepia y mapas grabados"
   },
   {
    "titulo": "¿Por qué Moisés tiene cuernos en las estatuas?",
@@ -131,7 +145,13 @@
   {
    "titulo": "El incienso del templo: una receta prohibida",
    "caps": "Éx 30",
-   "hecho": false
+   "hecho": false,
+   "especial": true,
+   "voz": [
+    "5egO01tkUjEzu7xSSE8M",
+    "Carmelo"
+   ],
+   "estilo": "papel recortado tipo collage, con sombras y texturas de cartulina"
   },
   {
    "titulo": "Las vestiduras del sumo sacerdote",
@@ -151,7 +171,13 @@
   {
    "titulo": "El chivo expiatorio: de dónde sale la expresión",
    "caps": "Lv 16",
-   "hecho": false
+   "hecho": false,
+   "especial": true,
+   "voz": [
+    "ZCh4e9eZSUf41K4cmCEL",
+    "Emilio"
+   ],
+   "estilo": "acuarela suave con manchas y bordes irregulares"
   },
   {
    "titulo": "Por qué la Biblia prohibía comer cerdo",
@@ -169,5 +195,31 @@
   "Levítico": "templo: dorados, púrpura y lino blanco; música ambient",
   "Números": "campamento nocturno: azules y fuego; música lofi"
  },
- "variedad": "Cada vídeo distinto: alternar formato del largo; cortos de 30 a 60 s con ganchos distintos (pregunta, dato chocante, «¿sabías que…?», reto); títulos únicos sin coletilla de serie (la serie va en la descripción); no reutilizar escenas."
+ "variedad": "Cada vídeo distinto: alternar formato del largo; cortos de 30 a 60 s con ganchos distintos (pregunta, dato chocante, «¿sabías que…?», reto); títulos únicos sin coletilla de serie (la serie va en la descripción); no reutilizar escenas.",
+ "regla_variedad": "Ciclos de 4: tras 3 cortos normales (voz David Martin, estilo habitual), el 4.º es ESPECIAL: otra voz (rotan las de 'voces_alternativas') y un estilo de dibujo totalmente distinto (rotan los de 'estilos_alternativos'). En los largos, cada 4.º episodio usa también un estilo de dibujo totalmente distinto (voz David Martin). Bolt sale siempre, igual, en todos.",
+ "voces_alternativas": [
+  [
+   "t9LRTh3y1ioN00e9wsNh",
+   "Aaron Abad"
+  ],
+  [
+   "SDVJaMLoJa7wc3s2sn7d",
+   "Lydia"
+  ],
+  [
+   "5egO01tkUjEzu7xSSE8M",
+   "Carmelo"
+  ],
+  [
+   "ZCh4e9eZSUf41K4cmCEL",
+   "Emilio"
+  ]
+ ],
+ "estilos_alternativos": [
+  "pizarra con tiza (fondo verde oscuro, trazos blancos y de colores a mano)",
+  "pergamino antiguo con tinta sepia y mapas grabados",
+  "papel recortado tipo collage, con sombras y texturas de cartulina",
+  "acuarela suave con manchas y bordes irregulares",
+  "cómic con tramas, viñetas y contornos gruesos"
+ ]
 }

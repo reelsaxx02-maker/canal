@@ -35,3 +35,8 @@ Antes de generar voz: `account_get_usage`; si no llega para todo, hacer lo que q
 - Cortos: duración entre 30 y 60 s, alternando el tipo de gancho; nunca la misma estructura dos días seguidos.
 - Títulos únicos, SIN «| La Biblia explicada · …» al final (la serie va en la descripción y en la lista de reproducción).
 - Primer comentario: lo escribe la tarea de programación (una pregunta corta y distinta para cada vídeo, sobre su tema).
+
+## Vídeos especiales (cada 4.º)
+Ver `regla_variedad` en produccion.json. Los cortos marcados `especial` usan la voz de su campo `voz` (id ElevenLabs, eleven_v4, prompt "[curious] " + texto)
+y el estilo de su campo `estilo`: fondo, paleta, trazo y texturas completamente distintos (crear el estilo en la escena, no en kit.js),
+sin perder a Bolt. Los largos con campo `estilo` usan ese estilo de dibujo con la voz habitual.
