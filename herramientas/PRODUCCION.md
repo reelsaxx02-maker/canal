@@ -34,4 +34,4 @@ Antes de generar voz: `account_get_usage`; si no llega para todo, hacer lo que q
 - Estilo visual y música según `estilo_por_libro` (Bolt siempre igual).
 - Cortos: duración entre 30 y 60 s, alternando el tipo de gancho; nunca la misma estructura dos días seguidos.
 - Títulos únicos, SIN «| La Biblia explicada · …» al final (la serie va en la descripción y en la lista de reproducción).
-- Leyenda: añadir al final (antes de los hashtags) nada; la pregunta para el público va como primer comentario (campo `pregunta` de la entrada; prepara_cola la saca de la línea `PREGUNTA: …` de leyenda.txt si existe).
+- Primer comentario: lo escribe la tarea de programación (una pregunta corta y distinta para cada vídeo, sobre su tema).
