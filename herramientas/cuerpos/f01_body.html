@@ -1,0 +1,125 @@
+</style></head>
+<body><div id="lienzo">
+  <svg id="mundo-svg" viewBox="0 0 1080 1920"><defs>
+      <linearGradient id="g-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FB8B0"/><stop offset=".55" stop-color="#E8B87A"/><stop offset="1" stop-color="#C8884A"/></linearGradient>
+      <linearGradient id="g-rio" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A8A9A"/><stop offset="1" stop-color="#0E3A4A"/></linearGradient>
+      <g id="persona"><circle cx="0" cy="-118" r="24" fill="#C8A07A"/><path d="M-30 -86 Q0 -96 30 -86 L36 0 L-36 0 Z" fill="#8A6A4A"/></g>
+      <g id="mujer"><circle cx="0" cy="-118" r="24" fill="#C8A07A"/><path d="M-22 -112 Q0 -150 22 -112 L26 -70 L-26 -70 Z" fill="#5A3A22"/><path d="M-26 -88 Q0 -96 26 -88 L46 0 L-46 0 Z" fill="#6A7A9A"/></g>
+      <g id="princesa"><circle cx="0" cy="-118" r="24" fill="#C8A07A"/><path d="M-26 -130 L-30 -96 H30 L26 -130 Q0 -150 -26 -130 Z" fill="#1A2A5A"/><rect x="-28" y="-104" width="56" height="8" fill="#E8C04A"/><path d="M-26 -88 Q0 -96 26 -88 L46 0 L-46 0 Z" fill="#F3EEE6"/><path d="M-30 -80 H30" stroke="#E8C04A" stroke-width="8"/></g>
+      <g id="cesta"><path d="M-70 0 Q-74 34 -50 40 H50 Q74 34 70 0 Z" fill="#C89A50" stroke="#8A6020" stroke-width="4"/><path d="M-66 14 H66 M-60 28 H60" stroke="#8A6020" stroke-width="3"/><ellipse cx="0" cy="0" rx="70" ry="10" fill="#A87A3A"/></g>
+      <g id="bebe"><ellipse cx="0" cy="0" rx="46" ry="26" fill="#E8DCC4"/><circle cx="-34" cy="-6" r="20" fill="#D9B890"/></g>
+      <g id="junco"><path d="M0 0 Q8 -80 4 -170" stroke="#6A8A3A" stroke-width="7" fill="none"/><ellipse cx="4" cy="-170" rx="9" ry="24" fill="#8AAA4A"/></g>
+    </defs>
+    <g id="cam"><g id="contenido">
+      <rect x="-1500" y="-1500" width="12500" height="5000" fill="url(#g-cielo)"/>
+      <g id="motas"></g>
+      <!-- 0 · gancho: cesta en el río -->
+      <g id="s0" transform="translate(540 960)">
+        <circle cx="260" cy="-520" r="110" fill="#FFE08A" opacity=".9"/>
+        <rect x="-700" y="80" width="1400" height="700" fill="url(#g-rio)"/>
+        <g id="j0"></g>
+        <g id="ces0"><use href="#cesta" transform="scale(2.2)"/><use href="#bebe" transform="translate(0 -16) scale(1.3)"/></g>
+        <text id="q0" x="0" y="-260" text-anchor="middle" style="font-family:Bricolage;font-size:380px;fill:#FFC23B;font-weight:800">?</text>
+      </g>
+      <!-- 1 · la orden del faraón -->
+      <g id="s1" transform="translate(1940 960)">
+        <path d="M-700 200 Q0 170 700 200 V800 H-700 Z" fill="#D8A860"/>
+        <g transform="translate(-100 200) scale(2.2)"><use href="#persona"/><path d="M-34 -132 L-40 -180 Q0 -200 40 -180 L34 -132 Z" fill="#3A6AA8" stroke="#E8C04A" stroke-width="4"/></g>
+        <text x="-100" y="260" text-anchor="middle" class="wl" style="font-size:40px;fill:#5A3A1A;font-weight:800">FARAÓN</text>
+        <g id="ord1" transform="translate(260 -200)"><rect x="-210" y="-150" width="420" height="300" rx="18" fill="#F3E6C4" stroke="#8A6A40" stroke-width="6"/>
+          <text y="-60" text-anchor="middle" style="font-family:Bricolage;font-size:52px;fill:#B8302A;font-weight:800">ORDEN</text>
+          <text y="20" text-anchor="middle" style="font-family:Bricolage;font-size:44px;fill:#3A2A1A;font-weight:800">NIÑOS HEBREOS</text>
+          <text y="90" text-anchor="middle" style="font-family:Bricolage;font-size:56px;fill:#1E6A8A;font-weight:800">→ AL NILO</text></g>
+      </g>
+      <!-- 2 · tres meses escondido -->
+      <g id="s2" transform="translate(3340 960)">
+        <rect x="-700" y="-700" width="1400" height="1500" fill="#1A1420" opacity=".55"/>
+        <path d="M-700 200 H700 V800 H-700 Z" fill="#6A5038"/>
+        <g transform="translate(-40 200) scale(2.3)"><use href="#mujer"/><use href="#bebe" transform="translate(26 -64) scale(.6)"/></g>
+        <g id="cal2"></g>
+        <text id="t3m" x="0" y="-420" text-anchor="middle" class="wl" style="font-size:66px;fill:#FFC23B;font-weight:800">3 MESES ESCONDIDO</text>
+      </g>
+      <!-- 3 · la cesta de papiro, betún y brea -->
+      <g id="s3" transform="translate(4740 960)">
+        <rect x="-700" y="120" width="1400" height="700" fill="url(#g-rio)"/>
+        <g id="j3"></g>
+        <g id="ces3"><use href="#cesta" transform="scale(2.4)"/><ellipse id="bet3" cx="0" cy="60" rx="160" ry="26" fill="#1A1410" opacity="0"/><use id="beb3" href="#bebe" transform="translate(0 -18) scale(1.4)"/></g>
+        <text id="tPap" x="0" y="-440" text-anchor="middle" class="wl" style="font-size:62px;fill:#F4F0E6;font-weight:800">CESTA DE PAPIRO</text>
+        <text id="tBet" x="0" y="-360" text-anchor="middle" class="wl" style="font-size:52px;fill:#FFC23B;font-weight:800">+ BETÚN Y BREA</text>
+        <text id="tJun" x="0" y="560" text-anchor="middle" class="wl" style="font-size:56px;fill:#F4F0E6;font-weight:800">ENTRE LOS JUNCOS</text>
+      </g>
+      <!-- 4 · la hija del faraón -->
+      <g id="s4" transform="translate(6140 960)">
+        <rect x="-700" y="160" width="1400" height="700" fill="url(#g-rio)"/>
+        <g id="j4"></g>
+        <use href="#cesta" transform="translate(-180 220) scale(1.6)"/>
+        <g id="pri4"><use href="#princesa" transform="scale(2.1)"/></g>
+        <text id="tHij" x="0" y="-520" text-anchor="middle" class="wl" style="font-size:58px;fill:#F4F0E6;font-weight:800">LA HIJA DEL FARAÓN</text>
+        <text id="tEnc" x="0" y="-440" text-anchor="middle" class="wl" style="font-size:66px;fill:#FFC23B;font-weight:800">LO ENCUENTRA</text>
+      </g>
+      <!-- 5 · la nodriza es su madre -->
+      <g id="s5" transform="translate(7540 960)">
+        <path d="M-700 200 Q0 170 700 200 V800 H-700 Z" fill="#D8A860"/>
+        <g transform="translate(-150 200) scale(1.8)"><use href="#princesa"/></g>
+        <g transform="translate(70 200) scale(1.2)"><use href="#mujer"/></g>
+        <text x="70" y="260" text-anchor="middle" class="wl" style="font-size:34px;fill:#5A3A1A;font-weight:800">HERMANA</text>
+        <g id="mad5" transform="translate(330 200) scale(1.9)"><use href="#mujer"/><use href="#bebe" transform="translate(26 -64) scale(.6)"/></g>
+        <circle id="hal5" cx="330" cy="-20" r="230" fill="#FFE08A" opacity="0"/>
+        <text id="tNod" x="0" y="-460" text-anchor="middle" class="wl" style="font-size:62px;fill:#F4F0E6;font-weight:800">¿UNA NODRIZA?</text>
+        <text id="tMad" x="0" y="-380" text-anchor="middle" class="wl" style="font-size:74px;fill:#FFC23B;font-weight:800">¡SU PROPIA MADRE!</text>
+      </g>
+      <!-- 6 · criado en el palacio -->
+      <g id="s6" transform="translate(8940 960)">
+        <path d="M-700 200 H700 V800 H-700 Z" fill="#D8A860"/>
+        <g transform="translate(0 200) scale(1.3)"><rect x="-260" y="-260" width="520" height="260" fill="#E8D4A8" stroke="#8A7A50" stroke-width="5"/><path d="M-260 -260 L-290 -290 H290 L260 -260 Z" fill="#C8B080"/>
+          <g fill="#F6EAC8" stroke="#B8A070" stroke-width="2"><rect x="-230" y="-250" width="36" height="250"/><rect x="-140" y="-250" width="36" height="250"/><rect x="104" y="-250" width="36" height="250"/><rect x="194" y="-250" width="36" height="250"/></g>
+          <rect x="-50" y="-130" width="100" height="130" fill="#3A2A1A"/></g>
+        <text id="tCon" x="0" y="-480" text-anchor="middle" class="wl" style="font-size:60px;fill:#F4F0E6;font-weight:800">EL NIÑO CONDENADO…</text>
+        <text id="tPal" x="0" y="-400" text-anchor="middle" class="wl" style="font-size:66px;fill:#FFC23B;font-weight:800">CRIADO EN EL PALACIO</text>
+      </g>
+    </g></g></svg>
+  <div id="titular" class="titular" style="top:110px;font-size:76px;text-shadow:0 8px 30px rgba(0,0,0,.65)">¿Por qué Moisés acabó<br><em>en una cesta en el río?</em></div>
+  <div id="cBib" class="callout"><span class="dot" style="background:#C08BFF;color:#C08BFF"></span><div><small>SEGÚN LA BIBLIA</small>ÉXODO 1–2</div></div>
+  <div id="subs"></div><div id="barraP" class="progreso"></div>
+</div>
+<script>
+X.listo(() => {
+  const $ = K.$, S = X.seg, C = X.C, mk = K.mk;
+  const e = (f, n) => X.debe(X.en(f, n), f);
+  const A = { porque: e('Porque'), nilo: e('Nilo'), asi: e('Así'), tres: e('tres'), despues: e('Después'), papiro: e('papiro,'), betun: e('betún'), dejo: e('dejó'), juncos: e('juncos.'), y: e('justo'), hija: e('hija'), encontro: e('encontró,'), hermana: e('hermana'), nodriza: e('nodriza…'), madre: e('propia') + 0.3, el: e('condenado'), palacio: e('palacio.') };
+  K.motas($('motas'), 70, 2015, -1400, 11000);
+  [['j0', -620, -330, 120], ['j0', 330, 620, 120], ['j3', -640, -260, 160], ['j3', 260, 640, 160], ['j4', -660, -260, 200]].forEach(([id, a, b, y]) => { for (let x = a; x <= b; x += 34) mk('use', { href: '#junco', transform: `translate(${x} ${y}) scale(${(0.9 + ((x * 7) % 5) / 10).toFixed(2)})` }, $(id)); });
+  for (let i = 0; i < 3; i++) { const g = mk('g', { id: 'c' + i, transform: `translate(${190 + i * 150} -100)` }, $('cal2')); mk('rect', { x: -60, y: -70, width: 120, height: 140, rx: 10, fill: '#F3EEE6' }, g); mk('rect', { x: -60, y: -70, width: 120, height: 36, rx: 10, fill: '#E2504A' }, g); const t = mk('text', { y: 50, 'text-anchor': 'middle', style: 'font-family:Bricolage;font-size:64px;fill:#2A2A2A;font-weight:800' }, g); t.textContent = i + 1; }
+  const cam = [
+    { t: 0, x: 540, y: 960, z: 1.0, r: -0.5, rx: 3, ry: -4 },
+    { t: 0.3, x: 540, y: 940, z: 1.06, r: 0.5, rx: 2, ry: 4, dur: 2.4 },
+    { t: A.porque - 0.5, x: 1940, y: 900, z: 0.94, r: -0.3, rx: 3, ry: 4, dur: 1.1 },
+    { t: A.asi - 0.4, x: 3340, y: 900, z: 0.94, r: 0.3, rx: 0, ry: -3, dur: 1.1 },
+    { t: A.despues - 0.4, x: 4740, y: 900, z: 0.92, r: -0.3, rx: 2, ry: 4, dur: 1.1 },
+    { t: A.y - 0.4, x: 6140, y: 900, z: 0.92, r: 0.3, rx: 0, ry: -3, dur: 1.1 },
+    { t: A.hermana - 0.6, x: 7540, y: 900, z: 0.92, r: -0.2, rx: 1, ry: 2, dur: 1.1 },
+    { t: A.el - 0.5, x: 8940, y: 900, z: 0.92, r: 0.3, rx: 2, ry: -3, dur: 1.1 },
+  ];
+  [A.nilo, A.tres, A.papiro, A.betun, A.juncos, A.hija, A.encontro, A.nodriza, A.madre, A.palacio].forEach((t) => X.sonido(t, 'pop', 0.42));
+  X.sonido(A.madre, 'notificacion', 0.4);
+  const base = K.base({ cam, color: '#FFC23B', semilla: 2016,
+    claves: ['río?', 'faraón', 'Nilo', 'tres', 'meses.', 'cesta', 'papiro,', 'betún', 'juncos.', 'hija', 'nodriza…', 'madre.', 'condenado', 'palacio.'],
+    callouts: [['cBib', A.porque, A.el - 0.3]],
+    bolt: { sale: A.porque - 0.3, mid: [A.porque + 0.2, A.el - 0.6, 'piensa', 'explica'], fin: A.el - 0.6, adios: A.palacio - 0.6 } });
+  return (t) => {
+    base(t);
+    $('ces0').setAttribute('transform', `translate(${(-80 + 20 * t).toFixed(1)} ${(160 + 12 * Math.sin(t * 2)).toFixed(1)}) rotate(${(4 * Math.sin(t * 1.4)).toFixed(2)})`);
+    $('q0').setAttribute('transform', `scale(${(1 + 0.05 * Math.sin(t * 4)).toFixed(3)})`);
+    K.vis('ord1', t, A.nilo - 1.2, null);
+    K.vis('t3m', t, A.tres - 0.3, null); [0, 1, 2].forEach((i) => K.vis('c' + i, t, A.tres + i * 0.25, null));
+    K.vis('tPap', t, A.papiro - 0.6, null); K.vis('tBet', t, A.betun - 0.3, null); K.vis('tJun', t, A.juncos - 0.5, null);
+    $('bet3').setAttribute('opacity', (0.75 * C.suave(S(t, A.betun - 0.2, A.betun + 0.4))).toFixed(2));
+    const kd = C.inOut(S(t, A.dejo - 0.2, A.juncos + 0.2)); $('ces3').setAttribute('transform', `translate(0 ${(-160 + 330 * kd + 8 * Math.sin(t * 2)).toFixed(1)})`);
+    K.vis('tHij', t, A.hija - 0.4, null); K.vis('tEnc', t, A.encontro - 0.3, null);
+    const kp = C.inOut(S(t, A.y, A.hija + 0.4)); $('pri4').setAttribute('transform', `translate(${(520 - 360 * kp).toFixed(0)} 200)`);
+    K.vis('tNod', t, A.nodriza - 0.8, null); K.vis('tMad', t, A.madre - 0.5, null); K.vis('mad5', t, A.madre - 0.6, null); $('hal5').setAttribute('opacity', (0.22 * C.suave(S(t, A.madre - 0.3, A.madre + 0.3))).toFixed(2));
+    K.vis('tCon', t, A.el - 0.2, null); K.vis('tPal', t, A.palacio - 0.6, null);
+  };
+});
+</script>
+</body></html>

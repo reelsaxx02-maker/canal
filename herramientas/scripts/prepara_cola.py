@@ -24,7 +24,7 @@ for d in dirs:
     n = len(cola['videos']) + 1
     nombre = f'{n:03d}-{slug(d.name.split(" · ", 1)[-1])}.mp4'
     dst = VID / nombre
-    largo = ' · G' in d.name   # episodios horizontales de «La Biblia explicada» (solo YouTube y Facebook)
+    largo = bool(re.search(r' · [GEHIJKLM]\d\d ', d.name))   # episodios largos horizontales (G=Génesis, E=Éxodo, ...)
     q = ['-crf', '27', '-maxrate', '1900k', '-bufsize', '3800k'] if largo else ['-crf', '21', '-maxrate', '6M', '-bufsize', '12M']
     if not dst.exists():
         subprocess.run(['nice', '-n', '10', 'ffmpeg', '-y', '-v', 'error', '-i', str(d / 'resultados/video-final.mp4'),
