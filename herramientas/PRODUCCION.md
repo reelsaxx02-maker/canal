@@ -52,3 +52,21 @@ Además, en cada guion y escena:
   cada 45-60 s una «interrupción»: pregunta al público, «¿lo sabías?», mini-reto, comparación antes/ahora o un mapa que vuela;
   guion con frases cortas, preguntas y giros («pero aquí viene lo curioso…»); la voz con etiquetas [excited]/[whispers] en los giros.
 - Antes del render final, vista previa de un tramo con `node ../_horizontal/clip.mjs "$PWD" <desde> <hasta> salida.mp4 [v]` y revisarla.
+
+## Cómo contar la historia en los largos (pedido por el usuario el 15-dic: «que las historias sean más entretenidas, que los espectadores se queden a ver la historia»)
+El largo es una HISTORIA contada como una serie, no una clase. Estructura obligatoria del guion:
+1. **Arranque en caliente (0:00-0:30):** empezar en el momento más dramático del episodio, en presente y con detalles que se ven y se oyen
+   («Un pastor de 80 años ve un arbusto en llamas… y el fuego no lo quema»). Nada de «Bienvenido» antes del gancho: primero la escena,
+   luego una frase de presentación de 5 s («Esto es La Biblia explicada, episodio…»).
+2. **Promesa / bucle abierto:** en los primeros 30 s, plantear 1-2 preguntas que solo se responden al final
+   («…y al final verás por qué ese nombre todavía se discute hoy»). Pagarlas siempre al final.
+3. **Personajes con deseo y obstáculo:** quién quiere qué, qué se lo impide, qué arriesga. Emociones (miedo, duda, rabia, alivio),
+   frases citadas del texto bíblico como diálogo, lugares que se describen con los sentidos (calor, polvo, ruido del Nilo).
+4. **Actos de 60-90 s que terminan en mini-suspense:** «Pero entonces el faraón hizo algo que nadie esperaba…», «Y aquí la historia da un giro».
+5. **Pausas de detective cortas (máx. 30-40 s):** Bolt corta la historia para el dato de historia/arqueología/hipótesis
+   («Espera, ¿esto pasó de verdad? Mira lo que han encontrado…») y se vuelve enseguida al relato.
+6. **Bolt como compañero del espectador:** hace las preguntas que el público se hace, reacciona (sorpresa, duda) y anticipa.
+7. **Clímax y cierre:** el momento más fuerte cerca del final, se paga la promesa del principio y se termina con un
+   «en el próximo episodio…» que deje ganas (avance concreto del siguiente), más la pregunta para comentarios.
+Ritmo de escritura: frases de 6-14 palabras, preguntas retóricas, presente narrativo en las escenas, contrastes («era príncipe… y acabó pastor»).
+Respeto siempre: el relato se cuenta como lo cuenta el texto («según el Éxodo…»), sin burlas ni sensacionalismo; los datos con fuente.
