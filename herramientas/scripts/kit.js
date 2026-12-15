@@ -23,8 +23,26 @@
     const pp = X.primerPlano($('lienzo'), { n: 6, tipo: 'bokeh', color: o.color || '#FFB13B', semilla: o.semilla || 7, prof: [1.7, 2.5], blur: [24, 40], op: [0.04, 0.08] });
     const bolt = Bolt.capa($('lienzo'));
     const b = o.bolt;
+    // ritmo: golpes de zoom (o.golpes + cada rótulo), destello y barrido en cada cambio de plano
+    const golpes = [...(o.golpes || []), ...(o.callouts || []).map((c) => c[1])].sort((p, q) => p - q);
+    golpes.forEach((g) => X.sonido(g, 'pop', 0.35));
+    const cortes = o.cam.slice(2).map((c) => c.t - (c.dur ?? 1.1) * 0.5);
+    const flash = document.createElement('div');
+    flash.style.cssText = 'position:absolute;inset:0;background:#FFF;pointer-events:none;opacity:0;z-index:5';
+    $('lienzo').appendChild(flash);
+    const mundo = $('mundo-svg');
+    const POSES = [['contento', 'explica'], ['picaro', 'senala'], ['sorpresa', 'quieto'], ['piensa', 'piensa'], ['contento', 'lupa']];
+    const gest = []; if (b.mid) { let i = 0; for (let tg = b.mid[0] + 3.5; tg < b.mid[1] - 1.2; tg += 3.8) gest.push([tg, ...POSES[i++ % POSES.length]]); }
     return (t) => {
       X.camara($('cam'), t, o.cam);
+      let z = 1, sx = 0, sy = 0, bl = 0, fl = 0;
+      golpes.forEach((g) => { const u = t - g; if (u > -0.05 && u < 0.5) { const k = Math.sin(Math.PI * Math.min(1, Math.max(0, u / 0.5))); z += 0.06 * k; sx += 9 * k * Math.sin(u * 60); sy += 7 * k * Math.cos(u * 47); } });
+      cortes.forEach((c) => { const u = Math.abs(t - c); if (u < 0.3) { const k = 1 - u / 0.3; bl = Math.max(bl, 10 * k); fl = Math.max(fl, 0.25 * k * k); } });
+      mundo.style.transform = `translate(${sx.toFixed(1)}px,${sy.toFixed(1)}px) scale(${z.toFixed(4)})`;
+      mundo.style.filter = bl > 0.2 ? `blur(${bl.toFixed(1)}px)` : '';
+      flash.style.opacity = fl.toFixed(3);
+      let gEx = b.mid ? b.mid[2] : 'piensa', gPose = b.mid ? b.mid[3] : 'piensa', salto = 0;
+      gest.forEach(([tg, e2, p2]) => { if (t >= tg) { gEx = e2; gPose = p2; const u = t - tg; if (u < 0.4) salto = Math.sin(Math.PI * u / 0.4); } });
       $('barraP').style.width = (100 * t / X.dur).toFixed(2) + '%';
       pp(t); grano(t);
       (o.callouts || []).forEach(([id, a, z]) => X.anima($(id), t, { entra: a, dur: 0.6, sale: z, desde: { x: -60, y: 0, blur: 14, s: 0.9 }, curva: 'blando' }));
@@ -32,7 +50,7 @@
       const bM = b.mid ? C.out(S(t, b.mid[0] - 0.2, b.mid[0] + 0.3)) * (1 - C.in(S(t, b.mid[1] - 0.4, b.mid[1]))) : 0;
       const bF = C.out(S(t, b.fin, b.fin + 0.6));
       if (t < b.sale) bolt.dibuja(t, { x: 900 + 340 * (1 - bIn) + 340 * bOut, y: 1450, s: 1.25, ex: 'picaro', pose: 'senala', inclina: -4, op: bIn * (1 - bOut), blur: 10 * (1 - bIn) });
-      else if (t < b.fin) bolt.dibuja(t, { x: 140 - 320 * (1 - bM), y: 1450, s: 0.95, ex: b.mid ? b.mid[2] : 'piensa', pose: b.mid ? b.mid[3] : 'piensa', op: bM, mudo: true });
+      else if (t < b.fin) bolt.dibuja(t, { x: 140 - 320 * (1 - bM), y: 1450 - 24 * salto, s: 0.95, ex: gEx, pose: gPose, op: bM, mudo: true });
       else bolt.dibuja(t, { x: 900 + 340 * (1 - bF), y: 1450, s: 1.2, ex: t > b.adios - 0.3 ? 'guino' : 'contento', pose: t > b.adios - 0.4 ? 'saluda' : 'explica', op: bF, blur: 10 * (1 - bF) });
       X.anima($('titular'), t, { entra: 0, sale: b.sale - 0.5, desde: { y: -40, blur: 18, s: 0.94 }, curva: 'firme' });
       subs.dibuja(t);

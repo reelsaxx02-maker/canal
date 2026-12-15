@@ -40,3 +40,15 @@ Antes de generar voz: `account_get_usage`; si no llega para todo, hacer lo que q
 Ver `regla_variedad` en produccion.json. Los cortos marcados `especial` usan la voz de su campo `voz` (id ElevenLabs, eleven_v4, prompt "[curious] " + texto)
 y el estilo de su campo `estilo`: fondo, paleta, trazo y texturas completamente distintos (crear el estilo en la escena, no en kit.js),
 sin perder a Bolt. Los largos NUNCA cambian: siempre el estilo habitual y la voz de David Martin.
+
+## Ritmo y dinamismo (pedido por el usuario el 15-dic: «más dinámicos, más movimiento, más entretenidos»)
+Los kits (`kit.js` cortos, `kit-h.js` largos) ya hacen solos: golpe de zoom con temblor + «pop» en cada rótulo y en `o.golpes`,
+destello y barrido en cada cambio de plano, y Bolt cambia de cara y brazos con un saltito cada ~4-5 s (o con `seg.g=[[t,ex,pose]]`).
+Además, en cada guion y escena:
+- Cortos: un cambio visual cada 1,5-2 s; claves de cámara cada 3-4 s (zoom, giro `r`, inclinación `rx/ry`); `golpes` en 4-6 palabras fuertes;
+  gancho en el primer segundo con movimiento; texto que entra con rebote; contadores, flechas y partículas siempre en marcha.
+- Largos: plano nuevo cada 6-8 s como máximo (≈ 70+ escenas en 8-9 min), nunca una escena estática: en cada plano al menos 2 cosas
+  moviéndose (personajes que caminan, agua, polvo, rutas que se trazan, cámara que viaja); `golpes` en los datos sorprendentes;
+  cada 45-60 s una «interrupción»: pregunta al público, «¿lo sabías?», mini-reto, comparación antes/ahora o un mapa que vuela;
+  guion con frases cortas, preguntas y giros («pero aquí viene lo curioso…»); la voz con etiquetas [excited]/[whispers] en los giros.
+- Antes del render final, vista previa de un tramo con `node ../_horizontal/clip.mjs "$PWD" <desde> <hasta> salida.mp4 [v]` y revisarla.
