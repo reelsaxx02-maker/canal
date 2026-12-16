@@ -70,3 +70,16 @@ El largo es una HISTORIA contada como una serie, no una clase. Estructura obliga
    «en el próximo episodio…» que deje ganas (avance concreto del siguiente), más la pregunta para comentarios.
 Ritmo de escritura: frases de 6-14 palabras, preguntas retóricas, presente narrativo en las escenas, contrastes («era príncipe… y acabó pastor»).
 Respeto siempre: el relato se cuenta como lo cuenta el texto («según el Éxodo…»), sin burlas ni sensacionalismo; los datos con fuente.
+
+## Largos de temas interesantes (desde el 16-dic)
+
+Lo pidió el usuario: «que los vídeos largos sean más dinámicos y ricos a la vista, interesantes, que inciten a quedarse hasta el final; que expliquen cosas, hechos históricos». Los largos de la Biblia están en pausa (no se borran, no se publican).
+
+- **Temas**: hechos históricos, misterios reales, grandes obras e inventos, «cómo funciona por dentro». Lista en produccion.json → largos_temas_interesantes. Uno cada 3 días.
+- **Gancho (0-30 s)**: empieza en el momento más fuerte (la explosión, el robo, el instante del desastre) y lanza la pregunta que se responde al final («¿Por qué nadie huyó a tiempo? Lo descubrirás al final»).
+- **Bucles abiertos**: siempre hay una pregunta pendiente; al cerrar una, abre otra («pero lo más raro aún no ha pasado…»).
+- **Riqueza visual**: cada 6-8 s algo nuevo; usa mapas animados, líneas de tiempo, reconstrucciones en sección, comparaciones de tamaño (contra un campo de fútbol, un edificio, una persona), contadores que suben, antes/ahora, primeros planos de objetos y documentos, cuenta atrás. Mínimo 2 cosas en movimiento por plano, cámara siempre viva, profundidad.
+- **Bolt** acompaña en todas las escenas: pregunta lo que pensaría el público, reacciona y señala.
+- **Ritmo**: actos de 60-90 s con mini-suspense al final; cada 45-60 s una interrupción (dato «¿lo sabías?», reto, pregunta al público).
+- **Final**: clímax, la respuesta prometida, una frase que se recuerde y la invitación a comentar y suscribirse.
+- **Rigor**: una fuente con URL por dato. Sucesos con víctimas: rótulo «recreación», figuras genéricas sin cara, sin morbo.
