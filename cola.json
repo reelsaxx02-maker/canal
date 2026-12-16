@@ -1662,7 +1662,8 @@
    "facebook": null,
    "fecha": null,
    "largo": true,
-   "miniatura": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/miniaturas/genesis-06.jpg"
+   "miniatura": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/miniaturas/genesis-06.jpg",
+   "pausado": true
   },
   {
    "n": 101,
@@ -1678,7 +1679,8 @@
    "facebook": null,
    "fecha": null,
    "largo": true,
-   "miniatura": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/miniaturas/genesis-07.jpg"
+   "miniatura": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/miniaturas/genesis-07.jpg",
+   "pausado": true
   },
   {
    "n": 102,
@@ -1694,7 +1696,8 @@
    "facebook": null,
    "fecha": null,
    "largo": true,
-   "miniatura": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/miniaturas/genesis-08.jpg"
+   "miniatura": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/miniaturas/genesis-08.jpg",
+   "pausado": true
   },
   {
    "n": 103,
@@ -1710,7 +1713,8 @@
    "facebook": null,
    "fecha": null,
    "largo": true,
-   "miniatura": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/miniaturas/genesis-09.jpg"
+   "miniatura": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/miniaturas/genesis-09.jpg",
+   "pausado": true
   },
   {
    "n": 104,
@@ -1726,7 +1730,8 @@
    "facebook": null,
    "fecha": null,
    "largo": true,
-   "miniatura": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/miniaturas/genesis-10.jpg"
+   "miniatura": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/miniaturas/genesis-10.jpg",
+   "pausado": true
   },
   {
    "n": 105,
@@ -1770,7 +1775,8 @@
    "facebook": null,
    "fecha": null,
    "largo": true,
-   "miniatura": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/miniaturas/exodo-01.jpg"
+   "miniatura": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/miniaturas/exodo-01.jpg",
+   "pausado": true
   }
  ]
 }

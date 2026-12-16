@@ -13,63 +13,72 @@
    "titulo": "La zarza ardiente y el nombre de Dios",
    "caps": "Éx 3–4",
    "hecho": false,
-   "formato": "qué dice el texto original (palabras hebreas clave)"
+   "formato": "qué dice el texto original (palabras hebreas clave)",
+   "pausado": true
   },
   {
    "ep": "Éxodo 3",
    "titulo": "Las diez plagas de Egipto",
    "caps": "Éx 5–11",
    "hecho": false,
-   "formato": "mitos y realidad"
+   "formato": "mitos y realidad",
+   "pausado": true
   },
   {
    "ep": "Éxodo 4",
    "titulo": "La primera Pascua y la salida de Egipto",
    "caps": "Éx 12–13",
    "hecho": false,
-   "formato": "cronología paso a paso"
+   "formato": "cronología paso a paso",
+   "pausado": true
   },
   {
    "ep": "Éxodo 5",
    "titulo": "El cruce del mar Rojo",
    "caps": "Éx 14–15",
    "hecho": false,
-   "formato": "5 preguntas que todos se hacen"
+   "formato": "5 preguntas que todos se hacen",
+   "pausado": true
   },
   {
    "ep": "Éxodo 6",
    "titulo": "Maná, codornices y agua de la roca",
    "caps": "Éx 16–18",
    "hecho": false,
-   "formato": "relato con mapa del viaje"
+   "formato": "relato con mapa del viaje",
+   "pausado": true
   },
   {
    "ep": "Éxodo 7",
    "titulo": "El Sinaí y los diez mandamientos",
    "caps": "Éx 19–24",
    "hecho": false,
-   "formato": "qué dice el texto original (palabras hebreas clave)"
+   "formato": "qué dice el texto original (palabras hebreas clave)",
+   "pausado": true
   },
   {
    "ep": "Éxodo 8",
    "titulo": "El becerro de oro",
    "caps": "Éx 32–34",
    "hecho": false,
-   "formato": "mitos y realidad"
+   "formato": "mitos y realidad",
+   "pausado": true
   },
   {
    "ep": "Éxodo 9",
    "titulo": "El tabernáculo y el arca de la alianza",
    "caps": "Éx 25–31; 35–40",
    "hecho": false,
-   "formato": "por dentro: maqueta y planos"
+   "formato": "por dentro: maqueta y planos",
+   "pausado": true
   },
   {
    "ep": "Levítico 1",
    "titulo": "Levítico: sacrificios, pureza y el Día de la Expiación",
    "caps": "Lv 1–16",
    "hecho": false,
-   "formato": "5 preguntas que todos se hacen"
+   "formato": "5 preguntas que todos se hacen",
+   "pausado": true
   }
  ],
  "cortos": [
@@ -219,5 +228,48 @@
   "papel recortado tipo collage, con sombras y texturas de cartulina",
   "acuarela suave con manchas y bordes irregulares",
   "cómic con tramas, viñetas y contornos gruesos"
- ]
+ ],
+ "largos_temas_interesantes": [
+  {
+   "titulo": "Pompeya: las últimas 24 horas de una ciudad",
+   "hecho": false
+  },
+  {
+   "titulo": "Cómo se construyeron las pirámides de Egipto",
+   "hecho": false
+  },
+  {
+   "titulo": "El robo de la Mona Lisa: el cuadro que se hizo famoso al desaparecer",
+   "hecho": false
+  },
+  {
+   "titulo": "Apolo 13: cómo volvieron a casa con una nave rota",
+   "hecho": false
+  },
+  {
+   "titulo": "El Titanic: los errores que lo hundieron",
+   "hecho": false
+  },
+  {
+   "titulo": "Cómo funciona Internet por dentro: el viaje de un mensaje",
+   "hecho": false
+  },
+  {
+   "titulo": "La peste negra: cómo cambió el mundo",
+   "hecho": false
+  },
+  {
+   "titulo": "Cómo se fabrica un chip: la cosa más difícil que hace el ser humano",
+   "hecho": false
+  },
+  {
+   "titulo": "El misterio del barco Mary Celeste",
+   "hecho": false
+  },
+  {
+   "titulo": "Cómo se hizo el Canal de Panamá",
+   "hecho": false
+  }
+ ],
+ "nota_largos": "16-dic: el usuario paró los largos de la Biblia (quedan 'pausado', NO borrar, por si los vuelve a pedir). Los largos nuevos son de temas interesantes (largos_temas_interesantes), mismo estilo, voz y Bolt, más de 8 minutos, y salen UNO CADA 3 DÍAS."
 }
