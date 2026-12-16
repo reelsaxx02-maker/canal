@@ -270,7 +270,12 @@
    "titulo": "El agua caliente no se acaba: se mezcla. 🚿🔥",
    "leyenda": "El agua caliente no se acaba: se mezcla. 🚿🔥\n\nDentro de tu termo, el agua caliente flota arriba y la fría entra por abajo. Mientras te duchas, la frontera entre las dos sube hasta la salida… y por eso de repente sale templada. Con los años, la cal cubre la resistencia y tarda cada vez más en calentar.\n\n¿Cada vez te dura menos? Una revisión para quitar la cal y comprobar el ánodo de magnesio lo arregla.\n\n#fyp #fontanería #termoeléctrico #aguacaliente",
    "estado": "pendiente",
-   "youtube": null,
+   "youtube": {
+    "id": "470510504",
+    "fecha": "2026-12-19 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "instagram": {
     "id": "470509800",
     "fecha": "2026-12-17 21:00",
@@ -299,7 +304,12 @@
    "titulo": "Un ascensor casi no puede caer. Así lo evita 🛗",
    "leyenda": "Un ascensor casi no puede caer. Así lo evita 🛗\n\nCuelga de varios cables (cada uno podría sostenerlo solo), tiene un contrapeso y, si baja demasiado rápido, unas cuñas se clavan en los raíles. Este freno lo inventó Elisha Otis, que en 1854 mandó cortar la cuerda delante del público. No cayó.\n\n#fyp #ciencia #ingenieria #historia",
    "estado": "pendiente",
-   "youtube": null,
+   "youtube": {
+    "id": "470510611",
+    "fecha": "2026-12-19 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "instagram": {
     "id": 467118769,
     "fecha": "2026-12-16 18:00",
@@ -416,10 +426,25 @@
    "leyenda": "Un bandido te explica cómo se abre un candado 🔒\n\nDetrás de la rueda hay tres discos con una muesca cada uno. Al girar en un sentido, en el otro y otra vez al revés colocas cada disco en su sitio. Cuando las tres muescas se alinean, una pieza cae… y suelta el gancho.\n\nCon 64.000 combinaciones posibles, adivinarla lleva muchísimo tiempo.\n\n#fyp #comofunciona #ciencia #curiosidades",
    "estado": "pendiente",
    "youtube": null,
-   "instagram": null,
-   "tiktok": null,
+   "instagram": {
+    "id": "470510434",
+    "fecha": "2026-12-19 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "470510534",
+    "fecha": "2026-12-19 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null,
-   "facebook": null
+   "facebook": {
+    "id": "470510534",
+    "fecha": "2026-12-19 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   }
   },
   {
    "n": 15,
@@ -430,10 +455,25 @@
    "leyenda": "Nunca has visto la otra cara de la Luna 🌕\n\nSí gira: tarda unos 27 días en dar una vuelta sobre sí misma, justo lo mismo que en dar la vuelta a la Tierra. La gravedad de la Tierra la fue frenando hasta dejarla así. Y no, la cara oculta no está a oscuras.\n\n#fyp #ciencia #espacio #luna",
    "estado": "pendiente",
    "youtube": null,
-   "instagram": null,
-   "tiktok": null,
+   "instagram": {
+    "id": "470510559",
+    "fecha": "2026-12-19 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "470510635",
+    "fecha": "2026-12-19 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null,
-   "facebook": null
+   "facebook": {
+    "id": "470510635",
+    "fecha": "2026-12-19 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   }
   },
   {
    "n": 16,
