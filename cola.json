@@ -338,7 +338,12 @@
    "titulo": "Una bola de hierro se hunde. Un barco de hierro, no 🚢",
    "leyenda": "Una bola de hierro se hunde. Un barco de hierro, no 🚢\n\nEl truco está en la forma: el barco es hueco y aparta muchísima agua, y el agua empuja hacia arriba tanto como pesa esa agua apartada.\n\n¿Lo sabías? 👇\n\n#fyp #ciencia #física #barcos",
    "estado": "pendiente",
-   "youtube": null,
+   "youtube": {
+    "id": "470510902",
+    "fecha": "2026-12-20 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "instagram": {
     "id": 467118827,
     "fecha": "2026-12-16 21:00",
@@ -367,7 +372,12 @@
    "titulo": "Seguro que bostezas antes de que acabe este vídeo 🥱",
    "leyenda": "Seguro que bostezas antes de que acabe este vídeo 🥱\n\nLa hipótesis con más apoyo: bostezar refresca el cerebro. ¿Y por qué se contagia? Aún no se sabe del todo… pero basta con ver bostezar a alguien.\n\n¿Has bostezado? Dímelo en comentarios 👇\n\n#fyp #ciencia #cerebro #curiosidades",
    "estado": "pendiente",
-   "youtube": null,
+   "youtube": {
+    "id": "470511019",
+    "fecha": "2026-12-20 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "instagram": {
     "id": "470510005",
     "fecha": "2026-12-18 18:00",
@@ -484,10 +494,25 @@
    "leyenda": "Tienes un hongo en la cabeza. Todos lo tenemos 🍄\n\nSe llama Malassezia y se come la grasa de tu piel. En algunas personas, el ácido que suelta irrita la piel, que se renueva más rápido y se despega en escamas: la caspa.\n\nNo es falta de higiene. Un champú anticaspa ayuda; si no mejora, consulta a un dermatólogo.\n\nInformación general, no consejo médico.\n\n#fyp #ciencia #salud #caspa",
    "estado": "pendiente",
    "youtube": null,
-   "instagram": null,
-   "tiktok": null,
+   "instagram": {
+    "id": "470510833",
+    "fecha": "2026-12-20 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "470510939",
+    "fecha": "2026-12-20 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null,
-   "facebook": null
+   "facebook": {
+    "id": "470510939",
+    "fecha": "2026-12-20 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   }
   },
   {
    "n": 17,
@@ -498,10 +523,25 @@
    "leyenda": "La cebolla se defiende con un gas 🧅💨\n\nAl cortarla rompes sus células: dos sustancias que estaban separadas se mezclan y una enzima las convierte en un gas que irrita tus ojos. Tu cerebro cree que hay peligro… y abre el grifo de las lágrimas.\n\nTruco: cuchillo bien afilado, corta despacio y con el extractor encendido.\n\n#fyp #ciencia #cocina #curiosidades",
    "estado": "pendiente",
    "youtube": null,
-   "instagram": null,
-   "tiktok": null,
+   "instagram": {
+    "id": "470510976",
+    "fecha": "2026-12-20 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "470511060",
+    "fecha": "2026-12-20 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null,
-   "facebook": null
+   "facebook": {
+    "id": "470511060",
+    "fecha": "2026-12-20 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   }
   },
   {
    "n": 18,
