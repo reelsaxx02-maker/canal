@@ -2688,8 +2688,18 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "instagram": "omitido: solo YouTube y Facebook",
-   "tiktok": "omitido: solo YouTube y Facebook",
+   "instagram": {
+    "id": 474020773,
+    "fecha": "2027-01-24 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 474020773,
+    "fecha": "2027-01-24 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "facebook": {
     "id": "474012859",
     "fecha": "2027-01-24 21:00",
@@ -2712,8 +2722,18 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "instagram": "omitido: solo YouTube y Facebook",
-   "tiktok": "omitido: solo YouTube y Facebook",
+   "instagram": {
+    "id": 474020872,
+    "fecha": "2027-01-25 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 474020872,
+    "fecha": "2027-01-25 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "facebook": {
     "id": "474013083",
     "fecha": "2027-01-25 18:00",
@@ -2736,8 +2756,18 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "instagram": "omitido: solo YouTube y Facebook",
-   "tiktok": "omitido: solo YouTube y Facebook",
+   "instagram": {
+    "id": 474020976,
+    "fecha": "2027-01-25 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 474020976,
+    "fecha": "2027-01-25 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "facebook": {
     "id": "474013159",
     "fecha": "2027-01-25 21:00",
@@ -2760,8 +2790,18 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "instagram": "omitido: solo YouTube y Facebook",
-   "tiktok": "omitido: solo YouTube y Facebook",
+   "instagram": {
+    "id": 474021079,
+    "fecha": "2027-01-26 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 474021079,
+    "fecha": "2027-01-26 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "facebook": {
     "id": "474013261",
     "fecha": "2027-01-26 18:00",
@@ -2784,8 +2824,18 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "instagram": "omitido: solo YouTube y Facebook",
-   "tiktok": "omitido: solo YouTube y Facebook",
+   "instagram": {
+    "id": 474021283,
+    "fecha": "2027-01-26 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 474021283,
+    "fecha": "2027-01-26 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "facebook": {
     "id": "474013341",
     "fecha": "2027-01-26 21:00",
@@ -2808,8 +2858,18 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "instagram": "omitido: solo YouTube y Facebook",
-   "tiktok": "omitido: solo YouTube y Facebook",
+   "instagram": {
+    "id": 474021375,
+    "fecha": "2027-01-27 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 474021375,
+    "fecha": "2027-01-27 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "facebook": {
     "id": "474013585",
     "fecha": "2027-01-27 18:00",
@@ -2832,8 +2892,18 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "instagram": "omitido: solo YouTube y Facebook",
-   "tiktok": "omitido: solo YouTube y Facebook",
+   "instagram": {
+    "id": 474021610,
+    "fecha": "2027-01-27 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 474021610,
+    "fecha": "2027-01-27 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "facebook": {
     "id": "474013750",
     "fecha": "2027-01-27 21:00",
@@ -2856,8 +2926,18 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "instagram": "omitido: solo YouTube y Facebook",
-   "tiktok": "omitido: solo YouTube y Facebook",
+   "instagram": {
+    "id": 474021771,
+    "fecha": "2027-01-28 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 474021771,
+    "fecha": "2027-01-28 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "facebook": {
     "id": "474014276",
     "fecha": "2027-01-28 18:00",
@@ -2880,8 +2960,18 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "instagram": "omitido: solo YouTube y Facebook",
-   "tiktok": "omitido: solo YouTube y Facebook",
+   "instagram": {
+    "id": 474022315,
+    "fecha": "2027-01-28 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 474022315,
+    "fecha": "2027-01-28 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "facebook": {
     "id": "474014577",
     "fecha": "2027-01-28 21:00",
@@ -2904,8 +2994,18 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "instagram": "omitido: solo YouTube y Facebook",
-   "tiktok": "omitido: solo YouTube y Facebook",
+   "instagram": {
+    "id": 474022687,
+    "fecha": "2027-01-29 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 474022687,
+    "fecha": "2027-01-29 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "facebook": {
     "id": "474014733",
     "fecha": "2027-01-29 18:00",
@@ -2928,8 +3028,18 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "instagram": "omitido: solo YouTube y Facebook",
-   "tiktok": "omitido: solo YouTube y Facebook",
+   "instagram": {
+    "id": 474022847,
+    "fecha": "2027-01-29 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 474022847,
+    "fecha": "2027-01-29 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "facebook": {
     "id": "474014852",
     "fecha": "2027-01-29 21:00",
@@ -2952,8 +3062,18 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "instagram": "omitido: solo YouTube y Facebook",
-   "tiktok": "omitido: solo YouTube y Facebook",
+   "instagram": {
+    "id": 474023018,
+    "fecha": "2027-01-30 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 474023018,
+    "fecha": "2027-01-30 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "facebook": {
     "id": "474014949",
     "fecha": "2027-01-30 18:00",
@@ -2976,8 +3096,18 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "instagram": "omitido: solo YouTube y Facebook",
-   "tiktok": "omitido: solo YouTube y Facebook",
+   "instagram": {
+    "id": 474023551,
+    "fecha": "2027-01-30 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 474023551,
+    "fecha": "2027-01-30 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "facebook": {
     "id": "474015553",
     "fecha": "2027-01-30 21:00",
@@ -3000,8 +3130,18 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "instagram": "omitido: solo YouTube y Facebook",
-   "tiktok": "omitido: solo YouTube y Facebook",
+   "instagram": {
+    "id": 474023688,
+    "fecha": "2027-01-31 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 474023688,
+    "fecha": "2027-01-31 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "facebook": {
     "id": "474015803",
     "fecha": "2027-01-31 18:00",
@@ -3024,8 +3164,18 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "instagram": "omitido: solo YouTube y Facebook",
-   "tiktok": "omitido: solo YouTube y Facebook",
+   "instagram": {
+    "id": 474023896,
+    "fecha": "2027-01-31 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 474023896,
+    "fecha": "2027-01-31 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "facebook": {
     "id": "474016120",
     "fecha": "2027-01-31 21:00",

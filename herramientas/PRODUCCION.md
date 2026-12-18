@@ -86,3 +86,7 @@ Lo pidió el usuario: «que los vídeos largos sean más dinámicos y ricos a la
 
 ## Nichos prioritarios (según estadísticas · ver herramientas/ESTADISTICAS.md)
 Al elegir cortos nuevos, prioriza en este orden: cuerpo humano, coche, física y cielo cotidianos, casa y cocina; y 1 de cada 4, un corto bíblico con gancho de misterio («La Biblia dice… pero…»). Gancho tipo «lo estás haciendo mal» o «dato que sorprende de tu cuerpo». Cada lunes se revisan las estadísticas y se actualiza este orden.
+
+## Redes de los cortos (18-dic)
+- TODOS los cortos, también los de la Biblia, se publican en las 4 redes: Instagram, YouTube, TikTok y Facebook. Nunca marcar un corto como «solo YouTube y Facebook».
+- Solo los vídeos largos se saltan Instagram.
