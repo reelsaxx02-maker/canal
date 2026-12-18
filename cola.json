@@ -1299,11 +1299,31 @@
    "titulo": "Te comes un vaso de agua con azúcar 🍉",
    "leyenda": "Te comes un vaso de agua con azúcar 🍉\n\nLa sandía es un 91 % agua y un 6 % azúcar. La mitad de ese azúcar es fructosa, la más dulce, y en frío sabe aún más dulce. Por eso no tiene mucho azúcar… pero lo notas un montón.\n\nFuentes: USDA, NC State Extension.\n\n#fyp #sandía #ciencia #comida",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
+   "youtube": {
+    "id": "473986591",
+    "fecha": "2027-01-01 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": "473986591",
+    "fecha": "2027-01-01 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "473986591",
+    "fecha": "2027-01-01 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null,
-   "facebook": null
+   "facebook": {
+    "id": "473986591",
+    "fecha": "2027-01-01 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   }
   },
   {
    "n": 41,
@@ -1313,11 +1333,31 @@
    "titulo": "El pez respira agua… y no se ahoga 🐟",
    "leyenda": "El pez respira agua… y no se ahoga 🐟\n\nEl agua tiene unas 25 veces menos oxígeno que el aire. El truco de las branquias: la sangre va en sentido contrario al agua.\n\n¿Lo sabías? 👇\n\n#fyp #ciencia #peces #biología",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
+   "youtube": {
+    "id": "473991021",
+    "fecha": "2027-01-01 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": "473991021",
+    "fecha": "2027-01-01 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "473991021",
+    "fecha": "2027-01-01 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null,
-   "facebook": null
+   "facebook": {
+    "id": "473991021",
+    "fecha": "2027-01-01 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   }
   },
   {
    "n": 42,
