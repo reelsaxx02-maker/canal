@@ -959,11 +959,31 @@
    "titulo": "Cada palomita es una olla a presión que explota 🍿💥",
    "leyenda": "Cada palomita es una olla a presión que explota 🍿💥\n\nDentro de cada grano hay una gotita de agua. Con el calor se convierte en vapor, la presión sube y a unos 180 °C la cáscara revienta. ¿Y el «pop»? No es la cáscara: es el vapor escapando.\n\n#fyp #ciencia #palomitas #curiosidades",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
+   "youtube": {
+    "id": "473971463",
+    "fecha": "2026-12-27 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": "473971463",
+    "fecha": "2026-12-27 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "473971463",
+    "fecha": "2026-12-27 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null,
-   "facebook": null
+   "facebook": {
+    "id": "473971463",
+    "fecha": "2026-12-27 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   }
   },
   {
    "n": 31,
@@ -973,11 +993,31 @@
    "titulo": "Tu pantalla no siente tu dedo: siente tu electricidad ⚡",
    "leyenda": "Tu pantalla no siente tu dedo: siente tu electricidad ⚡\n\nBajo el cristal hay una rejilla invisible con un poco de carga. Tu dedo conduce y la cambia justo en el cruce que toca: ahí está tu dedo. Por eso con guantes normales no funciona.\n\n#fyp #ciencia #tecnologia #movil",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
+   "youtube": {
+    "id": "473972366",
+    "fecha": "2026-12-27 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": "473972366",
+    "fecha": "2026-12-27 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "473972366",
+    "fecha": "2026-12-27 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null,
-   "facebook": null
+   "facebook": {
+    "id": "473972366",
+    "fecha": "2026-12-27 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   }
   },
   {
    "n": 32,
@@ -987,11 +1027,31 @@
    "titulo": "Este chorro no es química: es física 🍬💥",
    "leyenda": "Este chorro no es química: es física 🍬💥\n\nLos caramelos de menta parecen lisos, pero están llenos de poros diminutos. En cada uno nace una burbuja, miles a la vez, y todo el gas del refresco sale de golpe empujando el líquido hacia arriba. La prueba: la acidez no cambia.\n\nSi lo pruebas, hazlo al aire libre 😉\n\n#fyp #ciencia #fisica #experimentos",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
+   "youtube": {
+    "id": "473972404",
+    "fecha": "2026-12-28 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": "473972404",
+    "fecha": "2026-12-28 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "473972404",
+    "fecha": "2026-12-28 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null,
-   "facebook": null
+   "facebook": {
+    "id": "473972404",
+    "fecha": "2026-12-28 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   }
   },
   {
    "n": 33,
@@ -1001,11 +1061,31 @@
    "titulo": "Tu móvil se pone en hora con átomos ⚛️⏱️",
    "leyenda": "Tu móvil se pone en hora con átomos ⚛️⏱️\n\nDentro de un reloj atómico, los átomos de cesio solo reaccionan a una frecuencia exacta: 9.192.631.770 vibraciones = 1 segundo. Los satélites GPS llevan estos relojes a bordo y las redes reparten esa hora hasta tu móvil.\n\nFuentes: NIST, BIPM, GPS.gov.\n\n#fyp #ciencia #física #tecnología",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
+   "youtube": {
+    "id": "473972472",
+    "fecha": "2026-12-28 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": "473972472",
+    "fecha": "2026-12-28 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "473972472",
+    "fecha": "2026-12-28 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null,
-   "facebook": null
+   "facebook": {
+    "id": "473972472",
+    "fecha": "2026-12-28 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   }
   },
   {
    "n": 34,
@@ -1015,11 +1095,31 @@
    "titulo": "Tienes un reloj dentro de la cabeza ⏰🧠",
    "leyenda": "Tienes un reloj dentro de la cabeza ⏰🧠\n\nSon unas 20.000 neuronas en el hipotálamo que marcan un ciclo de unas 24 horas. Cada mañana la luz lo pone en hora, y de noche ordena fabricar melatonina, la hormona del sueño. Por eso el jet lag te desordena: tu reloj sigue con la hora de casa.\n\n#fyp #ciencia #cerebro #sueño",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
+   "youtube": {
+    "id": "473972647",
+    "fecha": "2026-12-29 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": "473972647",
+    "fecha": "2026-12-29 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "473972647",
+    "fecha": "2026-12-29 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null,
-   "facebook": null
+   "facebook": {
+    "id": "473972647",
+    "fecha": "2026-12-29 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   }
   },
   {
    "n": 35,
@@ -1029,11 +1129,31 @@
    "titulo": "Te roban el coche con la llave en tu casa 🔑🚗",
    "leyenda": "Te roban el coche con la llave en tu casa 🔑🚗\n\nLas llaves sin botón abren el coche solo si están cerca. El truco de los ladrones: alargar esa señal desde la puerta de tu casa hasta el coche. Guarda la llave en una funda que bloquee la señal, lejos de la puerta, y desactiva el modo sin llave si tu coche lo permite.\n\nFuentes: RAC, Which?, Policía de West Midlands.\n\n#fyp #seguridad #coches #robo",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
+   "youtube": {
+    "id": "473973134",
+    "fecha": "2026-12-29 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": "473973134",
+    "fecha": "2026-12-29 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "473973134",
+    "fecha": "2026-12-29 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null,
-   "facebook": null
+   "facebook": {
+    "id": "473973134",
+    "fecha": "2026-12-29 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   }
   },
   {
    "n": 36,
