@@ -440,7 +440,12 @@
    "titulo": "Un bandido te explica cómo se abre un candado 🔒",
    "leyenda": "Un bandido te explica cómo se abre un candado 🔒\n\nDetrás de la rueda hay tres discos con una muesca cada uno. Al girar en un sentido, en el otro y otra vez al revés colocas cada disco en su sitio. Cuando las tres muescas se alinean, una pieza cae… y suelta el gancho.\n\nCon 64.000 combinaciones posibles, adivinarla lleva muchísimo tiempo.\n\n#fyp #comofunciona #ciencia #curiosidades",
    "estado": "pendiente",
-   "youtube": null,
+   "youtube": {
+    "id": "474011839",
+    "fecha": "2027-01-22 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "instagram": {
     "id": "470510434",
     "fecha": "2026-12-19 18:00",
@@ -469,7 +474,12 @@
    "titulo": "Nunca has visto la otra cara de la Luna 🌕",
    "leyenda": "Nunca has visto la otra cara de la Luna 🌕\n\nSí gira: tarda unos 27 días en dar una vuelta sobre sí misma, justo lo mismo que en dar la vuelta a la Tierra. La gravedad de la Tierra la fue frenando hasta dejarla así. Y no, la cara oculta no está a oscuras.\n\n#fyp #ciencia #espacio #luna",
    "estado": "pendiente",
-   "youtube": null,
+   "youtube": {
+    "id": "474012036",
+    "fecha": "2027-01-22 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "instagram": {
     "id": "470510559",
     "fecha": "2026-12-19 21:00",
@@ -498,7 +508,12 @@
    "titulo": "Tienes un hongo en la cabeza. Todos lo tenemos 🍄",
    "leyenda": "Tienes un hongo en la cabeza. Todos lo tenemos 🍄\n\nSe llama Malassezia y se come la grasa de tu piel. En algunas personas, el ácido que suelta irrita la piel, que se renueva más rápido y se despega en escamas: la caspa.\n\nNo es falta de higiene. Un champú anticaspa ayuda; si no mejora, consulta a un dermatólogo.\n\nInformación general, no consejo médico.\n\n#fyp #ciencia #salud #caspa",
    "estado": "pendiente",
-   "youtube": null,
+   "youtube": {
+    "id": "474012385",
+    "fecha": "2027-01-23 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "instagram": {
     "id": "470510833",
     "fecha": "2026-12-20 18:00",
@@ -527,7 +542,12 @@
    "titulo": "La cebolla se defiende con un gas 🧅💨",
    "leyenda": "La cebolla se defiende con un gas 🧅💨\n\nAl cortarla rompes sus células: dos sustancias que estaban separadas se mezclan y una enzima las convierte en un gas que irrita tus ojos. Tu cerebro cree que hay peligro… y abre el grifo de las lágrimas.\n\nTruco: cuchillo bien afilado, corta despacio y con el extractor encendido.\n\n#fyp #ciencia #cocina #curiosidades",
    "estado": "pendiente",
-   "youtube": null,
+   "youtube": {
+    "id": "474012672",
+    "fecha": "2027-01-23 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "instagram": {
     "id": "470510976",
     "fecha": "2026-12-20 21:00",
@@ -2090,10 +2110,25 @@
     "id": "ShVAkeutNkw",
     "estado": "privado"
    },
-   "instagram": null,
-   "tiktok": null,
+   "instagram": {
+    "id": "474012789",
+    "fecha": "2027-01-24 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "474012789",
+    "fecha": "2027-01-24 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null,
-   "facebook": null
+   "facebook": {
+    "id": "474012789",
+    "fecha": "2027-01-24 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   }
   },
   {
    "n": 64,
@@ -2647,10 +2682,20 @@
    "titulo": "Diez plagas, una detrás de otra. ¿Una cadena? 🐸",
    "leyenda": "Diez plagas, una detrás de otra. ¿Una cadena? 🐸\nQué cuenta el Éxodo y la hipótesis de las plagas «en dominó».\n\n#fyp #biblia #egipto #historia",
    "estado": "pendiente",
-   "youtube": null,
+   "youtube": {
+    "id": "474012859",
+    "fecha": "2027-01-24 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "instagram": "omitido: solo YouTube y Facebook",
    "tiktok": "omitido: solo YouTube y Facebook",
-   "facebook": null,
+   "facebook": {
+    "id": "474012859",
+    "fecha": "2027-01-24 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null
   },
   {
