@@ -12,7 +12,7 @@ Todo lo del contenedor es temporal. Si falta algo, restaurar desde aquí:
 Carpetas de proyecto: `/home/user/Videos explicativos/<AAAA-MM-DD> · E<nn> <tema>` (largos) y `... · F<nn> <tema>` (cortos),
 para que `prepara_cola.py` (orden alfabético) los meta en orden.
 
-## Largo (horizontal 1920×1080, MÁS DE 8 MIN, ~1300–1500 palabras)
+## Largo (horizontal 1920×1080, ENTRE 4 Y 5 MIN, ~650–800 palabras)
 1. Guion en `voz/parte1..N.txt` (≤ ~4000 caracteres por parte) y `voz.txt` unido. Estructura «La Biblia explicada»:
    gancho → «Bienvenido a La Biblia explicada. Episodio X» → relato → historia/arqueología → debate/hipótesis → cierre con pregunta.
    Rótulos SEGÚN LA BIBLIA / HISTORIA / ARQUEOLOGÍA / HIPÓTESIS. Figuras genéricas sin cara, nunca retrato de Jesús, nada gráfico.
@@ -47,7 +47,7 @@ destello y barrido en cada cambio de plano, y Bolt cambia de cara y brazos con u
 Además, en cada guion y escena:
 - Cortos: un cambio visual cada 1,5-2 s; claves de cámara cada 3-4 s (zoom, giro `r`, inclinación `rx/ry`); `golpes` en 4-6 palabras fuertes;
   gancho en el primer segundo con movimiento; texto que entra con rebote; contadores, flechas y partículas siempre en marcha.
-- Largos: plano nuevo cada 6-8 s como máximo (≈ 70+ escenas en 8-9 min), nunca una escena estática: en cada plano al menos 2 cosas
+- Largos: plano nuevo cada 6-8 s como máximo (≈ 40-50 escenas en 4-5 min), nunca una escena estática: en cada plano al menos 2 cosas
   moviéndose (personajes que caminan, agua, polvo, rutas que se trazan, cámara que viaja); `golpes` en los datos sorprendentes;
   cada 45-60 s una «interrupción»: pregunta al público, «¿lo sabías?», mini-reto, comparación antes/ahora o un mapa que vuela;
   guion con frases cortas, preguntas y giros («pero aquí viene lo curioso…»); la voz con etiquetas [excited]/[whispers] en los giros.
@@ -90,3 +90,7 @@ Al elegir cortos nuevos, prioriza en este orden: cuerpo humano, coche, física y
 ## Redes de los cortos (18-dic)
 - TODOS los cortos, también los de la Biblia, se publican en las 4 redes: Instagram, YouTube, TikTok y Facebook. Nunca marcar un corto como «solo YouTube y Facebook».
 - Solo los vídeos largos se saltan Instagram.
+
+## Duración de los largos (18-dic, lo pidió el usuario)
+- Los vídeos largos duran ENTRE 4 Y 5 MINUTOS (~650–800 palabras, 2-3 partes de voz). Nunca más de 5 min.
+- Motivo: en TikTok la gente no aguanta vídeos de 8 min. Ritmo más rápido: gancho fuerte en los primeros 5 s, un giro o dato sorprendente cada 30-40 s, sin relleno ni repeticiones, y cierre con pregunta.

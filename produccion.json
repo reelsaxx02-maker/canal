@@ -1,5 +1,5 @@
 {
- "nota": "Producción diaria automática: 1 episodio largo (>8 min, horizontal) + 2 cortos (verticales ~50-60 s) siguiendo la Biblia en orden. Marcar 'hecho' al terminar cada uno.",
+ "nota": "Producción diaria automática: 1 episodio largo (4-5 min, horizontal) + 2 cortos (verticales ~50-60 s) siguiendo la Biblia en orden. Marcar 'hecho' al terminar cada uno.",
  "largos": [
   {
    "ep": "Éxodo 1",
@@ -271,5 +271,5 @@
    "hecho": false
   }
  ],
- "nota_largos": "16-dic: el usuario paró los largos de la Biblia (quedan 'pausado', NO borrar, por si los vuelve a pedir). Los largos nuevos son de temas interesantes (largos_temas_interesantes), mismo estilo, voz y Bolt, más de 8 minutos, y salen UNO CADA 3 DÍAS."
+ "nota_largos": "16-dic: el usuario paró los largos de la Biblia (quedan 'pausado', NO borrar, por si los vuelve a pedir). Los largos nuevos son de temas interesantes (largos_temas_interesantes), mismo estilo, voz y Bolt, ENTRE 4 Y 5 MINUTOS (~650-800 palabras; cambio pedido el 18-dic), y salen UNO CADA 3 DÍAS."
 }
