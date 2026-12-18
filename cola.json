@@ -1435,11 +1435,31 @@
    "titulo": "Si este tiburón se para… se ahoga 🦈",
    "leyenda": "Si este tiburón se para… se ahoga 🦈\n\nAlgunos tiburones respiran nadando: el agua entra sola por la boca. Pero otros pueden bombearla quietos. El mito es verdad a medias.\n\n¿Lo sabías? 👇\n\n#fyp #ciencia #tiburones #mar",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
+   "youtube": {
+    "id": "474000139",
+    "fecha": "2027-01-03 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": "474000139",
+    "fecha": "2027-01-03 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "474000139",
+    "fecha": "2027-01-03 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null,
-   "facebook": null
+   "facebook": {
+    "id": "474000139",
+    "fecha": "2027-01-03 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   }
   },
   {
    "n": 45,
