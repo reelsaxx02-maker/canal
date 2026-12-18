@@ -1367,11 +1367,31 @@
    "titulo": "El olor a ajo sale de tus pulmones 🧄",
    "leyenda": "El olor a ajo sale de tus pulmones 🧄\n\nUn compuesto del ajo pasa a la sangre y se escapa al respirar, horas después. Por eso lavarte los dientes no basta.\n\n¿Lo sabías? 👇\n\n#fyp #ciencia #ajo #cocina",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
+   "youtube": {
+    "id": "473991279",
+    "fecha": "2027-01-02 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": "473991279",
+    "fecha": "2027-01-02 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "473991279",
+    "fecha": "2027-01-02 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null,
-   "facebook": null
+   "facebook": {
+    "id": "473991279",
+    "fecha": "2027-01-02 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   }
   },
   {
    "n": 43,
@@ -1381,11 +1401,31 @@
    "titulo": "La vela no quema la mecha: quema vapor 🕯️",
    "leyenda": "La vela no quema la mecha: quema vapor 🕯️\n\nLa cera se derrite, sube por la mecha y se convierte en gas. Ese gas es lo que arde. Y en el espacio, la llama es redonda.\n\n¿Lo sabías? 👇\n\n#fyp #ciencia #física #vela",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
+   "youtube": {
+    "id": "473996959",
+    "fecha": "2027-01-02 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": "473996959",
+    "fecha": "2027-01-02 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "473996959",
+    "fecha": "2027-01-02 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null,
-   "facebook": null
+   "facebook": {
+    "id": "473996959",
+    "fecha": "2027-01-02 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   }
   },
   {
    "n": 44,
