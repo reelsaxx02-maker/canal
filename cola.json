@@ -406,7 +406,12 @@
    "titulo": "Tus auriculares borran el ruido… con más ruido 🎧",
    "leyenda": "Tus auriculares borran el ruido… con más ruido 🎧\n\nUn micrófono escucha el ruido de fuera y un chip crea en milésimas de segundo la onda contraria. Al juntarse en tu oído, se anulan. Funciona genial con motores; con voces y golpes, menos.\n\n#fyp #tecnología #ciencia #auriculares",
    "estado": "pendiente",
-   "youtube": null,
+   "youtube": {
+    "id": "474011692",
+    "fecha": "2027-01-21 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "instagram": {
     "id": "470510122",
     "fecha": "2026-12-18 21:00",
@@ -2540,10 +2545,30 @@
    "titulo": "La «lepra» de la Biblia no era solo lepra 🩺",
    "leyenda": "La «lepra» de la Biblia no era solo lepra 🩺\nQué era la tsaraat del Levítico y por qué apartaban a los enfermos.\n\n#fyp #biblia #historia #salud",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
-   "facebook": null,
+   "youtube": {
+    "id": "474010997",
+    "fecha": "2027-01-19 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": "474010997",
+    "fecha": "2027-01-19 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "474010997",
+    "fecha": "2027-01-19 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "facebook": {
+    "id": "474010997",
+    "fecha": "2027-01-19 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null
   },
   {
@@ -2554,10 +2579,30 @@
    "titulo": "Cuatro palabras que eran pesos y monedas ✍️",
    "leyenda": "Cuatro palabras que eran pesos y monedas ✍️\nLa escritura en la pared del banquete de Babilonia y el rey que nadie creía que existiera.\n\n#fyp #biblia #historia #babilonia",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
-   "facebook": null,
+   "youtube": {
+    "id": "474011089",
+    "fecha": "2027-01-19 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": "474011089",
+    "fecha": "2027-01-19 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "474011089",
+    "fecha": "2027-01-19 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "facebook": {
+    "id": "474011089",
+    "fecha": "2027-01-19 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null
   },
   {
@@ -2568,10 +2613,30 @@
    "titulo": "La mayoría de esas piedras no eran redondas 🪨",
    "leyenda": "La mayoría de esas piedras no eran redondas 🪨\nCómo eran las tumbas de Jerusalén en tiempos de Jesús.\n\n#fyp #biblia #arqueologia #historia",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
-   "facebook": null,
+   "youtube": {
+    "id": "474011245",
+    "fecha": "2027-01-20 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": "474011245",
+    "fecha": "2027-01-20 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "474011245",
+    "fecha": "2027-01-20 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "facebook": {
+    "id": "474011245",
+    "fecha": "2027-01-20 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null
   },
   {
@@ -3017,10 +3082,30 @@
    "titulo": "¿Por qué Moisés acabó en una cesta en el río? 🧺",
    "leyenda": "¿Por qué Moisés acabó en una cesta en el río? 🧺\nLa orden del faraón, la cesta de papiro y la jugada de su hermana, según Éxodo 1–2.\n\n#fyp #biblia #moises #exodo",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
-   "facebook": null,
+   "youtube": {
+    "id": "474011452",
+    "fecha": "2027-01-20 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": "474011452",
+    "fecha": "2027-01-20 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "474011452",
+    "fecha": "2027-01-20 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "facebook": {
+    "id": "474011452",
+    "fecha": "2027-01-20 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null
   },
   {
@@ -3031,10 +3116,30 @@
    "titulo": "Ladrillos sin paja: así trabajaban los esclavos 🧱",
    "leyenda": "Ladrillos sin paja: así trabajaban los esclavos 🧱\nÉxodo 5: el faraón les quita la paja y les exige los mismos ladrillos. Y una tumba egipcia enseña cómo era ese trabajo.\n\n#fyp #biblia #egipto #historia",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
-   "facebook": null,
+   "youtube": {
+    "id": "474011576",
+    "fecha": "2027-01-21 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": "474011576",
+    "fecha": "2027-01-21 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "474011576",
+    "fecha": "2027-01-21 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "facebook": {
+    "id": "474011576",
+    "fecha": "2027-01-21 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null
   },
   {
