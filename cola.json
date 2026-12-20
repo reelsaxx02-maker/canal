@@ -3632,10 +3632,30 @@
    "titulo": "Tu aliento no es humo: es una nube 🌬️☁️",
    "leyenda": "Tu aliento no es humo: es una nube 🌬️☁️\nSale de tus pulmones caliente y cargado de vapor invisible. Al chocar con el aire frío, ese vapor se convierte en millones de gotitas: lo mismo que una nube o la niebla.\n\n¿Lo sabías? 👇\n\n#fyp #ciencia #fisica #invierno",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
-   "facebook": null,
+   "youtube": {
+    "id": 477491449,
+    "fecha": "2027-02-02 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": 477491449,
+    "fecha": "2027-02-02 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 477491449,
+    "fecha": "2027-02-02 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "facebook": {
+    "id": 477491449,
+    "fecha": "2027-02-02 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null
   },
   {
@@ -3646,10 +3666,30 @@
    "titulo": "La sal no hace que el agua hierva antes 🧂🔥",
    "leyenda": "La sal no hace que el agua hierva antes 🧂🔥\nEs justo al revés: la sube medio grado y tarda un poco más. Con la pizca que echas tú ni se nota. ¿El truco de verdad? Tapa la olla.\n\n¿Tú también lo hacías? 👇\n\n#fyp #cocina #ciencia #trucos",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
-   "facebook": null,
+   "youtube": {
+    "id": 477491750,
+    "fecha": "2027-02-02 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": 477491750,
+    "fecha": "2027-02-02 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 477491750,
+    "fecha": "2027-02-02 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "facebook": {
+    "id": 477491750,
+    "fecha": "2027-02-02 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null
   }
  ]
