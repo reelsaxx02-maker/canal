@@ -1,5 +1,55 @@
 # Estadísticas y nichos (se actualiza cada lunes)
 
+## Semana 2 · datos del 15 al 21 de diciembre de 2026 (Metricool, acumulado del mes)
+
+### Lo mejor del mes (vistas · likes)
+| Vídeo | Red | Vistas | Likes | Nicho |
+|---|---|---|---|---|
+| El Éxodo dice que fue un viento | YouTube Shorts | 8.381 | 80 | Biblia corto |
+| El hipo es un músculo que se dispara solo | Facebook | 6.929 | 71 | Cuerpo humano |
+| Con un solo pie paras un coche (frenos) | Facebook | 5.904 | 70 | Coche |
+| El cielo es azul | YouTube Shorts | 4.234 | 31 | Cielo/física |
+| Con un solo pie paras un coche | YouTube Shorts | 3.607 | 46 | Coche |
+
+### Lo mejor de ESTA semana (vídeos nuevos)
+| Vídeo | Red | Vistas | Likes | Nicho |
+|---|---|---|---|---|
+| Un bandido te explica cómo se abre un candado | Instagram | 1.723 | 21 | Cómo funciona (física) |
+| Nunca has visto la otra cara de la Luna | Instagram | 1.519 | 34 | Cielo/física |
+| Una bola de hierro se hunde, un barco no | Instagram | 1.393 | 31 | Física |
+| Seguro que bostezas | Instagram | 1.330 | 16 | Cuerpo humano |
+| El agua caliente no se acaba: se mezcla (termo) | Instagram / Facebook / TikTok | 1.069 / 961 / 402 | 17 / 6 / 12 | Casa |
+| La cebolla se defiende con un gas | TikTok | 860 | 73 | Cocina |
+
+### Lo peor
+- Vídeos subidos por segunda vez a la misma red (hipo y FIV en YouTube, desempañar en Facebook): 0–5 vistas. Las redes castigan el contenido repetido → nunca volver a subir un vídeo ya publicado en esa red.
+- Largos de la Biblia: 1–106 vistas en YouTube (pausados, se confirma).
+- Pan, ascensor y auriculares en Instagram: 130–170 vistas (gancho más flojo, sin «tú»).
+
+### Media por nicho (cortos, vistas por vídeo y red, aprox.)
+| Nicho | YouTube | Facebook | Instagram | TikTok |
+|---|---|---|---|---|
+| Cuerpo humano | 2.200 | 2.000* | 650 | 250 |
+| Coche | 3.650 | 3.000* | 160 | 600 |
+| Cielo/espacio/física | 4.200 | 250 | 1.470 | 240 |
+| Casa y cocina | 2.800 | 470 | 450 | 520 |
+| Biblia corto | 8.381 | — | — | — |
+| Historia largo (Pompeya) | — | 276 | — | 419 |
+*muy subido por un solo vídeo viral (hipo, frenos).
+
+### Nichos ganadores (por orden)
+1. **Cielo, espacio y física de «cómo funciona»** (candado, Luna, barco, cielo azul): lo mejor en Instagram y YouTube esta semana.
+2. **Cuerpo humano** (hipo, bostezo, oídos): fuerte en Facebook, YouTube e Instagram.
+3. **Coche** (frenos, desempañar): fuerte en YouTube y Facebook.
+4. **Casa y cocina** (termo, cebolla): el que mejor va en TikTok (cebolla 860 vistas y 73 likes).
+5. **Biblia corto con misterio**: sigue siendo el mejor corto de YouTube; mantener 1 de cada 4.
+
+### Decisiones para la semana
+- Más cortos de «cómo funciona» de física cotidiana y espacio, y de cuerpo humano; uno de cocina por cada 4 para TikTok.
+- Ganchos en segunda persona que corrigen o sorprenden («Nunca has visto…», «Tu aliento no es humo…»).
+- Desde el 20-dic: 5 hashtags por vídeo (#fyp + 4 del tema).
+- No volver a subir vídeos repetidos a ninguna red.
+
 ## Semana 1 · datos del 4 al 18 de diciembre de 2026 (Metricool)
 
 ### Lo que más funciona
