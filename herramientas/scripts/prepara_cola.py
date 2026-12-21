@@ -36,7 +36,7 @@ for d in dirs:
         _f = re.findall(r'#\w+', _l)
         if _f and re.sub(r'#\w+', '', _l).strip() == '': _tags += _f
         else: _keep.append(_l)
-    _tags = [x for x in _tags if x.lower() not in ('#fyp', '#shorts', '#aprendeentiktok')][:3]
+    _tags = [x for x in _tags if x.lower() not in ('#fyp', '#shorts', '#aprendeentiktok')][:4]
     ley = '\n'.join(_keep).rstrip() + '\n\n' + ' '.join(['#fyp'] + _tags)
     titulo = ley.splitlines()[0].strip()
     if largo: ley = (d / 'leyenda.txt').read_text(encoding='utf-8').strip()   # descripción completa con capítulos

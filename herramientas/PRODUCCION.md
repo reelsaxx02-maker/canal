@@ -16,7 +16,7 @@ para que `prepara_cola.py` (orden alfabético) los meta en orden.
 1. Guion en `voz/parte1..N.txt` (≤ ~4000 caracteres por parte) y `voz.txt` unido. Estructura «La Biblia explicada»:
    gancho → «Bienvenido a La Biblia explicada. Episodio X» → relato → historia/arqueología → debate/hipótesis → cierre con pregunta.
    Rótulos SEGÚN LA BIBLIA / HISTORIA / ARQUEOLOGÍA / HIPÓTESIS. Figuras genéricas sin cara, nunca retrato de Jesús, nada gráfico.
-2. `fuentes.md` (una URL por dato) y `leyenda.txt` (título, descripción con capítulos, 4 hashtags: #fyp + 3).
+2. `fuentes.md` (una URL por dato) y `leyenda.txt` (título, descripción con capítulos, 5 hashtags: #fyp + 4 del tema, ver «Hashtags»).
 3. Voz: ElevenLabs `creative_create_flow` + `creative_generate_speech` (voz `Nh2zY9kknu6z4pZy6FhD`, modelo `eleven_v4`, prompt "[curious] " + texto) por parte;
    descargar, unir (`une_voz.py`), alinear (`tiempos.py`/`hacer_timeline.py` o `alinea_sc.py`).
 4. Escena: cuerpo `eNN_body.js` + `eNN_spec.json` como `g10_*` (Bolt en TODAS las escenas), `arma_escena.py plantillas/largo-G10/escena.html ...`.
@@ -94,3 +94,10 @@ Al elegir cortos nuevos, prioriza en este orden: cuerpo humano, coche, física y
 ## Duración de los largos (18-dic, lo pidió el usuario)
 - Los vídeos largos duran ENTRE 4 Y 5 MINUTOS (~650–800 palabras, 2-3 partes de voz). Nunca más de 5 min.
 - Motivo: en TikTok la gente no aguanta vídeos de 8 min. Ritmo más rápido: gancho fuerte en los primeros 5 s, un giro o dato sorprendente cada 30-40 s, sin relleno ni repeticiones, y cierre con pregunta.
+
+## Hashtags (pedido del usuario el 20-dic)
+Cada vídeo lleva **5 hashtags** en la última línea de la leyenda (nunca más): `#fyp` + 1 general del nicho
+(#ciencia, #cuerpohumano, #cocina, #tecnologia, #coches, #hogar, #biblia, #historia…) + 3 concretos de lo que
+explica el vídeo (el objeto, el personaje o el lugar: #codigoqr, #davidygoliat, #piramides…). Mezcla uno muy usado
+con otros específicos; añade #sabiasque o #comofunciona cuando encaje. Antes de elegirlos, busca en la web qué
+hashtags en español usa ese tema en TikTok/Instagram/YouTube.
