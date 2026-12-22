@@ -3699,12 +3699,32 @@
    "url": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/videos/114-f07-hielo-flota.mp4",
    "titulo": "El hielo no debería flotar. 🧊",
    "leyenda": "El hielo no debería flotar. 🧊\nCasi todo lo que se congela se hunde en su propio líquido… menos el agua. La culpa es de unos huecos diminutos con forma de hexágono. Y gracias a eso, los peces sobreviven al invierno.\n\n¿Lo sabías? 👇\n\n#fyp #ciencia #hielo #agua #sabiasque",
-   "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
-   "facebook": null,
-   "fecha": null
+   "estado": "programado",
+   "youtube": {
+    "id": 481018817,
+    "fecha": "2027-02-03 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": 481018817,
+    "fecha": "2027-02-03 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 481018817,
+    "fecha": "2027-02-03 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "facebook": {
+    "id": 481018817,
+    "fecha": "2027-02-03 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "fecha": "2027-02-03 18:00"
   },
   {
    "n": 115,
@@ -3713,12 +3733,32 @@
    "url": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/videos/115-f08-luna-en-el-horizonte.mp4",
    "titulo": "Esa Luna gigante del horizonte es un engaño. 🌕",
    "leyenda": "Esa Luna gigante del horizonte es un engaño. 🌕\nHazle una foto al salir y otra arriba, con el mismo zoom: mide igual. El truco está en tu cerebro… y ni los científicos lo tienen del todo resuelto.\n\n¿Lo vas a comprobar esta noche? 👇\n\n#fyp #astronomia #luna #ilusionoptica #sabiasque",
-   "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
-   "facebook": null,
-   "fecha": null
+   "estado": "programado",
+   "youtube": {
+    "id": 481019798,
+    "fecha": "2027-02-03 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": 481019798,
+    "fecha": "2027-02-03 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 481019798,
+    "fecha": "2027-02-03 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "facebook": {
+    "id": 481019798,
+    "fecha": "2027-02-03 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "fecha": "2027-02-03 21:00"
   }
  ]
 }
