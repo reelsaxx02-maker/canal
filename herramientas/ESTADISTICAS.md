@@ -1,5 +1,25 @@
 # Estadísticas y nichos (se actualiza cada lunes)
 
+## Análisis del 23 de diciembre de 2026 (Metricool del 9 al 23-dic + página pública de YouTube)
+
+### Lo que mejor funciona (cortos)
+| Nicho | Pruebas |
+|---|---|
+| Coche | Freno: 5.907 Facebook, 3.700 y 3.611 YouTube · Desempañar: 1.661 YouTube, 1.097 TikTok |
+| Cuerpo humano | Hipo: 6.931 Facebook, 2.989 YouTube · Oídos: 3.398 YouTube, 1.443 Instagram · Bostezo: 1.333 Instagram · Nudillos: 728 Facebook |
+| Cielo, espacio y «cómo funciona» | Cielo: 4.233 y 2.910 YouTube, 1.472 Instagram · Candado 1.724, Luna 1.520, barco 1.393 (Instagram) |
+| Casa y cocina | Pan 3.053 y termo 2.519 YouTube · Cebolla: 865 vistas y 74 likes en TikTok |
+| Biblia corto con misterio | «Fue un viento»: 8.379 YouTube (un solo vídeo) |
+
+### Largos
+- YouTube: 1–45 vistas los horizontales. TikTok 171–421 y Facebook 219–299. El mejor es Pompeya (421 TikTok).
+- El usuario quiere 1 largo al día: elegir temas de los nichos ganadores (coche, cuerpo, espacio, casa por dentro) y alternar con historia.
+
+### AVISO: caída en YouTube
+- Hasta el 18-dic los cortos nuevos hacían de 900 a 8.000 vistas. Los publicados del 19 al 22-dic tienen entre 0 y 71.
+- Causa no confirmada. Coincide con temas ya subidos otra vez a YouTube y con más vídeos al día. Vigilarlo cada lunes en la página pública del canal, porque Metricool no muestra los últimos.
+- Medida: 1 corto al día y nada repetido en la misma red.
+
 ## Semana 2 · datos del 15 al 21 de diciembre de 2026 (Metricool, acumulado del mes)
 
 ### Lo mejor del mes (vistas · likes)

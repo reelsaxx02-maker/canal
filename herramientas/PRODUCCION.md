@@ -1,3 +1,5 @@
+> **CAMBIO DEL 23-DIC (manda sobre lo de abajo):** 1 corto al día (6 de la tarde, 4 redes) y 1 largo al día (12 del mediodía, YouTube, TikTok y Facebook). Antes de elegir tema, mirar ESTADISTICAS.md. Nunca repetir un vídeo en la misma red.
+
 # Producción diaria (1 largo + 2 cortos de la Biblia)
 
 Todo lo del contenedor es temporal. Si falta algo, restaurar desde aquí:

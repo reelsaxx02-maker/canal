@@ -243,7 +243,15 @@
    "hecho": true
   },
   {
+   "titulo": "Tu coche por dentro: qué pasa desde que giras la llave",
+   "hecho": false
+  },
+  {
    "titulo": "Apolo 13: cómo volvieron a casa con una nave rota",
+   "hecho": false
+  },
+  {
+   "titulo": "Un día dentro de tu cuerpo: 24 horas que no ves",
    "hecho": false
   },
   {
@@ -251,7 +259,15 @@
    "hecho": false
   },
   {
+   "titulo": "Qué pasaría si la Luna desapareciera",
+   "hecho": false
+  },
+  {
    "titulo": "Cómo funciona Internet por dentro: el viaje de un mensaje",
+   "hecho": false
+  },
+  {
+   "titulo": "Tu cerebro mientras duermes: lo que hace cada noche",
    "hecho": false
   },
   {
@@ -259,7 +275,15 @@
    "hecho": false
   },
   {
+   "titulo": "Cómo un avión cruza el océano: el viaje por dentro",
+   "hecho": false
+  },
+  {
    "titulo": "Cómo se fabrica un chip: la cosa más difícil que hace el ser humano",
+   "hecho": false
+  },
+  {
+   "titulo": "De dónde sale el agua de tu grifo y adónde va",
    "hecho": false
   },
   {
@@ -276,5 +300,6 @@
   "Nunca has visto una estrella como es ahora",
   "Así sabe tu GPS dónde estás (con relojes en el espacio)",
   "Tu cremallera es un invento de 100 piezas"
- ]
+ ],
+ "ritmo": "1 corto al día (18:00, 4 redes) + 1 largo al día (12:00, YouTube, TikTok y Facebook)"
 }
