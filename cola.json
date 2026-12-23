@@ -3767,12 +3767,27 @@
    "url": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/videos/116-l03-robo-de-la-mona-lisa.mp4",
    "titulo": "El robo que convirtió a la Mona Lisa en el cuadro más famoso del mundo 🖼️",
    "leyenda": "El robo que convirtió a la Mona Lisa en el cuadro más famoso del mundo 🖼️\nEn 1911 un obrero salió del Louvre con la Mona Lisa bajo la bata… y nadie se dio cuenta. Te cuento cómo lo hizo, por qué la policía lo tuvo delante y no lo reconoció, y cómo apareció dos años después en un baúl con doble fondo.\n\n0:00 El robo\n0:30 El cuadro\n1:00 El ladrón y su plan\n1:37 La puerta cerrada\n1:56 La pared vacía\n2:36 El ladrón a pocas calles\n2:52 El baúl de Florencia\n3:27 El juicio\n3:56 Por qué se hizo famosa\n\n#fyp #historia #monalisa #louvre #sabiasque",
-   "estado": "pendiente",
-   "youtube": null,
+   "estado": "programado",
+   "youtube": {
+    "id": 481506598,
+    "fecha": "2026-12-24 12:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "instagram": "omitido: episodio largo",
-   "tiktok": null,
-   "facebook": null,
-   "fecha": null,
+   "tiktok": {
+    "id": 481506598,
+    "fecha": "2026-12-24 12:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "facebook": {
+    "id": 481506598,
+    "fecha": "2026-12-24 12:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "fecha": "2026-12-24 12:00",
    "largo": true,
    "miniatura": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/miniaturas/mona-lisa-03.jpg"
   }
