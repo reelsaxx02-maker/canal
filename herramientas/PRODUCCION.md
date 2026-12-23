@@ -1,3 +1,12 @@
+> **CAMBIO DEL 23-DIC, MÁS LLAMATIVO (manda sobre todo lo de abajo; el usuario: «más dinámico, más llamativo al ojo, que no aburran y se queden hasta el final»):**
+> - **Largos a color:** partir de `plantillas/largo-color/` + `viva/viva.js` (fondos vivos con rayos que cambian de color en cada escena, personajes de colores con ojos y borde negro). Nada de fondos negros o marrones.
+> - **Movimiento:** plano nuevo cada 3 s aprox., rebote en cada entrada, líneas de cómic en los `golpes`, Bolt grande y visible desde el segundo 0. Primer segundo = la acción más fuerte ya en marcha (el protagonista haciendo lo del título). Zoom máximo 1,3 para no cortar carteles. Ningún plano vacío: dibujo grande + rótulo.
+> - **Voz alegre:** Enzo `4L2A19qwD3pMcNlt484F`, eleven_v4, con etiquetas ([excited], [surprised], [whispers], [laughs softly]…) y ¡! en las frases fuertes. Vale para largos y cortos nuevos (sustituye a David Martin).
+> - **Música animada** en largos: `funk-1`, pop, marimba, upbeat… a -23 dB.
+> - **Tiempos de la voz larga:** `fw_words.py <mp3> <fwN.json>` → `alinea_viva.py` → `une_voz.py` → `hacer_timeline.py` (HF_HUB_OFFLINE=1 si el modelo ya está; si no, HF_HUB_DISABLE_XET=1 para bajarlo).
+> - **Portadas** de TODOS los vídeos, cortos y largos: `portadas/` (añadir la entrada en portadas.json y `node haz.js <id>`), y en Metricool siempre `videoThumbnailUrl`.
+> - Cuidar que no haya cosas que no existían en la época del suceso.
+
 > **CAMBIO DEL 23-DIC (manda sobre lo de abajo):** 1 corto al día (6 de la tarde, 4 redes) y 1 largo al día (12 del mediodía, YouTube, TikTok y Facebook). Antes de elegir tema, mirar ESTADISTICAS.md. Nunca repetir un vídeo en la misma red.
 
 # Producción diaria (1 largo + 2 cortos de la Biblia)

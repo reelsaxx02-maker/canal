@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>El robo de la Mona Lisa</title>
+<link rel="stylesheet" href="motor/explica.css">
+<script src="voz/timeline.js"></script>
+<script src="motor/explica.js"></script>
+<script src="motor/materiales.js"></script>
+<script src="bolt.js"></script>
+<script src="kit.js"></script>
+<script src="viva.js"></script>
+<style>
+  #lienzo { background: #1247D8; --acento: #FFE12B; } .subs { -webkit-text-stroke: 14px #16181D; paint-order: stroke fill; font-size: 64px !important; text-shadow: none !important; } .titular { -webkit-text-stroke: 18px #16181D; paint-order: stroke fill; font-size: 118px; }
+  #mundo-svg { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  .wl { font-family: 'Bricolage'; font-weight: 700; font-size: 44px; letter-spacing: -1px; paint-order: stroke; stroke: #16181D; stroke-width: 16px; stroke-linejoin: round; fill: #F3EEE6; }
+  .callout { position: absolute; left: 70px; top: 70px; padding: 12px 24px 12px 18px; border-radius: 18px; background: rgba(10,8,6,.84); backdrop-filter: blur(10px);
+    border: 2px solid rgba(255,255,255,.16); font-family: 'Bricolage'; font-weight: 700; font-size: 44px; letter-spacing: -1px; white-space: nowrap; line-height: 1.02;
+    box-shadow: 0 18px 40px -12px rgba(0,0,0,.75), inset 0 1px 0 rgba(255,255,255,.18); display: flex; align-items: center; gap: 14px; z-index: 7; }
+  .callout { display: none; }
+  .callout .dot { width: 20px; height: 20px; border-radius: 50%; flex: none; box-shadow: 0 0 18px currentColor; }
+  .callout small { font-family: 'Mono'; font-size: 22px; letter-spacing: 3px; color: var(--tenue); display: block; font-weight: 700; margin-bottom: 4px; }
+</style></head>
+<body><div id="lienzo">
+  <svg id="mundo-svg" viewBox="0 0 1920 1080"><defs>
+      <radialGradient id="g-fondo" cx=".5" cy=".4" r=".8"><stop offset="0" stop-color="#2A1E12"/><stop offset="1" stop-color="#090604"/></radialGradient>
+      <linearGradient id="g-agua" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A8AC8"/><stop offset="1" stop-color="#173E6E"/></linearGradient>
+      <linearGradient id="g-perg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EBDDBB"/><stop offset="1" stop-color="#C9B184"/></linearGradient>
+      <linearGradient id="g-barro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B98A5A"/><stop offset="1" stop-color="#7A5432"/></linearGradient>
+      <linearGradient id="g-tierra" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A6A3A"/><stop offset="1" stop-color="#4A3418"/></linearGradient>
+      <radialGradient id="g-sol"><stop offset="0" stop-color="#FFF4C0"/><stop offset=".6" stop-color="#FFC23B"/><stop offset="1" stop-color="#FF8A1A"/></radialGradient>
+      <g id="persona"><circle cx="0" cy="-118" r="24" fill="#D9C2A0"/><path d="M-30 -86 Q0 -96 30 -86 L36 0 L-36 0 Z" fill="#8A6A4A"/><path d="M-30 -80 L-46 -30 M30 -80 L46 -30" stroke="#8A6A4A" stroke-width="14" stroke-linecap="round"/></g>
+      <g id="mujer"><circle cx="0" cy="-118" r="24" fill="#D9C2A0"/><path d="M-22 -112 Q0 -150 22 -112 L26 -70 L-26 -70 Z" fill="#5A3A22"/><path d="M-26 -88 Q0 -96 26 -88 L46 0 L-46 0 Z" fill="#6A7A9A"/></g>
+      <g id="pajaro"><path d="M-30 0 Q-15 -18 0 0 Q15 -18 30 0" fill="none" stroke="#F3EEE6" stroke-width="7" stroke-linecap="round"/></g>
+      <g id="pez"><ellipse cx="0" cy="0" rx="30" ry="14" fill="#9FD0F0"/><path d="M26 0 L46 -14 L46 14 Z" fill="#9FD0F0"/><circle cx="-16" cy="-3" r="3" fill="#102030"/></g>
+      <g id="planta"><path d="M0 0 V-60" stroke="#4A9A4A" stroke-width="8"/><ellipse cx="-16" cy="-44" rx="18" ry="9" fill="#5ABF5A" transform="rotate(-30 -16 -44)"/><ellipse cx="16" cy="-30" rx="18" ry="9" fill="#5ABF5A" transform="rotate(30 16 -30)"/><circle cx="0" cy="-66" r="12" fill="#7BD88F"/></g>
+      <g id="arbol"><rect x="-10" y="-90" width="20" height="90" fill="#6A4A2A"/><circle cx="0" cy="-120" r="56" fill="#3F8A44"/><circle cx="-34" cy="-96" r="36" fill="#4A9A4A"/><circle cx="34" cy="-96" r="36" fill="#4A9A4A"/></g>
+      <g id="animal"><rect x="-56" y="-60" width="112" height="56" rx="26" fill="#C8A878"/><circle cx="-62" cy="-62" r="22" fill="#C8A878"/><path d="M-40 -6 V30 M-14 -6 V30 M14 -6 V30 M40 -6 V30" stroke="#A88858" stroke-width="12" stroke-linecap="round"/></g>
+      <g id="estrella"><path d="M0 -14 L4 -4 L14 0 L4 4 L0 14 L-4 4 L-14 0 L-4 -4 Z" fill="#FFF4C0"/></g>
+      <g id="rollo"><rect x="-70" y="-110" width="140" height="220" fill="url(#g-perg)"/><rect x="-84" y="-122" width="168" height="24" rx="12" fill="#8A6A40"/><rect x="-84" y="98" width="168" height="24" rx="12" fill="#8A6A40"/>
+        <path d="M-50 -70 H50 M-50 -40 H40 M-50 -10 H50 M-50 20 H30 M-50 50 H50" stroke="#7A6040" stroke-width="5" opacity=".6"/></g>
+      <g id="lampara"><path d="M-40 0 Q0 30 40 0 Q20 -14 -20 -10 Z" fill="#C89A50"/><path d="M40 0 L56 -8" stroke="#C89A50" stroke-width="8" stroke-linecap="round"/><path d="M58 -10 Q52 -34 62 -46 Q74 -30 64 -10 Z" fill="#FFC23B"/></g>
+      <g id="corona"><path d="M-40 10 L-40 -20 L-20 0 L0 -30 L20 0 L40 -20 L40 10 Z" fill="#FFC23B" stroke="#8A6010" stroke-width="4"/></g>
+      <radialGradient id="g-fruto" cx=".35" cy=".35" r=".8"><stop offset="0" stop-color="#FFE08A"/><stop offset=".55" stop-color="#E8902A"/><stop offset="1" stop-color="#A8401A"/></radialGradient>
+      <radialGradient id="g-halo"><stop offset="0" stop-color="#FFF6CC" stop-opacity=".45"/><stop offset="1" stop-color="#FFC23B" stop-opacity="0"/></radialGradient>
+      <linearGradient id="g-fuego" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFF4C0"/><stop offset=".5" stop-color="#FF8A1A"/><stop offset="1" stop-color="#E5252A"/></linearGradient>
+      <g id="serp"><path d="M-120 40 C-80 -20 -40 60 0 0 C40 -60 80 20 110 -20" stroke="#5FA84F" stroke-width="22" fill="none" stroke-linecap="round"/><ellipse cx="124" cy="-28" rx="26" ry="16" fill="#5FA84F"/><circle cx="132" cy="-34" r="4" fill="#111"/><path d="M148 -24 L164 -20 l8 -6 M164 -20 l8 6" stroke="#E5252A" stroke-width="3" fill="none"/></g>
+      <g id="manzana"><circle cx="-26" cy="0" r="56" fill="#C8302A"/><circle cx="26" cy="0" r="56" fill="#C8302A"/><ellipse cx="-30" cy="-22" rx="16" ry="10" fill="#fff" opacity=".25"/><path d="M0 -48 Q6 -80 20 -90" stroke="#5A3A1E" stroke-width="8" fill="none"/><ellipse cx="32" cy="-76" rx="22" ry="10" fill="#4A9A4A"/></g>
+      <g id="hoja"><path d="M0 60 C-10 20 -70 20 -60 -20 C-80 -40 -40 -70 -20 -40 C-20 -80 20 -80 20 -40 C40 -70 80 -40 60 -20 C70 20 10 20 0 60Z" fill="#4A9A4A" stroke="#2F6A30" stroke-width="4"/><path d="M0 55 V-40" stroke="#2F6A30" stroke-width="4"/></g>
+      <g id="higo"><path d="M0 -60 C40 -40 60 20 40 50 C20 70 -20 70 -40 50 C-60 20 -40 -40 0 -60Z" fill="#6A3A6A"/><path d="M0 -60 l0 -16" stroke="#4A6A2A" stroke-width="8"/></g>
+      <g id="uvas"><circle cx="-26" cy="-30" r="20" fill="#6A4AA0"/><circle cx="14" cy="-34" r="20" fill="#6A4AA0"/><circle cx="-6" cy="0" r="20" fill="#7A5AB0"/><circle cx="34" cy="-2" r="20" fill="#6A4AA0"/><circle cx="-34" cy="4" r="20" fill="#7A5AB0"/><circle cx="14" cy="30" r="20" fill="#6A4AA0"/><circle cx="-16" cy="34" r="20" fill="#7A5AB0"/><circle cx="0" cy="62" r="18" fill="#6A4AA0"/><path d="M0 -50 V-74" stroke="#4A6A2A" stroke-width="7"/></g>
+      <g id="trigo"><path d="M0 70 V-70" stroke="#C8A040" stroke-width="7"/><g fill="#E0B850"><ellipse cx="-14" cy="-50" rx="10" ry="18" transform="rotate(-25 -14 -50)"/><ellipse cx="14" cy="-50" rx="10" ry="18" transform="rotate(25 14 -50)"/><ellipse cx="-14" cy="-20" rx="10" ry="18" transform="rotate(-25 -14 -20)"/><ellipse cx="14" cy="-20" rx="10" ry="18" transform="rotate(25 14 -20)"/><ellipse cx="-14" cy="10" rx="10" ry="18" transform="rotate(-25 -14 10)"/><ellipse cx="14" cy="10" rx="10" ry="18" transform="rotate(25 14 10)"/><ellipse cx="0" cy="-76" rx="9" ry="16"/></g></g>
+      <g id="alas"><path d="M0 0 C-40 -60 -140 -80 -190 -40 C-130 -40 -90 -20 -64 8 C-112 0 -150 20 -164 52 C-100 30 -40 30 0 20Z" fill="#E8DCB8" opacity=".9"/><path d="M0 0 C40 -60 140 -80 190 -40 C130 -40 90 -20 64 8 C112 0 150 20 164 52 C100 30 40 30 0 20Z" fill="#E8DCB8" opacity=".9"/><circle cx="0" cy="6" r="34" fill="url(#g-halo)"/><circle cx="0" cy="6" r="16" fill="#FFF4C0"/></g>
+      <g id="altar"><rect x="-80" y="-70" width="160" height="70" fill="#8A7A66"/><path d="M-80 -70 H80 M-80 -35 H80 M-30 -70 V-35 M30 -35 V0" stroke="#5A4C3C" stroke-width="5"/><rect x="-90" y="-82" width="180" height="16" fill="#9A8A74"/></g>
+      <g id="oveja"><ellipse cx="0" cy="-50" rx="60" ry="38" fill="#F1ECE0"/><circle cx="-40" cy="-72" r="22" fill="#F1ECE0"/><circle cx="0" cy="-82" r="22" fill="#F1ECE0"/><circle cx="36" cy="-74" r="20" fill="#F1ECE0"/><ellipse cx="66" cy="-58" rx="18" ry="22" fill="#3A3028"/><circle cx="72" cy="-62" r="3" fill="#fff"/><path d="M-36 -16 V10 M-12 -16 V10 M16 -16 V10 M38 -16 V10" stroke="#3A3028" stroke-width="9" stroke-linecap="round"/></g>
+      <g id="bebe"><ellipse cx="0" cy="0" rx="46" ry="30" fill="#E8DCC4"/><circle cx="-34" cy="-6" r="20" fill="#D9C2A0"/><path d="M-10 -26 Q30 -30 46 0" stroke="#CDBFA6" stroke-width="6" fill="none"/></g>
+      <g id="fiera"><path d="M-110 0 Q-120 -60 -60 -70 Q-20 -110 40 -80 Q90 -90 110 -50 L120 -30 Q100 -20 80 -26 Q60 0 -110 0 Z" fill="#1E1612"/><circle cx="70" cy="-60" r="9" fill="#FF3A2A"/><circle cx="96" cy="-56" r="7" fill="#FF3A2A"/><path d="M-110 -10 Q-150 -40 -140 -70" stroke="#1E1612" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+      <g id="tienda"><path d="M-90 0 L0 -110 L90 0 Z" fill="#8A5A3A"/><path d="M0 -110 L-24 0 H24 Z" fill="#3A2416"/><path d="M0 -110 V-130" stroke="#5A3A22" stroke-width="8"/></g>
+      <g id="lira"><path d="M-50 30 C-80 -20 -70 -90 -40 -110 M50 30 C80 -20 70 -90 40 -110" stroke="#C89A50" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M-60 -90 H60" stroke="#C89A50" stroke-width="12" stroke-linecap="round"/><rect x="-56" y="20" width="112" height="24" rx="8" fill="#A87A3A"/><path d="M-30 -90 V22 M-10 -90 V22 M10 -90 V22 M30 -90 V22" stroke="#F3EEE6" stroke-width="3"/></g>
+      <g id="yunque"><path d="M-90 -80 H70 Q110 -80 120 -60 L60 -50 Q40 -20 40 0 H-40 Q-40 -30 -70 -50 Z" fill="#6A6A72"/><rect x="-60" y="0" width="120" height="20" fill="#4A4A52"/><path d="M-20 -120 L30 -100 M-10 -130 V-100" stroke="#FF8A1A" stroke-width="6" stroke-linecap="round"/></g>
+      <g id="arca"><path d="M-260 0 L-220 70 H220 L260 0 Z" fill="#8A5A30"/><rect x="-160" y="-60" width="320" height="60" fill="#A06A3A"/><path d="M-180 -60 L0 -110 L180 -60 Z" fill="#6A4422"/><rect x="-20" y="-50" width="40" height="40" fill="#3A2416"/><path d="M-250 20 H250 M-235 45 H235" stroke="#5A3A1E" stroke-width="4"/></g>
+      <g id="tablilla"><path d="M-90 -120 Q-100 0 -86 120 L90 124 Q104 0 92 -118 Z" fill="#B99A6A" stroke="#7A5E3A" stroke-width="5"/><g stroke="#6A4E2E" stroke-width="4" stroke-linecap="round"><path d="M-70 -96 l10 6 M-50 -96 l10 6 M-30 -96 l10 6 M-6 -96 l10 6 M20 -96 l10 6 M44 -96 l10 6 M-70 -66 l10 6 M-46 -66 l10 6 M-20 -66 l10 6 M8 -66 l10 6 M34 -66 l10 6 M-70 -36 l10 6 M-44 -36 l10 6 M-16 -36 l10 6 M12 -36 l10 6 M40 -36 l10 6 M-70 -6 l10 6 M-40 -6 l10 6 M-10 -6 l10 6 M20 -6 l10 6 M-70 24 l10 6 M-46 24 l10 6 M-22 24 l10 6 M4 24 l10 6 M30 24 l10 6 M54 24 l10 6 M-70 54 l10 6 M-40 54 l10 6 M-14 54 l10 6 M14 54 l10 6 M-70 84 l10 6 M-46 84 l10 6 M-20 84 l10 6"/></g><path d="M60 60 L92 40 L90 124 L40 122 Z" fill="#0A0806" opacity=".5"/></g>
+      <g id="coraculo"><circle r="120" fill="#A07A44" stroke="#5A3A1E" stroke-width="8"/><circle r="90" fill="#8A6A3A"/><g stroke="#5A3A1E" stroke-width="5"><path d="M-120 0 H120 M0 -120 V120 M-85 -85 L85 85 M-85 85 L85 -85"/></g><circle r="40" fill="none" stroke="#5A3A1E" stroke-width="5"/></g>
+      <g id="cesta"><path d="M-70 0 Q-74 34 -50 40 H50 Q74 34 70 0 Z" fill="#C89A50" stroke="#8A6020" stroke-width="4"/><path d="M-66 14 H66 M-60 28 H60" stroke="#8A6020" stroke-width="3"/><ellipse cx="0" cy="0" rx="70" ry="10" fill="#A87A3A"/><circle cx="-20" cy="-8" r="12" fill="#D9C2A0"/></g>
+      <g id="monte"><path d="M-220 0 L-40 -260 L40 -180 L90 -230 L240 0 Z" fill="#6A5A4A"/><path d="M-40 -260 L-90 -188 L-50 -200 L-20 -176 L10 -210 L40 -180 Z M90 -230 L60 -188 L90 -198 L116 -190 Z" fill="#F3EEE6"/></g>
+      <g id="paloma"><ellipse cx="0" cy="0" rx="26" ry="14" fill="#F3EEE6"/><circle cx="24" cy="-8" r="10" fill="#F3EEE6"/><path d="M32 -8 l10 3 l-10 3 Z" fill="#E8902A"/><path d="M-6 -6 Q-20 -46 -44 -34 Q-28 -16 -10 -2 Z" fill="#DDD6CC"/><path d="M-24 2 L-46 -6 L-44 10 Z" fill="#DDD6CC"/></g>
+      <g id="cuervo"><ellipse cx="0" cy="0" rx="28" ry="14" fill="#1A1614"/><circle cx="26" cy="-8" r="11" fill="#1A1614"/><path d="M34 -10 l16 4 l-16 4 Z" fill="#5B4BD6"/><circle cx="28" cy="-10" r="2.5" fill="#fff"/><path d="M-6 -6 Q-22 -48 -48 -34 Q-30 -16 -10 -2 Z" fill="#2A2420"/><path d="M-26 2 L-50 -8 L-48 12 Z" fill="#2A2420"/></g>
+    </defs>
+    <g id="cam"><g id="contenido">
+      <rect x="-1500" y="-1500" width="62000" height="4500" fill="#1247D8"/>
+      <g id="motas"></g>
+    </g></g></svg>
+  <div id="cHis" class="callout"><span class="dot" style="background:#FFC23B;color:#FFC23B"></span><div><small>HISTORIA</small>LOUVRE · AGOSTO DE 1911</div></div>
+  <div id="cPol" class="callout"><span class="dot" style="background:#7FD4FF;color:#7FD4FF"></span><div><small>INVESTIGACIÓN</small>POLICÍA DE PARÍS · 1911</div></div>
+  <div id="cPre" class="callout"><span class="dot" style="background:#FF6A5A;color:#FF6A5A"></span><div><small>PRENSA</small>PORTADAS DE 1911</div></div>
+  <div id="cPol2" class="callout"><span class="dot" style="background:#7FD4FF;color:#7FD4FF"></span><div><small>INVESTIGACIÓN</small>LA HUELLA EN EL CRISTAL</div></div>
+  <div id="cDoc" class="callout"><span class="dot" style="background:#FFC23B;color:#FFC23B"></span><div><small>DOCUMENTO</small>CARTA A ALFREDO GERI · 1913</div></div>
+  <div id="cJui" class="callout"><span class="dot" style="background:#C08BFF;color:#C08BFF"></span><div><small>JUICIO</small>FLORENCIA · 1914</div></div>
+  <div id="cDat" class="callout"><span class="dot" style="background:#7BD88F;color:#7BD88F"></span><div><small>HOY</small>MUSEO DEL LOUVRE</div></div>
+  <div id="titular" class="titular" style="top:70px;text-shadow:0 8px 30px rgba(0,0,0,.65)">El robo de la<br><em>Mona Lisa</em></div>
+  <div id="subs"></div><div id="barraP" class="progreso"></div>
+</div>
+<script>
+X.listo(() => {
+  const $ = K.$, mk = K.mk, S = X.seg, C = X.C;
+  const P = X.TL.palabras, w = (i) => P[i].s;
+  const CX = (i) => 960 + 2600 * i;
+  const raiz = $('contenido');
+  const V = VIVA(); let ESC = 0; const GS = []; const G = (i, y = 540) => { ESC = i; return (GS[i] = mk('g', { transform: `translate(${CX(i)} ${y})` }, raiz)); };
+  const tx = (g, x, y, s, size, fill, o = {}) => { if (y < -240 && !o.keep) y += 70; if (o.keep && y < -275 && !o.alto) y = -275; const e = mk('text', { x, y, 'text-anchor': o.a || 'middle', class: 'wl', style: `font-size:${size}px;fill:${fill};${/^#/.test(fill) && fill.length === 7 && parseInt(fill.slice(1, 3), 16) + parseInt(fill.slice(3, 5), 16) + parseInt(fill.slice(5), 16) < 260 || fill === GRIS ? 'stroke:none;' : ''}font-weight:800;${o.f ? 'font-family:' + o.f + ';' : ''}` }, g); e.textContent = s; return e; };
+  const use = (g, id, x, y, sc = 1, extra = '') => (id === 'persona' || id === 'mujer') ? V.persona(g, x, y, sc, id, extra, ESC) : mk('use', { href: '#' + id, transform: `translate(${x} ${y}) scale(${sc}) ${extra}` }, g);
+  const AP = []; const ap = (e, a, b) => V.pop(e, a, b);
+  const AC = '#FFE12B', AZ = '#7FE3FF', VE = '#8CFF6B', RO = '#FF8A7A', CR = '#FFFFFF', GR = '#E6E1F5', ORO = '#FFD23B', MOR = '#E3B8FF';
+  const PIE = '#E2C27E', PIE2 = '#B98E52', ARE = '#FFC766', NIL = '#3A86B8';
+  const frame = [];
+  const suelo = (g, y = 250, f = ARE) => mk('path', { d: `M-1100 ${y} Q0 ${y - 30} 1100 ${y} V700 H-1100 Z`, fill: f }, g);
+  const osc = (c) => { const n = parseInt(c.slice(1), 16); return (n >> 16) + ((n >> 8) & 255) + (n & 255) < 110; }; const cielo = (g, col, op = 0.25) => V.fondo(g, ESC, osc(col) && op >= 0.6 ? 'noche' : 'dia');
+  const tarjeta = (g, x, y, wd, ht, col = 'rgba(255,255,255,.18)') => { const gg = mk('g', { transform: `translate(${x} ${y})` }, g); mk('rect', { x: -wd / 2, y: -ht / 2, width: wd, height: ht, rx: 26, fill: '#16181D', stroke: '#fff', 'stroke-width': 8 }, gg); return gg; };
+  const traza = (p, a, b) => { p.setAttribute('pathLength', 1); p.setAttribute('stroke-dasharray', '1 1'); frame.push((t) => p.setAttribute('stroke-dashoffset', (1 - C.inOut(S(t, a, b))).toFixed(3))); return p; };
+  const halo = (g, x, y, r = 70) => mk('circle', { cx: x, cy: y, r, fill: 'url(#g-halo)' }, g);
+  const cuenta = (g, x, y, size, col, a, b, v0, v1, fmt) => { const e = tx(g, x, y, '', size, col, { keep: 1 }); frame.push((t) => K.cuenta(e, t, a, b, v0, v1, fmt)); return e; };
+  const sol = (g, x, y, r = 80) => mk('circle', { cx: x, cy: y, r, fill: 'url(#g-sol)' }, g);
+  const az = X.azar(311);
+  const temblor = (e, a, b, amp = 8, base = '') => frame.push((t) => { const k = (t > a && t < b) ? 1 : 0; e.setAttribute('transform', `${base} translate(${(k * amp * Math.sin(t * 47)).toFixed(1)} ${(k * amp * 0.5 * Math.cos(t * 39)).toFixed(1)})`); });
+  const tachar = (g, x, y, r, a) => { const c = ap(mk('g', { transform: `translate(${x} ${y})` }, g), a, null); mk('circle', { r, fill: 'none', stroke: RO, 'stroke-width': 12 }, c); mk('path', { d: `M${-r * 0.7} ${r * 0.7} L${r * 0.7} ${-r * 0.7}`, stroke: RO, 'stroke-width': 12, 'stroke-linecap': 'round' }, c); X.sonido(a, 'pop', 0.4); return c; };
+  const flecha = (g, x0, y0, x1, y1, col, ancho = 12) => { const a = Math.atan2(y1 - y0, x1 - x0); const p = mk('g', {}, g); mk('path', { d: `M${x0} ${y0} L${x1} ${y1}`, stroke: col, 'stroke-width': ancho, 'stroke-linecap': 'round' }, p); mk('path', { d: `M${x1 + Math.cos(a) * 26} ${y1 + Math.sin(a) * 26} L${x1 + Math.cos(a + 2.4) * 30} ${y1 + Math.sin(a + 2.4) * 30} L${x1 + Math.cos(a - 2.4) * 30} ${y1 + Math.sin(a - 2.4) * 30} Z`, fill: col }, p); return p; };
+  const marca = (g, [x, y], s, col, dy = -28) => { const m = mk('g', { transform: `translate(${x} ${y})` }, g); mk('circle', { r: 16, fill: col, stroke: '#1A1410', 'stroke-width': 4 }, m); tx(m, 0, dy, s, 30, col, { keep: 1 }); return m; };
+  const mueve = (e, x0, y0, x1, y1, a, b, sc = 1, bob = 0) => frame.push((t) => { const k = C.inOut(S(t, a, b)); e.setAttribute('transform', `translate(${(x0 + (x1 - x0) * k).toFixed(1)} ${(y0 + (y1 - y0) * k + bob * Math.sin(t * 2.2)).toFixed(1)}) scale(${sc})`); });
+  const reloj = (g, x, y, r, horaFn) => { const c = mk('g', { transform: `translate(${x} ${y})` }, g); mk('circle', { r, fill: 'rgba(16,12,10,.85)', stroke: ORO, 'stroke-width': 6 }, c); for (let i = 0; i < 12; i++) { const an = i * Math.PI / 6; mk('path', { d: `M${(Math.sin(an) * r * 0.82).toFixed(1)} ${(-Math.cos(an) * r * 0.82).toFixed(1)} L${(Math.sin(an) * r * 0.95).toFixed(1)} ${(-Math.cos(an) * r * 0.95).toFixed(1)}`, stroke: CR, 'stroke-width': 5 }, c); }
+    const hh = mk('path', { stroke: ORO, 'stroke-width': 10, 'stroke-linecap': 'round' }, c), mm = mk('path', { stroke: CR, 'stroke-width': 6, 'stroke-linecap': 'round' }, c); mk('circle', { r: 10, fill: ORO }, c);
+    frame.push((t) => { const h = horaFn(t); const ah = (h % 12) / 12 * 2 * Math.PI, am = (h % 1) * 2 * Math.PI; hh.setAttribute('d', `M0 0 L${(Math.sin(ah) * r * 0.5).toFixed(1)} ${(-Math.cos(ah) * r * 0.5).toFixed(1)}`); mm.setAttribute('d', `M0 0 L${(Math.sin(am) * r * 0.78).toFixed(1)} ${(-Math.cos(am) * r * 0.78).toFixed(1)}`); }); return c; };
+  const estrellas = (g, n, y1 = 0) => { for (let i = 0; i < n; i++) { const e = mk('circle', { cx: -1000 + az() * 2000, cy: -540 + az() * (y1 + 540), r: 2 + az() * 4, fill: '#FFF6D8' }, g); const f = az() * 6; frame.push((t) => e.setAttribute('opacity', (0.5 + 0.5 * Math.sin(t * 2 + f)).toFixed(2))); } };
+  const polvo = (g, n, x0, x1, y0, y1, a, col = '#E8D0A0') => { const L = []; for (let i = 0; i < n; i++) L.push([x0 + az() * (x1 - x0), y0 + az() * (y1 - y0), 2 + az() * 5, mk('circle', { fill: col }, g), az()]);
+    frame.push((t) => L.forEach(([x, y, r, e, f]) => { const k = S(t, a, a + 1); e.setAttribute('cx', (x + ((t * 40 + f * 300) % 300) - 150).toFixed(1)); e.setAttribute('cy', (y + 8 * Math.sin(t + f * 9)).toFixed(1)); e.setAttribute('r', r); e.setAttribute('opacity', (0.6 * k).toFixed(2)); })); };
+  const papiro = (g, x, y, wd, ht, a, b, lineas = 7) => { const p = mk('g', { transform: `translate(${x} ${y})` }, g); const r = mk('rect', { x: -wd / 2, y: -ht / 2, height: ht, fill: '#E8D8A8', stroke: '#9A7A40', 'stroke-width': 4 }, p);
+    const c1 = mk('rect', { y: -ht / 2 - 14, width: 30, height: ht + 28, rx: 14, fill: '#C8A868', stroke: '#7A5A20', 'stroke-width': 3 }, p);
+    const ls = []; for (let i = 0; i < lineas; i++) { const yy = -ht / 2 + 40 + i * (ht - 70) / (lineas - 1); let d = `M${-wd / 2 + 30} ${yy}`; for (let xx = -wd / 2 + 30; xx < wd / 2 - 30; xx += 18) d += ` l9 ${(az() * 10 - 5).toFixed(1)} l9 ${(az() * 10 - 5).toFixed(1)}`; ls.push(traza(mk('path', { d, stroke: '#3A2A1A', 'stroke-width': 4, fill: 'none' }, p), a + (b - a) * (0.3 + 0.7 * i / lineas), a + (b - a) * (0.3 + 0.7 * (i + 1) / lineas))); }
+    frame.push((t) => { const k = C.out(S(t, a, a + (b - a) * 0.35)); const ww = Math.max(1, wd * k); r.setAttribute('width', ww.toFixed(1)); c1.setAttribute('x', (-wd / 2 + ww - 15).toFixed(1)); }); return p; };
+  const barra = (g, x, y, wd, col, a, b, v0, v1) => { mk('rect', { x, y: y - 30, width: wd, height: 60, rx: 30, fill: 'rgba(255,255,255,.12)' }, g); const r = mk('rect', { x, y: y - 30, height: 60, rx: 30, fill: col }, g); frame.push((t) => r.setAttribute('width', (wd * (v0 + (v1 - v0) * C.inOut(S(t, a, b)))).toFixed(1))); return r; };
+  // ---------- dibujos propios ----------
+  const ORO2 = '#FFC21A', MAD = '#C46A2B', PAR = '#FFF3D6', GRIS = '#5A5450';
+  const monalisa = (g, x, y, sc = 1, o = {}) => { if (!o.sinMarco && sc > 0.45 && sc < 0.65) sc *= 1.3; const m = mk('g', { transform: `translate(${x} ${y}) scale(${sc})` }, g);
+    if (!o.sinMarco) mk('rect', { x: -170, y: -240, width: 340, height: 480, rx: 10, fill: ORO2, stroke: '#6A4A18', 'stroke-width': 8 }, m);
+    mk('rect', { x: -140, y: -210, width: 280, height: 420, fill: '#3E9C72' }, m);
+    mk('path', { d: 'M-140 -60 Q-60 -110 0 -70 Q70 -120 140 -80 V-210 H-140 Z', fill: '#9BE0B4', opacity: 0.8 }, m);
+    mk('path', { d: 'M-140 -20 Q-90 -40 -60 -10 M90 -30 Q120 -50 140 -40', stroke: '#B8A070', 'stroke-width': 6, fill: 'none' }, m);
+    mk('path', { d: 'M-110 210 Q-100 40 -40 20 H40 Q100 40 110 210 Z', fill: '#4B2C78' }, m);
+    mk('ellipse', { cx: 0, cy: -70, rx: 52, ry: 66, fill: '#F7CB8F' }, m);
+    mk('path', { d: 'M-56 -80 Q-60 -150 0 -146 Q60 -150 56 -80 L64 30 Q40 -40 44 -90 Q0 -130 -44 -90 Q-40 -40 -64 30 Z', fill: '#3A2114' }, m);
+    mk('path', { d: 'M-18 -46 Q0 -32 18 -46', stroke: '#A8433A', 'stroke-width': 6, fill: 'none', 'stroke-linecap': 'round' }, m); mk('path', { d: 'M0 -84 q6 16 -3 20', stroke: '#C98B52', 'stroke-width': 4, fill: 'none' }, m); { const oj = []; [-20, 20].forEach((q) => { mk('ellipse', { cx: q, cy: -90, rx: 11, ry: 8, fill: '#fff', stroke: '#16181D', 'stroke-width': 3 }, m); oj.push([q, mk('circle', { cx: q, cy: -90, r: 5, fill: '#16181D' }, m)]); }); frame.push((t) => { const d = 5 * Math.sin(t * 1.7) ; oj.forEach(([q, e]) => e.setAttribute('cx', (q + d).toFixed(1))); }); }
+    mk('ellipse', { cx: 0, cy: 120, rx: 60, ry: 26, fill: '#F7CB8F' }, m);
+    mk('path', { d: 'M-40 30 Q0 50 40 30', stroke: '#C8A060', 'stroke-width': 4, fill: 'none' }, m);
+    return m; };
+  const pared = (g) => V.pared(g, ESC);
+  const cuadro = (g, x, y, wd, ht, col) => { const c = mk('g', { transform: `translate(${x} ${y})` }, g); mk('rect', { x: -wd / 2, y: -ht / 2, width: wd, height: ht, fill: ORO2, stroke: '#6A4A18', 'stroke-width': 5 }, c); mk('rect', { x: -wd / 2 + 14, y: -ht / 2 + 14, width: wd - 28, height: ht - 28, fill: col }, c); return c; };
+  const ganchos = (g, x, y, sep = 140, sc = 1) => { const c = mk('g', { transform: `translate(${x} ${y}) scale(${sc})` }, g); mk('rect', { x: -sep, y: -165, width: sep * 2, height: 330, rx: 10, fill: 'rgba(255,255,255,.22)', stroke: '#fff', 'stroke-width': 9, 'stroke-dasharray': '28 18' }, c); [[-sep, -150], [sep, -150], [-sep, 150], [sep, 150]].forEach(([a, b]) => { mk('circle', { cx: a, cy: b, r: 12, fill: '#3A3A3A' }, c); mk('path', { d: `M${a} ${b} q0 26 -16 26`, stroke: '#3A3A3A', 'stroke-width': 8, fill: 'none', 'stroke-linecap': 'round' }, c); }); return c; };
+  const obrero = (g, x, y, sc = 1, flip = false) => { const o = mk('g', { transform: `translate(${x} ${y}) scale(${flip ? -sc : sc} ${sc})` }, g); const p = use(o, 'persona', 0, 0, 1).firstChild; mk('path', { d: 'M-32 -88 Q0 -96 32 -88 L42 -4 H-42 Z', fill: '#fff', stroke: '#16181D', 'stroke-width': 5, 'stroke-linejoin': 'round' }, p); mk('path', { d: 'M0 -90 V-6 M10 -66 h12 M10 -34 h16', stroke: '#9AA3B5', 'stroke-width': 4 }, p); return o; };
+  const policia = (g, x, y, sc = 1) => { const o = mk('g', { transform: `translate(${x} ${y}) scale(${sc})` }, g); const p = use(o, 'persona', 0, 0, 1).firstChild; mk('path', { d: 'M-32 -88 Q0 -96 32 -88 L38 -2 H-38 Z', fill: '#2440C8', stroke: '#16181D', 'stroke-width': 5, 'stroke-linejoin': 'round' }, p); [-68, -46, -24].forEach((q) => mk('circle', { cx: 0, cy: q, r: 4.5, fill: '#FFD23B' }, p)); mk('path', { d: 'M-28 -136 L-24 -166 H24 L28 -136 Z', fill: '#2440C8', stroke: '#16181D', 'stroke-width': 5, 'stroke-linejoin': 'round' }, p); mk('path', { d: 'M-34 -136 H34', stroke: '#16181D', 'stroke-width': 11, 'stroke-linecap': 'round' }, p); mk('circle', { cx: 0, cy: -151, r: 6, fill: '#FFD23B' }, p); return o; };
+  const escalera = (g, x, y, n = 7, paso = 70, alto = 50) => { const e = mk('g', { transform: `translate(${x} ${y})` }, g); for (let i = 0; i < n; i++) mk('rect', { x: i * paso, y: i * alto, width: paso + 2, height: (n - i) * alto, fill: i % 2 ? '#D9572B' : '#6A5844' }, e); mk('path', { d: `M0 -90 L${n * paso} ${n * alto - 90}`, stroke: '#2A2018', 'stroke-width': 8 }, e); return e; };
+  const puerta = (g, x, y, col = '#E8541E') => { const p = mk('g', { transform: `translate(${x} ${y})` }, g); mk('rect', { x: -120, y: -300, width: 240, height: 300, fill: '#2A1A10' }, p); const h = mk('g', {}, p); mk('rect', { x: -110, y: -292, width: 220, height: 292, fill: col, stroke: '#3A2414', 'stroke-width': 5 }, h); mk('rect', { x: -80, y: -260, width: 160, height: 100, fill: 'none', stroke: '#3A2414', 'stroke-width': 4 }, h); mk('rect', { x: -80, y: -130, width: 160, height: 100, fill: 'none', stroke: '#3A2414', 'stroke-width': 4 }, h); return [p, h]; };
+  const periodico = (g, x, y, sc = 1, rot = 0, tit = 'LE PETIT PARISIEN') => { const p = mk('g', { transform: `translate(${x} ${y}) rotate(${rot}) scale(${sc})` }, g); mk('rect', { x: -180, y: -240, width: 360, height: 480, fill: '#EDE6D6', stroke: '#8A8070', 'stroke-width': 4 }, p); tx(p, 0, -190, tit, 30, '#1A1410', { f: 'Mono', keep: 1, alto: 1 }); mk('path', { d: 'M-160 -170 H160', stroke: '#1A1410', 'stroke-width': 4 }, p); tx(p, 0, -132, '¡ROBADA!', 50, '#B02020', { keep: 1, alto: 1 }); monalisa(p, -60, 40, 0.38, { sinMarco: 1 }); for (let i = 0; i < 9; i++) mk('rect', { x: 30, y: -80 + i * 26, width: 130, height: 8, fill: '#9A9080' }, p); for (let i = 0; i < 3; i++) mk('rect', { x: -160, y: 150 + i * 26, width: 320, height: 8, fill: '#9A9080' }, p); return p; };
+  const baul = (g, x, y, sc = 1) => { const b = mk('g', { transform: `translate(${x} ${y}) scale(${sc})` }, g); mk('rect', { x: -260, y: -160, width: 520, height: 180, rx: 10, fill: '#6A3E1E', stroke: '#2A1608', 'stroke-width': 6 }, b); [-170, 170].forEach((a) => mk('rect', { x: a - 16, y: -160, width: 32, height: 180, fill: '#3A2A1A' }, b)); mk('rect', { x: -26, y: -120, width: 52, height: 50, rx: 6, fill: ORO }, b); const tapa = mk('g', {}, b); mk('path', { d: 'M-260 -160 Q0 -250 260 -160 Z', fill: '#7A4A26', stroke: '#2A1608', 'stroke-width': 6 }, tapa); return [b, tapa]; };
+  const huella = (g, x, y, sc = 1, col = AZ) => { const h = mk('g', { transform: `translate(${x} ${y}) scale(${sc})` }, g); for (let i = 0; i < 7; i++) mk('ellipse', { rx: 20 + i * 14, ry: 28 + i * 18, fill: 'none', stroke: col, 'stroke-width': 6, 'stroke-dasharray': i % 2 ? '30 8' : '50 6' }, h); return h; };
+  const lupa = (g, x, y, sc = 1) => { const l = mk('g', { transform: `translate(${x} ${y}) scale(${sc})` }, g); mk('circle', { r: 90, fill: 'rgba(160,210,255,.15)', stroke: '#D8D0C0', 'stroke-width': 14 }, l); mk('path', { d: 'M64 64 L150 150', stroke: '#6A4A2A', 'stroke-width': 26, 'stroke-linecap': 'round' }, l); return l; };
+  const globo = (g, x, y, r = 200) => { const o = mk('g', { transform: `translate(${x} ${y})` }, g); mk('circle', { r, fill: '#2A6AA0', stroke: '#9AD0FF', 'stroke-width': 6 }, o); [[-60, -60, 90, 60], [70, 30, 70, 90], [-40, 90, 50, 40], [90, -90, 50, 40]].forEach(([a, b, c, d]) => mk('ellipse', { cx: a * r / 200, cy: b * r / 200, rx: c * r / 200, ry: d * r / 200, fill: '#5AA860' }, o)); mk('ellipse', { rx: r, ry: r * 0.35, fill: 'none', stroke: 'rgba(255,255,255,.25)', 'stroke-width': 3 }, o); mk('path', { d: `M0 ${-r} V${r}`, stroke: 'rgba(255,255,255,.25)', 'stroke-width': 3 }, o); return o; };
+  const calendario = (g, x, y, dia, mes, anio, col = RO) => { const c = mk('g', { transform: `translate(${x} ${y})` }, g); mk('rect', { x: -150, y: -170, width: 300, height: 340, rx: 20, fill: '#F3EEE6', stroke: '#8A8070', 'stroke-width': 5 }, c); mk('rect', { x: -150, y: -170, width: 300, height: 90, rx: 20, fill: col }, c); tx(c, 0, -110, mes, 40, '#fff', { keep: 1, alto: 1 }); tx(c, 0, 40, dia, 130, '#1A1410', { keep: 1 }); tx(c, 0, 130, anio, 40, GRIS, { f: 'Mono', keep: 1 }); return c; };
+  const sello = (g, x, y, s, col = RO, rot = -8, size = 80) => { const c = mk('g', { transform: `translate(${x} ${y}) rotate(${rot})` }, g); const wd = s.length * size * 0.62 + 80; mk('rect', { x: -wd / 2, y: -size * 0.8, width: wd, height: size * 1.6, rx: 18, fill: 'none', stroke: col, 'stroke-width': 10 }, c); tx(c, 0, size * 0.36, s, size, col, { keep: 1 }); return c; };
+  const louvre = (g, x, y, sc = 1) => { const l = mk('g', { transform: `translate(${x} ${y}) scale(${sc})` }, g); mk('rect', { x: -520, y: -220, width: 1040, height: 220, fill: '#FFE0A3', stroke: '#6A5A40', 'stroke-width': 5 }, l); mk('path', { d: 'M-180 -220 L-180 -330 H180 V-220 Z', fill: '#FFB86B', stroke: '#6A5A40', 'stroke-width': 5 }, l); mk('path', { d: 'M-200 -330 Q0 -400 200 -330 Z', fill: '#4A5A6A' }, l); for (let i = 0; i < 12; i++) mk('rect', { x: -490 + i * 84, y: -180, width: 40, height: 90, rx: 20, fill: '#3A3A48' }, l); for (let i = 0; i < 4; i++) mk('rect', { x: -130 + i * 70, y: -300, width: 34, height: 60, rx: 17, fill: '#3A3A48' }, l); mk('rect', { x: -45, y: -85, width: 90, height: 85, rx: 8, fill: '#7A3E1D', stroke: '#6A5A40', 'stroke-width': 5 }, l); return l; };
+  const mapaEU = (g) => { const m = mk('g', {}, g); mk('rect', { x: -560, y: -320, width: 1120, height: 660, rx: 30, fill: '#1E3A5A', opacity: 0.5, stroke: 'rgba(255,255,255,.25)', 'stroke-width': 3 }, m);
+    mk('path', { d: 'M-420 -220 L-160 -260 L-40 -190 L-20 -40 L-120 60 L-300 80 L-380 0 L-440 -100 Z', fill: '#6A8A5A', stroke: '#2A3A2A', 'stroke-width': 4 }, m); tx(m, -240, -100, 'FRANCIA', 34, CR, { f: 'Mono', keep: 1 });
+    mk('path', { d: 'M-20 -40 L80 -70 L120 -10 L180 60 L240 140 L300 200 L280 240 L220 200 L160 140 L80 70 L20 20 Z', fill: '#8AA86A', stroke: '#2A3A2A', 'stroke-width': 4 }, m); tx(m, 210, 40, 'ITALIA', 34, CR, { f: 'Mono', keep: 1 }); return m; };
+  const LG = { par: [-280, -200], flo: [70, 20], rom: [150, 110], mil: [20, -40] };
+  const multitud = (g, x0, y, n, paso, sc, a) => { for (let i = 0; i < n; i++) { const e = use(g, i % 3 === 1 ? 'mujer' : 'persona', x0 + i * paso, y + (i % 2) * 14, sc); if (a != null) ap(e, a + i * 0.04, null); } };
+  const bocadillo = (g, x, y, wd, s, col = CR, a) => { const b = mk('g', { transform: `translate(${x} ${y})` }, g); mk('rect', { x: -wd / 2, y: -50, width: wd, height: 100, rx: 50, fill: '#16181D', stroke: '#fff', 'stroke-width': 7 }, b); mk('path', { d: `M-20 48 L-40 90 L10 48 Z`, fill: 'rgba(16,12,10,.85)', stroke: col, 'stroke-width': 4 }, b); tx(b, 0, 14, s, 38, col, { keep: 1 }); if (a != null) ap(b, a, null); return b; };
+  const pulso = (e, base, a, amp = 0.08) => frame.push((t) => { const k = t > a ? 1 + amp * Math.sin((t - a) * 4) : 1; e.setAttribute('transform', `${base} scale(${k.toFixed(3)})`); });
+
+  // 0 · lunes 21 de agosto de 1911, el Louvre cerrado
+  { const g = G(0); cielo(g, '#1E2A44', 0.5); estrellas(g, 30, -200); suelo(g, 300, '#5B4BD6'); louvre(g, 140, 300, 1.05);
+    const c = ap(calendario(g, -640, -40, '21', 'AGOSTO', '1911'), 0, null); pulso(c, 'translate(-640 -40)', w(1), 0.04);
+    const ce = ap(sello(g, 140, 120, 'CERRADO', RO, -6, 64), w(11), null); X.sonido(w(11), 'pop', 0.4); }
+  { const g = GS[0]; ESC = 0; const L = mk('g', {}, g); obrero(L, 0, 0, 2.1); const q = mk('g', { transform: 'translate(120 -120) rotate(8)' }, L); monalisa(q, 0, 0, 0.44);
+    frame.push((t) => { const k = S(t, -0.6, w(12)); L.setAttribute('transform', `translate(${(-620 + 1050 * k).toFixed(1)} ${(330 - 26 * Math.abs(Math.sin(t * 7))).toFixed(1)}) rotate(${(4 * Math.sin(t * 7)).toFixed(1)})`); }); }
+  // 1 · un obrero baja por la escalera con un paquete
+  { const g = G(1); cielo(g, '#2A2420', 0.5); escalera(g, -560, -120, 8, 120, 60);
+    const ob = obrero(g, 0, 0, 1.4); const pq = mk('rect', { x: 20, y: -100, width: 70, height: 100, rx: 6, fill: '#B89060', stroke: '#5A3A1A', 'stroke-width': 4 }, ob);
+    mueve(ob, -420, -40, 380, 400, w(12), w(33), 1.4, 6);
+    const lu = ap(mk('g', {}, g), w(34), null); monalisa(lu, 520, -120, 0.4); halo(lu, 520, -120, 160); tx(lu, 520, 110, '¿DENTRO?', 40, AC);
+    const n = ap(tx(g, -300, -260, 'NADIE SE DA CUENTA', 58, CR, { keep: 1 }), w(40), null); }
+  // 2 · hoy, el más famoso; antes, casi nadie la conocía
+  { const g = G(2); cielo(g, '#1A1410', 0.5); const ml = monalisa(g, -300, 0, 0.9); const h = halo(g, -300, 0, 320); ap(h, w(46), null);
+    const c = ap(tarjeta(g, 380, -170, 640, 130, ORO), w(46), null); tx(c, 0, 22, 'EL MÁS FAMOSO', 62, ORO);
+    const an = ap(mk('g', {}, g), w(52), null); tx(an, 380, 40, 'ANTES DE 1911…', 50, CR); multitud(an, 230, 280, 4, 100, 0.6, w(57)); tx(an, 380, 120, 'CASI NADIE', 60, RO); tx(an, 380, 180, 'SABÍA CÓMO ERA', 40, GR); }
+  // 3 · la pregunta y la promesa
+  { const g = G(3); cielo(g, '#0A0A14', 0.85); estrellas(g, 50, 400);
+    ap(tx(g, 0, -200, '¿CÓMO UN ROBO', 80, CR, { keep: 1 }), w(66), null); ap(tx(g, 0, -100, 'LA HIZO FAMOSA?', 90, AC, { keep: 1 }), w(69), null);
+    const r = ap(mk('g', {}, g), w(81), null); const c = tarjeta(r, 0, 120, 640, 120, ORO); tx(c, 0, 20, 'LA RESPUESTA, AL FINAL', 46, ORO); X.sonido(w(81), 'notificacion', 0.4); }
+  // 4 · mide 77 × 53 cm
+  { const g = G(4); pared(g); const ml = monalisa(g, -300, 20, 0.62);
+    const v = mk('path', { d: 'M-160 -130 V170', stroke: AC, 'stroke-width': 6 }, g); traza(v, w(89), w(93)); const hz = mk('path', { d: 'M-390 220 H-210', stroke: AC, 'stroke-width': 6 }, g); traza(hz, w(94), w(98));
+    ap(tx(g, -80, 30, '77 cm', 44, AC, { a: 'start' }), w(93), null); ap(tx(g, -300, 280, '53 cm', 44, AC), w(97), null);
+    const ca = ap(mk('g', {}, g), w(102), null); cuadro(ca, 380, -10, 380, 540, '#7A4A8A'); tx(ca, 380, -10, 'CARTEL', 50, CR); tx(ca, 380, 320, 'MÁS GRANDE', 36, GR, { f: 'Mono' }); }
+  // 5 · Leonardo, tabla de álamo, principios del siglo XVI
+  { const g = G(5); cielo(g, '#2A1E14', 0.45);
+    const ta = mk('g', { transform: 'translate(-320 20)' }, g); mk('rect', { x: -200, y: -290, width: 400, height: 580, rx: 8, fill: '#C8A070', stroke: '#6A4A20', 'stroke-width': 6 }, ta); for (let i = 0; i < 12; i++) { const p = mk('path', { d: `M${-190 + i * 32} -280 Q${-170 + i * 32 + (i % 3) * 10} 0 ${-190 + i * 32} 280`, stroke: '#9A7040', 'stroke-width': 3, fill: 'none' }, ta); traza(p, w(109) + i * 0.08, w(115)); }
+    const ml = ap(mk('g', {}, g), w(108), null); monalisa(ml, -320, 20, 0.5, { sinMarco: 1 });
+    const c = ap(tarjeta(g, 380, -170, 560, 130, AC), w(104), null); tx(c, 0, 22, 'LEONARDO DA VINCI', 44, AC);
+    ap(tx(g, 380, 10, 'MADERA DE ÁLAMO', 46, CR), w(113), null); const s = ap(tarjeta(g, 380, 150, 460, 110, ORO), w(117), null); tx(s, 0, 18, 'SIGLO XVI', 54, ORO); }
+  // 6 · se la llevó a Francia: colecciones del rey
+  { const g = G(6); cielo(g, '#14202E', 0.4); const m = mapaEU(g);
+    marca(g, LG.flo, 'FLORENCIA', CR, 50); const pa = ap(marca(g, LG.par, 'PARÍS', AC, -30), w(128), null);
+    const ru = mk('path', { d: `M${LG.flo[0]} ${LG.flo[1]} Q-60 -180 ${LG.par[0]} ${LG.par[1]}`, stroke: AC, 'stroke-width': 8, fill: 'none', 'stroke-dasharray': '18 10' }, g); traza(ru, w(123), w(128));
+    const ml = monalisa(g, 0, 0, 0.12); frame.push((t) => { const k = C.inOut(S(t, w(123), w(128))); const x = LG.flo[0] + (LG.par[0] - LG.flo[0]) * k, y = LG.flo[1] + (LG.par[1] - LG.flo[1]) * k - 140 * Math.sin(Math.PI * k); ml.setAttribute('transform', `translate(${x.toFixed(1)} ${(y - 40).toFixed(1)}) scale(0.12)`); });
+    const re = ap(mk('g', {}, g), w(133), null); use(re, 'corona', 720, -80, 1.8); tx(re, 720, 60, 'COLECCIÓN', 36, ORO); tx(re, 720, 110, 'DEL REY', 44, ORO); }
+  // 7 · 1911: Salón Cuadrado, sin cola y sin cristal
+  { const g = G(7); pared(g); const cs = [['#6A4A3A', -700, -120, 220, 300], ['#3A5A4A', -440, -160, 260, 220], ['#7A5A2A', 200, -150, 240, 200], ['#4A3A5A', 470, -100, 220, 320]];
+    cs.forEach(([c, x, y, a, b], i) => ap(cuadro(g, x, y, a, b, c), w(145) + i * 0.15, null)); monalisa(g, -120, -60, 0.48);
+    const c = ap(tarjeta(g, -120, -390, 560, 100, AC), w(141), null); tx(c, 0, 16, 'SALÓN CUADRADO', 44, AC);
+    const ic = ap(mk('g', {}, g), w(149), null); multitud(ic, -620, 360, 5, 50, 0.5); tachar(g, -520, 260, 110, w(150)); tx(ic, -520, 420, 'SIN COLA', 32, CR);
+    const cr = ap(mk('g', {}, g), w(152), null); mk('rect', { x: 260, y: 170, width: 180, height: 180, fill: 'rgba(160,210,255,.25)', stroke: '#9AD0FF', 'stroke-width': 6 }, cr); tachar(g, 350, 260, 110, w(153)); tx(cr, 350, 420, 'SIN CRISTAL', 32, CR); }
+  // 8 · los lunes, cerrado para limpiar: ese era el plan
+  { const g = G(8); cielo(g, '#1E2A3A', 0.4); suelo(g, 300, '#7A5BE0');
+    const c = calendario(g, -560, -40, 'LUN', 'CADA SEMANA', 'CERRADO', AZ);
+    const es = mk('g', { transform: 'translate(60 300)' }, g); mk('path', { d: 'M0 0 L120 -380', stroke: MAD, 'stroke-width': 16, 'stroke-linecap': 'round' }, es); mk('path', { d: 'M-60 0 L60 0 L40 -60 L-40 -60 Z', fill: ORO, stroke: '#6A4A18', 'stroke-width': 4 }, es);
+    frame.push((t) => es.setAttribute('transform', `translate(60 300) rotate(${(10 * Math.sin(t * 3)).toFixed(1)})`));
+    mk('path', { d: 'M180 300 L200 180 H320 L340 300 Z', fill: '#6A7A8A', stroke: '#2A3A4A', 'stroke-width': 5 }, g); ap(tx(g, 60, -200, 'LIMPIEZA', 54, AZ, { keep: 1 }), w(160), null);
+    const pl = ap(tarjeta(g, 560, -20, 480, 160, RO), w(163), null); tx(pl, 0, -10, 'ESE ERA', 40, CR); tx(pl, 0, 52, 'EL PLAN', 64, RO); X.sonido(w(165), 'pop', 0.4); }
+  // 9 · el ladrón: Vincenzo Peruggia, 29 años, italiano
+  { const g = G(9); cielo(g, '#120E0C', 0.7); const so = mk('g', {}, g); use(so, 'persona', -380, 300, 3); mk('rect', { x: -1100, y: -700, width: 2200, height: 1400, fill: 'rgba(0,0,0,.35)' }, g);
+    const ic = ap(tx(g, -380, -180, '?', 160, AC, { keep: 1 }), w(167), null);
+    const c = ap(tarjeta(g, 330, -150, 720, 150, AC), w(171), null); tx(c, 0, -14, 'VINCENZO', 54, AC); tx(c, 0, 50, 'PERUGGIA', 54, AC);
+    const ed = ap(tarjeta(g, 140, 60, 320, 120, CR), w(177), null); tx(ed, 0, 20, '29 AÑOS', 46, CR);
+    const it = ap(mk('g', { transform: 'translate(520 60)' }, g), w(175), null); ['#2A8A4A', '#F3EEE6', '#C83A3A'].forEach((col, i) => mk('rect', { x: -90 + i * 60, y: -50, width: 60, height: 100, fill: col }, it)); tx(it, 0, 100, 'ITALIANO', 30, CR, { f: 'Mono' }); }
+  // 10 · conocía el museo: ponía cristales protectores
+  { const g = G(10); pared(g); const ml = monalisa(g, -260, -20, 0.55);
+    const cr = mk('rect', { x: -380, y: -200, width: 240, height: 340, fill: 'rgba(160,210,255,.18)', stroke: '#9AD0FF', 'stroke-width': 8 }, g); mueve(cr, 0, -500, 0, 0, w(186), w(192));
+    const ob = obrero(g, 120, 300, 1.2); ap(ob, w(184), null);
+    const c = ap(tarjeta(g, 470, -180, 560, 130, AZ), w(187), null); tx(c, 0, -6, 'PONÍA CRISTALES', 40, AZ); tx(c, 0, 44, 'PROTECTORES', 36, CR);
+    ap(tx(g, 470, 0, 'CONOCÍA EL MUSEO', 44, CR), w(179), null); ap(tx(g, 470, 60, 'POR DENTRO', 50, AC), w(183), null); }
+  // 11 · domingo: entra con el público, se esconde, pasa la noche
+  { const g = G(11); cielo(g, '#0A1020', 0.4); const no = ap(mk('g', {}, g), w(209), null); mk('rect', { x: -1100, y: -700, width: 2200, height: 1400, fill: '#050818', opacity: 0.6 }, no); estrellas(no, 40, -100); mk('circle', { cx: 640, cy: -300, r: 60, fill: '#F3EEC6' }, no);
+    multitud(g, -820, 300, 7, 80, 0.7, w(198)); const [p, h] = puerta(g, 300, 300, '#D9572B'); tx(g, 300, -40, 'ALMACÉN', 34, GR, { f: 'Mono', keep: 1 });
+    const ob = obrero(g, 0, 0, 0.9); mueve(ob, -200, 300, 300, 300, w(203), w(208)); frame.push((t) => ob.setAttribute('opacity', t < w(208) ? 1 : 0));
+    const c = ap(tarjeta(g, -460, -200, 400, 110, AC), w(193), null); tx(c, 0, 18, 'DOMINGO', 50, AC); reloj(g, -460, 0, 90, (t) => 17 + 2.5 * Math.max(0, t - w(209))); }
+  // 12 · lunes por la mañana: bata blanca como los demás
+  { const g = G(12); cielo(g, '#E8C890', 0.18); pared(g); sol(g, 700, -300, 60);
+    for (let i = 0; i < 5; i++) { const o = obrero(g, -620 + i * 230, 300, 1.1, i % 2); ap(o, w(223) + i * 0.1, null); }
+    const el = ap(mk('g', {}, g), w(218), null); mk('path', { d: 'M-160 -60 L-160 -160', stroke: AC, 'stroke-width': 0 }, el); const fl = flecha(el, -160, -150, -160, 30, AC, 12); tx(el, -160, -190, 'ÉL', 50, AC, { keep: 1 });
+    ap(tx(g, 300, -200, 'IGUAL QUE LOS DEMÁS', 52, CR, { keep: 1 }), w(223), null); }
+  // 13 · salón vacío: descuelga el cuadro de cuatro ganchos
+  { const g = G(13); pared(g); cuadro(g, -680, -100, 220, 300, '#D9572B'); cuadro(g, 640, -120, 260, 220, '#3A5A4A');
+    const gc = ap(ganchos(g, 0, -60, 150, 0.9), w(236), null); const ml = monalisa(g, 0, -60, 0.55); mueve(ml, 0, -60, 60, 160, w(236), w(244), 0.72);
+    const c = ap(tarjeta(g, 0, -400, 520, 100, CR), w(234), null); tx(c, 0, 16, 'SALÓN VACÍO', 44, CR);
+    const n = ap(tarjeta(g, 380, 200, 380, 110, AC), w(240), null); tx(n, 0, 18, '4 GANCHOS', 46, AC); X.sonido(w(236), 'click', 0.5); }
+  // 14 · en la escalera: fuera marco y cristal; la tabla, bajo la bata
+  { const g = G(14); cielo(g, '#2A2420', 0.5); escalera(g, -700, -60, 6, 140, 60);
+    const ma = mk('rect', { x: -170, y: -240, width: 340, height: 480, rx: 10, fill: 'none', stroke: ORO2, 'stroke-width': 30 }, g); const mg = mk('g', {}, g); mg.appendChild(ma); mueve(mg, -260, -40, -620, 320, w(250), w(253), 0.5);
+    const cj = mk('rect', { x: -190, y: -260, width: 380, height: 520, fill: 'rgba(160,210,255,.2)', stroke: '#9AD0FF', 'stroke-width': 6 }, g); const cg = mk('g', {}, g); cg.appendChild(cj); mueve(cg, -260, -40, -420, 360, w(254), w(257), 0.5);
+    const ml = monalisa(g, -260, -40, 0.5, { sinMarco: 1 }); mueve(ml, -260, -40, 330, 40, w(258), w(264), 0.42);
+    const ob = obrero(g, 380, 300, 1.6); ap(tx(g, -260, -340, 'FUERA MARCO Y CRISTAL', 48, CR, { keep: 1 }), w(250), null); ap(tx(g, 380, -280, 'BAJO LA BATA', 44, AC, { keep: 1 }), w(260), null); }
+  // 15 · la puerta, cerrada con llave; quita el pomo… no se abre
+  { const g = G(15); cielo(g, '#1E1A18', 0.5); const [p, h] = puerta(g, -100, 320); const po = mk('circle', { cx: -10, cy: 160, r: 16, fill: ORO }, g); frame.push((t) => { const k = S(t, w(277), w(279)); po.setAttribute('cx', (-10 + 300 * k).toFixed(1)); po.setAttribute('cy', (160 + 200 * k * k).toFixed(1)); });
+    temblor(h, w(280), w(283), 6); const ca = ap(mk('g', { transform: 'translate(-100 60)' }, g), w(274), null); mk('rect', { x: -40, y: -20, width: 80, height: 70, rx: 10, fill: '#8A8A90' }, ca); mk('path', { d: 'M-24 -20 V-50 Q0 -80 24 -50 V-20', stroke: '#8A8A90', 'stroke-width': 12, fill: 'none' }, ca);
+    const ob = obrero(g, 300, 320, 1.4); ap(tx(g, 520, -120, 'CERRADA', 64, RO, { keep: 1 }), w(274), null); ap(tx(g, 520, -30, 'CON LLAVE', 48, CR), w(276), null); ap(sello(g, 520, 120, 'NO ABRE', RO, 6, 50), w(281), null); X.sonido(w(281), 'click', 0.5); }
+  // 16 · aparece un fontanero… y le abre la puerta
+  { const g = G(16); cielo(g, '#1E1A18', 0.5); const [p, h] = puerta(g, -60, 320);
+    frame.push((t) => { const k = C.inOut(S(t, w(300), w(303))); h.setAttribute('transform', `translate(${(-110 * k).toFixed(1)} 0) scale(${(1 - 0.85 * k).toFixed(3)} 1)`); });
+    const lu = mk('rect', { x: -110, y: -292, width: 220, height: 292, fill: '#F3E8B0', opacity: 0 }, p); frame.push((t) => lu.setAttribute('opacity', (0.8 * S(t, w(300), w(303))).toFixed(2)));
+    const fo = mk('g', {}, g); use(fo, 'persona', 0, 0, 1); mk('path', { d: 'M-36 -118 H36 L40 -10 H-40 Z', fill: '#3A5A8A' }, fo); mk('path', { d: 'M30 -90 L90 -150 M80 -160 L100 -140', stroke: '#9A9AA0', 'stroke-width': 12, 'stroke-linecap': 'round' }, fo); mueve(fo, -800, 320, -320, 320, w(285), w(287), 1.4, 4);
+    obrero(g, 300, 320, 1.4); ap(tx(g, -300, -200, 'UN FONTANERO', 50, AZ, { keep: 1 }), w(286), null); bocadillo(g, 300, -160, 440, '¿ME AYUDAS?', CR, w(290)); }
+  // 17 · sale a la calle con la Mona Lisa
+  { const g = G(17); cielo(g, '#E8C890', 0.2); sol(g, -700, -300, 60); suelo(g, 300, '#8E7BFF');
+    for (let i = 0; i < 6; i++) { const x = -860 + i * 340; mk('rect', { x: x, y: -260, width: 280, height: 560, fill: i % 2 ? '#FFE0A3' : '#FFB86B', stroke: '#6A5A40', 'stroke-width': 4 }, g); for (let r = 0; r < 4; r++) for (let c = 0; c < 3; c++) mk('rect', { x: x + 30 + c * 85, y: -220 + r * 120, width: 50, height: 80, fill: '#3A3A48' }, g); mk('path', { d: `M${x + 170} 300 V60 M${x + 150} 60 H${x + 190}`, stroke: '#2A2A2A', 'stroke-width': 8 }, g); }
+    const ob = obrero(g, 0, 0, 1.3); mueve(ob, -500, 320, 700, 320, w(304), w(316), 1.3, 5);
+    ap(tx(g, 0, -320, 'LIBRE, EN LA CALLE', 58, AC, { keep: 1 }), w(307), null); ap(tarjeta(g, -500, 120, 420, 90, CR), w(308), null); ap(tx(g, -500, 136, 'CON LA MONA LISA', 34, CR), w(310), null); }
+  // 18 · lo más increíble vino después
+  { const g = G(18); cielo(g, '#0A0A14', 0.85); const t1 = ap(tx(g, 0, -60, 'LO MÁS INCREÍBLE', 96, CR, { keep: 1 }), w(312), null); ap(tx(g, 0, 60, 'VINO DESPUÉS…', 96, AC, { keep: 1 }), w(315), null); pulso(t1, '', w(314), 0.03); X.sonido(w(314), 'whoosh', 0.4); }
+  // 19 · martes: un pintor va a copiarlo y ve la pared vacía
+  { const g = G(19); pared(g); const gc = ganchos(g, -60, -80, 150, 0.9); halo(g, -60, -80, 260);
+    const ca = mk('g', { transform: 'translate(560 300)' }, g); mk('path', { d: 'M-120 0 L0 -440 L120 0 M0 -440 V0', stroke: MAD, 'stroke-width': 12, fill: 'none' }, ca); mk('rect', { x: -130, y: -400, width: 260, height: 220, fill: '#F3EEE6', stroke: '#8A8070', 'stroke-width': 4 }, ca);
+    const pi = use(g, 'persona', 320, 300, 1.3); const c = ap(calendario(g, -640, -60, 'MAR', 'AGOSTO', '22 · 1911', AZ), w(318), null);
+    ap(tx(g, -60, 220, 'PARED VACÍA', 64, RO, { keep: 1 }), w(329), null); bocadillo(g, 320, -220, 200, '¿?', AC, w(327)); }
+  // 20 · los guardias: «se lo habrán llevado a fotografiar»
+  { const g = G(20); pared(g); ganchos(g, -500, -80, 120, 0.7); for (let i = 0; i < 2; i++) policia(g, -60 + i * 160, 320, 1.2);
+    const fo = ap(mk('g', { transform: 'translate(420 -120)' }, g), w(338), null); mk('rect', { x: -150, y: -100, width: 300, height: 200, rx: 20, fill: '#3A3A3A', stroke: '#1A1A1A', 'stroke-width': 6 }, fo); mk('circle', { r: 70, fill: '#1A1A2A', stroke: '#8A8A9A', 'stroke-width': 10 }, fo); mk('rect', { x: 60, y: -140, width: 70, height: 40, fill: '#5A5A5A' }, fo);
+    const fl = mk('circle', { cx: 420, cy: -120, r: 10, fill: '#fff', opacity: 0 }, g); frame.push((t) => { const k = Math.max(0, 1 - Math.abs(t - w(340)) * 3); fl.setAttribute('r', (10 + 400 * k).toFixed(1)); fl.setAttribute('opacity', (0.7 * k).toFixed(2)); });
+    bocadillo(g, 40, -200, 520, 'ESTARÁ EN FOTOGRAFÍA', CR, w(333)); X.sonido(w(340), 'click', 0.5); }
+  // 21 · pasan horas hasta la alarma
+  { const g = G(21); cielo(g, '#1E1A18', 0.4); reloj(g, -360, 0, 220, (t) => 7 + 1.6 * Math.max(0, t - w(341)));
+    const al = ap(mk('g', { transform: 'translate(440 -40)' }, g), w(346), null); mk('path', { d: 'M-110 80 Q-110 -140 0 -140 Q110 -140 110 80 Z', fill: RO, stroke: '#6A1A1A', 'stroke-width': 6 }, al); mk('rect', { x: -140, y: 80, width: 280, height: 30, rx: 10, fill: '#6A1A1A' }, al); temblor(al, w(347), w(354), 14, 'translate(440 -40)');
+    ap(tx(g, 440, 230, '¡ALARMA!', 70, RO), w(348), null); ap(tx(g, -360, 290, 'PASAN HORAS', 50, CR), w(342), null); X.sonido(w(348), 'notificacion', 0.5); }
+  // 22 · el Louvre cerró una semana; la policía revisó cada rincón
+  { const g = G(22); cielo(g, '#1E2A44', 0.4); suelo(g, 300, '#5B4BD6'); louvre(g, -260, 300, 0.75);
+    const c = ap(tarjeta(g, 520, -200, 440, 170, RO), w(351), null); tx(c, 0, -14, 'CERRADO', 36, CR, { f: 'Mono' }); cuenta(c, 0, 52, 70, RO, w(352), w(354), 0, 7, (v) => Math.round(v) + ' DÍAS');
+    for (let i = 0; i < 3; i++) { const p = policia(g, 0, 0, 0.9); mueve(p, 160 + i * 150, 320, 280 + i * 150, 320, w(356), w(359) + i, 0.9, 4); ap(p, w(356) + i * 0.1, null); }
+    const lu = ap(lupa(g, -260, 40, 1), w(357), null); frame.push((t) => lu.setAttribute('transform', `translate(${(-260 + 220 * Math.sin(t * 1.4)).toFixed(1)} ${(40 + 60 * Math.cos(t * 1.9)).toFixed(1)})`)); }
+  // 23 · la noticia da la vuelta al mundo
+  { const g = G(23); cielo(g, '#0A1020', 0.7); estrellas(g, 60, 540); const gl = globo(g, 0, 40, 260);
+    for (let i = 0; i < 6; i++) { const a0 = i * Math.PI / 3; const p = mk('path', { d: `M0 40 Q${(Math.cos(a0) * 300).toFixed(0)} ${(40 + Math.sin(a0) * 300).toFixed(0)} ${(Math.cos(a0 + 0.8) * 420).toFixed(0)} ${(40 + Math.sin(a0 + 0.8) * 360).toFixed(0)}`, stroke: AC, 'stroke-width': 6, fill: 'none', 'stroke-dasharray': '14 10' }, g); traza(p, w(362) + i * 0.15, w(367)); }
+    ap(tx(g, 0, -300, 'NOTICIA MUNDIAL', 64, AC, { keep: 1 }), w(362), null); }
+  // 24 · la cara de la Mona Lisa en primera página, día tras día
+  { const g = G(24); cielo(g, '#2A2420', 0.4); const T = ['LE PETIT PARISIEN', 'LE MATIN', 'NEW YORK TIMES', 'CORRIERE', 'LE FIGARO'];
+    T.forEach((s, i) => { const p = periodico(g, -560 + i * 280, 20 + (i % 2) * 30, 0.75, -8 + i * 4, s); ap(p, w(369) + i * 0.35, null); X.sonido(w(369) + i * 0.35, 'pop', 0.25); });
+    const c = ap(tarjeta(g, 0, -360, 520, 100, AC), w(380), null); tx(c, 0, 16, 'DÍA TRAS DÍA', 50, AC); }
+  // 25 · miles de personas hacen cola para ver el hueco
+  { const g = G(25); pared(g); ganchos(g, 380, -120, 120, 0.7); const hu = mk('rect', { x: 260, y: -270, width: 240, height: 300, fill: 'none', stroke: RO, 'stroke-width': 6, 'stroke-dasharray': '20 12' }, g); ap(hu, w(397), null);
+    multitud(g, -900, 330, 16, 72, 0.8, w(389)); const c = ap(tarjeta(g, -360, -220, 600, 150, AC), w(389), null); cuenta(c, 0, 0, 70, AC, w(389), w(393), 0, 1000, (v) => Math.round(v).toLocaleString('es-ES') + '+'); tx(c, 0, 52, 'PERSONAS EN COLA', 30, CR, { f: 'Mono' });
+    ap(tx(g, 380, 140, 'EL HUECO', 54, RO), w(397), null); }
+  // 26 · iban a mirar cuatro ganchos de hierro
+  { const g = G(26); pared(g); const gc = ganchos(g, -200, 0, 220, 1.4); halo(g, -200, 0, 380); const lu = ap(lupa(g, 280, -60, 1.6), w(403), null);
+    const c = ap(tarjeta(g, 500, 220, 520, 130, AC), w(404), null); tx(c, 0, 0, '4 GANCHOS', 50, AC); tx(c, 0, 50, 'DE HIERRO', 34, CR); }
+  // 27 · detenidos famosos: el poeta Apollinaire, libre a los pocos días
+  { const g = G(27); cielo(g, '#1A1410', 0.5); const re = mk('g', { transform: 'translate(-320 0)' }, g); for (let i = 0; i < 7; i++) mk('rect', { x: -240 + i * 80, y: -280, width: 16, height: 560, fill: '#5A5A60' }, re); use(re, 'persona', 40, 260, 2.2); mk('rect', { x: -260, y: -300, width: 540, height: 24, fill: '#4A4A50' }, re);
+    const c = ap(tarjeta(g, 420, -160, 600, 170, AC), w(414), null); tx(c, 0, -20, 'POETA', 34, CR, { f: 'Mono' }); tx(c, 0, 44, 'G. APOLLINAIRE', 52, AC);
+    use(g, 'rollo', 420, 50, 1.1); const l = ap(sello(g, 420, 230, 'LIBRE', VE, -6, 70), w(421), null); X.sonido(w(421), 'pop', 0.4);
+    ap(tx(g, -320, -350, 'DETENIDOS FAMOSOS', 50, CR, { keep: 1 }), w(410), null); }
+  // 28 · ¿y el ladrón? a pocas calles
+  { const g = G(28); cielo(g, '#1A2A3A', 0.35); const ca = mk('g', {}, g); for (let i = -5; i <= 5; i++) { mk('path', { d: `M${i * 160} -400 L${i * 160 + 60} 400`, stroke: '#4A5A6A', 'stroke-width': 18 }, ca); mk('path', { d: `M-900 ${i * 90} L900 ${i * 90 - 40}`, stroke: '#4A5A6A', 'stroke-width': 12 }, ca); }
+    mk('path', { d: 'M-900 -300 Q0 -200 900 -330', stroke: '#2A6AA0', 'stroke-width': 50, fill: 'none' }, g); tx(g, 600, -260, 'SENA', 30, AZ, { f: 'Mono', keep: 1 });
+    const lv = marca(g, [-300, -150], 'LOUVRE', AC, -30); const pe = ap(marca(g, [60, 140], '?', RO, -30), w(432), null);
+    const ru = mk('path', { d: 'M-300 -150 L-160 -80 L-60 40 L60 140', stroke: RO, 'stroke-width': 8, 'stroke-dasharray': '12 10', fill: 'none' }, g); traza(ru, w(432), w(434));
+    ap(tx(g, -300, 300, '¿DÓNDE ESTABA?', 60, CR), w(430), null); ap(tx(g, 420, 300, 'A POCAS CALLES', 54, RO), w(433), null); }
+  // 29 · la policía lo interroga en su habitación
+  { const g = G(29); cielo(g, '#2A2018', 0.5); pared(g, '#C8A878'); mk('rect', { x: 340, y: -260, width: 260, height: 220, fill: '#1A2A44', stroke: MAD, 'stroke-width': 12 }, g); mk('rect', { x: -200, y: 160, width: 400, height: 40, fill: MAD }, g);
+    policia(g, -420, 320, 1.4); const so = use(g, 'persona', 120, 320, 1.4); bocadillo(g, -420, -200, 380, '¿Y USTED?', CR, w(439)); bocadillo(g, 140, -200, 340, 'NADA…', AC, w(441));
+    ap(tarjeta(g, 0, -400, 520, 90, CR), w(437), null); ap(tx(g, 0, -386, 'INTERROGATORIO', 40, CR, { keep: 1 }), w(437), null); }
+  // 30 · su huella en el cristal… pero no se podía buscar
+  { const g = G(30); cielo(g, '#0E1420', 0.6); const cr = mk('rect', { x: -720, y: -280, width: 480, height: 480, fill: 'rgba(160,210,255,.12)', stroke: '#9AD0FF', 'stroke-width': 6 }, g);
+    const hu = ap(huella(g, -480, -40, 1.2, AZ), w(444), null); const lu = ap(lupa(g, -400, 0, 1.3), w(446), null);
+    const ar = ap(mk('g', { transform: 'translate(360 40)' }, g), w(452), null); mk('rect', { x: -220, y: -260, width: 440, height: 500, rx: 12, fill: '#6A5A48', stroke: '#2A2018', 'stroke-width': 6 }, ar); for (let i = 0; i < 4; i++) { mk('rect', { x: -190, y: -230 + i * 120, width: 380, height: 100, fill: '#8A7A64', stroke: '#2A2018', 'stroke-width': 4 }, ar); mk('rect', { x: -30, y: -190 + i * 120, width: 60, height: 16, rx: 8, fill: ORO }, ar); }
+    tx(ar, 0, 300, 'ARCHIVO DE POLICÍA', 32, CR, { f: 'Mono' }); ap(sello(g, 0, -40, 'NO LO RECONOCIERON', RO, -8, 60), w(466), null); X.sonido(w(466), 'pop', 0.5); }
+  // 31 · dos años en un baúl con doble fondo, en París
+  { const g = G(31); pared(g, '#C8A878'); const [b, tapa] = baul(g, -260, 260, 1.2);
+    const fo = ap(mk('g', {}, g), w(482), null); mk('path', { d: 'M-560 250 H40', stroke: AC, 'stroke-width': 6, 'stroke-dasharray': '18 10' }, fo); tx(fo, -260, 360, 'DOBLE FONDO', 40, AC);
+    const ml = ap(monalisa(g, -260, 230, 0.12, { sinMarco: 1 }), w(483), null);
+    const c = ap(tarjeta(g, 500, -150, 460, 170, AC), w(473), null); tx(c, 0, -14, 'ESCONDIDA', 36, CR, { f: 'Mono' }); cuenta(c, 0, 52, 70, AC, w(474), w(477), 0, 2, (v) => '+' + Math.round(v) + ' AÑOS');
+    ap(tx(g, 500, 80, 'EN PARÍS', 50, CR), w(489), null); }
+  // 32 · diciembre de 1913: carta a Florencia firmada «Leonardo»
+  { const g = G(32); cielo(g, '#2A1E14', 0.45); const ca = mk('g', { transform: 'translate(-300 20) rotate(-4)' }, g); mk('rect', { x: -260, y: -320, width: 520, height: 640, fill: '#EFE6D2', stroke: '#9A8A6A', 'stroke-width': 5 }, ca);
+    for (let i = 0; i < 9; i++) { const p = mk('path', { d: `M-210 ${-250 + i * 50} q60 -8 120 0 t120 0 t120 0`, stroke: '#3A2A1A', 'stroke-width': 4, fill: 'none' }, ca); traza(p, w(494) + i * 0.2, w(499) + i * 0.2); }
+    const fi = mk('path', { d: 'M-40 230 q30 -60 50 0 q20 40 40 -10 q20 -40 40 0 q20 30 50 -10', stroke: AC, 'stroke-width': 6, fill: 'none' }, ca); traza(fi, w(503), w(507)); const fn = ap(tx(ca, 100, 300, '«LEONARDO»', 40, AC, { keep: 1 }), w(506), null);
+    const c = ap(calendario(g, 420, -140, 'DIC', 'DICIEMBRE', '1913', RO), w(491), null);
+    const de = ap(tarjeta(g, 420, 170, 560, 130, ORO), w(497), null); tx(de, 0, -10, 'ALFREDO GERI', 46, ORO); tx(de, 0, 42, 'ANTICUARIO · FLORENCIA', 26, CR, { f: 'Mono' }); }
+  // 33 · Geri avisa a Giovanni Poggi, director de los Uffizi
+  { const g = G(33); cielo(g, '#1A2A3A', 0.35); const ga = mk('g', { transform: 'translate(340 300)' }, g); mk('rect', { x: -360, y: -320, width: 720, height: 320, fill: '#FFE0A3', stroke: '#6A5A40', 'stroke-width': 5 }, ga); for (let i = 0; i < 8; i++) mk('rect', { x: -330 + i * 86, y: -280, width: 30, height: 280, fill: '#E8DCC0' }, ga); mk('path', { d: 'M-380 -320 L0 -420 L380 -320 Z', fill: '#FFB86B', stroke: '#6A5A40', 'stroke-width': 5 }, ga); tx(ga, 0, 60, 'GALERÍA DE LOS UFFIZI', 34, CR, { f: 'Mono' }); ap(ga, w(514), null);
+    use(g, 'persona', -170, 320, 1.9); const a = tarjeta(g, -560, -200, 380, 100, ORO); tx(a, 0, 16, 'GERI', 50, ORO); const b = ap(tarjeta(g, -560, 60, 480, 140, AC), w(518), null); tx(b, 0, -12, 'GIOVANNI POGGI', 42, AC); tx(b, 0, 40, 'DIRECTOR', 28, CR, { f: 'Mono' });
+    const fl = ap(flecha(g, -560, -140, -560, -20, CR, 10), w(509), null); bocadillo(g, -200, -300, 400, '¡LA TIENE!', AC, w(509)); }
+  // 34 · quedan en un hotel de Florencia
+  { const g = G(34); cielo(g, '#E8A860', 0.2); sol(g, -700, -280, 60); suelo(g, 300, '#FFB347'); const ho = mk('g', { transform: 'translate(0 300)' }, g); mk('rect', { x: -320, y: -520, width: 640, height: 520, fill: '#D8B890', stroke: '#6A5A40', 'stroke-width': 5 }, ho); for (let r = 0; r < 4; r++) for (let c = 0; c < 5; c++) mk('rect', { x: -280 + c * 120, y: -480 + r * 110, width: 60, height: 80, fill: '#3A3A48' }, ho);
+    const le = ap(mk('g', {}, ho), w(523), null); mk('rect', { x: -200, y: -580, width: 400, height: 80, rx: 12, fill: '#1A1410', stroke: ORO, 'stroke-width': 4 }, le); tx(le, 0, -526, 'HOTEL', 50, ORO, { keep: 1, alto: 1 });
+    ap(marca(g, [-600, 60], 'FLORENCIA', AC, -30), w(525), null); use(g, 'persona', 460, 300, 1); use(g, 'persona', 560, 300, 1); obrero(g, 700, 300, 1); }
+  // 35 · abre el baúl, ropa vieja, doble fondo… y allí estaba
+  { const g = G(35); cielo(g, '#1A1410', 0.6); const [b, tapa] = baul(g, 0, 300, 1.3);
+    frame.push((t) => { const k = C.inOut(S(t, w(527), w(529))); tapa.setAttribute('transform', `translate(-260 -160) rotate(${(-110 * k).toFixed(1)}) translate(260 160)`); });
+    for (let i = 0; i < 5; i++) { const r = mk('rect', { x: -60, y: -40, width: 120, height: 80, rx: 20, fill: ['#6A6A8A', '#8A6A5A', '#5A7A6A', '#7A5A7A', '#6A7A5A'][i] }, g); const dx = -600 + i * 280; mueve(r, 0, 200, dx, -260 + (i % 2) * 120, w(530) + i * 0.1, w(532) + i * 0.1); ap(r, w(530), null); }
+    const ml = monalisa(g, 0, 0, 0.6); mueve(ml, 0, 260, 0, -60, w(537), w(539), 0.78); ap(ml, w(536), null); const h = ap(halo(g, 0, -60, 340), w(538), null);
+    ap(tx(g, 0, -380, '…Y ALLÍ ESTABA', 70, ORO, { keep: 1 }), w(537), null); X.sonido(w(538), 'notificacion', 0.5); }
+  // 36 · Poggi busca los sellos del Louvre detrás: era la auténtica
+  { const g = G(36); cielo(g, '#2A1E14', 0.45); const tr = mk('g', { transform: 'translate(-260 20)' }, g); mk('rect', { x: -200, y: -290, width: 400, height: 580, rx: 8, fill: '#B8905A', stroke: '#6A4A20', 'stroke-width': 6 }, tr); for (let i = 0; i < 10; i++) mk('path', { d: `M${-180 + i * 38} -280 Q${-170 + i * 38} 0 ${-180 + i * 38} 280`, stroke: '#8A6A3A', 'stroke-width': 3, fill: 'none' }, tr);
+    const s1 = ap(mk('g', {}, tr), w(548), null); mk('circle', { cx: -60, cy: -120, r: 56, fill: 'none', stroke: '#6A1A1A', 'stroke-width': 8 }, s1); tx(s1, -60, -108, 'MUSÉE', 22, '#6A1A1A', { f: 'Mono', keep: 1 }); mk('rect', { x: 0, y: 60, width: 160, height: 70, fill: 'none', stroke: '#1A1A4A', 'stroke-width': 6 }, s1); tx(s1, 80, 104, 'LOUVRE', 24, '#1A1A4A', { f: 'Mono', keep: 1 });
+    const lu = lupa(g, 0, 0, 1.2); mueve(lu, -380, 80, -300, -100, w(541), w(548), 1.2); ap(tx(g, -260, -390, 'LA PARTE DE ATRÁS', 48, CR, { keep: 1 }), w(544), null);
+    const au = ap(tarjeta(g, 460, -20, 520, 170, VE), w(551), null); tx(au, 0, -14, '✔', 60, VE); tx(au, 0, 56, 'AUTÉNTICA', 60, VE); X.sonido(w(552), 'pop', 0.5); }
+  // 37 · esa misma tarde, detenido
+  { const g = G(37); cielo(g, '#1A1410', 0.6); policia(g, -560, 320, 1.5); policia(g, -160, 320, 1.5); const pe = obrero(g, -360, 320, 1.5);
+    const es = ap(mk('g', { transform: 'translate(-360 170)' }, g), w(559), null); [-30, 30].forEach((a) => mk('circle', { cx: a, r: 26, fill: 'none', stroke: '#C8C8D0', 'stroke-width': 10 }, es));
+    ap(sello(g, 440, -40, 'DETENIDO', RO, -8, 80), w(559), null); const c = ap(tarjeta(g, 440, 180, 440, 100, CR), w(554), null); tx(c, 0, 16, 'ESA MISMA TARDE', 36, CR); X.sonido(w(559), 'click', 0.6); }
+  // 38 · el juicio: «por patriotismo»; creía que Napoleón se lo llevó… falso
+  { const g = G(38); cielo(g, '#2A1E14', 0.5); mk('rect', { x: -900, y: 120, width: 700, height: 200, fill: MAD, stroke: '#3A2414', 'stroke-width': 6 }, g); use(g, 'persona', -550, 130, 1.6);
+    const ma = mk('g', {}, g); mk('rect', { x: -40, y: -30, width: 140, height: 60, rx: 10, fill: '#5A3A1A' }, ma); mk('path', { d: 'M30 0 L30 140', stroke: '#5A3A1A', 'stroke-width': 14 }, ma); frame.push((t) => { const k = Math.max(0, Math.sin(Math.min(Math.PI, (t - w(564)) * 6))); ma.setAttribute('transform', `translate(-360 -60) rotate(${(-40 * k).toFixed(1)})`); });
+    ap(tx(g, -550, -300, 'EL JUICIO', 54, CR, { keep: 1 }), w(564), null); bocadillo(g, 380, -300, 560, '«POR PATRIOTISMO»', AC, w(571));
+    const na = ap(mk('g', { transform: 'translate(260 20)' }, g), w(574), null); mk('path', { d: 'M-130 0 Q0 -120 130 0 Q0 -30 -130 0 Z', fill: '#3A3A4A', stroke: CR, 'stroke-width': 4 }, na); tx(na, 0, 80, 'NAPOLEÓN', 40, CR, { f: 'Mono' }); tachar(g, 260, 20, 130, w(582));
+    const ve = ap(tarjeta(g, 600, 200, 520, 130, VE), w(585), null); tx(ve, 0, -10, 'FUE LEONARDO', 40, VE); tx(ve, 0, 40, 'QUIEN LO LLEVÓ', 30, CR); }
+  // 39 · a muchos italianos les cayó simpático
+  { const g = G(39); cielo(g, '#E8C890', 0.18); suelo(g, 300, '#FFB347'); multitud(g, -820, 320, 14, 120, 1, w(595));
+    for (let i = 0; i < 12; i++) { const h = mk('path', { d: 'M0 10 C-30 -20 -20 -50 0 -30 C20 -50 30 -20 0 10 Z', fill: RO }, g); const x0 = -800 + az() * 1500, f = az() * 6; frame.push((t) => { const k = (t - w(598)) * 0.25 + f / 6; h.setAttribute('transform', `translate(${x0.toFixed(0)} ${(150 - 400 * (k % 1)).toFixed(1)}) scale(1.5)`); h.setAttribute('opacity', t > w(598) ? (1 - k % 1).toFixed(2) : 0); }); }
+    const it = mk('g', { transform: 'translate(0 -260)' }, g); ['#2A8A4A', '#F3EEE6', '#C83A3A'].forEach((col, i) => mk('rect', { x: -150 + i * 100, y: -70, width: 100, height: 140, fill: col }, it)); ap(tx(g, 0, -60, 'LE CAYÓ SIMPÁTICO', 60, CR, { keep: 1 }), w(599), null); }
+  // 40 · condena: un año y quince días; salió a los siete meses
+  { const g = G(40); cielo(g, '#1A1410', 0.5); const ce = mk('g', { transform: 'translate(-480 0)' }, g); for (let i = 0; i < 6; i++) mk('rect', { x: -220 + i * 80, y: -260, width: 18, height: 520, fill: '#6A6A70' }, ce); obrero(ce, 20, 220, 1.2);
+    const c = ap(tarjeta(g, 340, -200, 600, 140, RO), w(602), null); tx(c, 0, -14, 'CONDENA', 34, CR, { f: 'Mono' }); tx(c, 0, 44, '1 AÑO Y 15 DÍAS', 50, RO);
+    mk('path', { d: 'M60 80 H640', stroke: GR, 'stroke-width': 30, 'stroke-linecap': 'round' }, g); const b = mk('path', { d: 'M60 80 H380', stroke: VE, 'stroke-width': 30, 'stroke-linecap': 'round' }, g); traza(b, w(610), w(614));
+    ap(tx(g, 340, 180, 'SALIÓ A LOS 7 MESES', 46, VE), w(613), null); }
+  // 41 · gira por Florencia, Roma y Milán entre multitudes
+  { const g = G(41); cielo(g, '#14202E', 0.4); const m = mapaEU(g);
+    [[LG.flo, 'FLORENCIA', w(626)], [LG.rom, 'ROMA', w(627)], [LG.mil, 'MILÁN', w(629)]].forEach(([p, s, a]) => { ap(marca(g, p, s, AC, -30), a, null); ap(halo(g, p[0], p[1], 70), a, null); X.sonido(a, 'pop', 0.3); });
+    const ml = ap(monalisa(g, 600, -60, 0.5), w(624), null); multitud(g, 380, 330, 8, 60, 0.6, w(630)); ap(tx(g, 600, -330, 'EXPOSICIÓN', 44, ORO, { keep: 1 }), w(624), null); }
+  // 42 · enero de 1914: vuelve al Louvre
+  { const g = G(42); pared(g); ganchos(g, 260, -60, 150, 0.9); const ml = monalisa(g, 260, -60, 0.55); mueve(ml, 260, 400, 260, -60, w(637), w(639), 0.72); halo(g, 260, -60, 300);
+    ap(calendario(g, -540, -40, 'ENE', 'ENERO', '1914', VE), w(633), null); ap(tx(g, 260, 300, 'DE VUELTA EN EL LOUVRE', 50, VE), w(638), null); X.sonido(w(639), 'click', 0.5); }
+  // 43 · la respuesta prometida
+  { const g = G(43); cielo(g, '#050408', 0.9); const h = ap(halo(g, 0, 40, 340), w(641), null); ap(monalisa(g, 0, 60, 0.5), w(642), null);
+    ap(tx(g, 0, -340, 'LA RESPUESTA QUE TE PROMETÍ', 56, ORO, { keep: 1 }), w(643), null); X.sonido(w(643), 'notificacion', 0.4); }
+  // 44 · el robo la convirtió en estrella: dos años en todos los periódicos
+  { const g = G(44); cielo(g, '#0A0A14', 0.7); estrellas(g, 60, 540); const ml = monalisa(g, -360, 40, 0.6);
+    const es = ap(mk('g', {}, g), w(664), null); for (let i = 0; i < 5; i++) { const a = -Math.PI / 2 + i * 4 * Math.PI / 5; } mk('path', { d: 'M0 -330 L80 -100 L320 -100 L125 40 L200 270 L0 130 L-200 270 L-125 40 L-320 -100 L-80 -100 Z', fill: 'none', stroke: ORO, 'stroke-width': 10, transform: 'translate(-360 40) scale(1.05)' }, es);
+    ap(tx(g, 360, -220, 'DE GRAN OBRA…', 50, CR, { keep: 1 }), w(655), null); ap(tx(g, 360, -140, '…A ESTRELLA', 66, ORO, { keep: 1 }), w(664), null);
+    const pe = ap(mk('g', {}, g), w(666), null); for (let i = 0; i < 3; i++) periodico(pe, 220 + i * 150, 140, 0.42, -10 + i * 10); ap(tx(g, 360, 330, '2 AÑOS EN PORTADA', 40, AC), w(667), null); }
+  // 45 · todo el mundo hablaba de ella y del hueco
+  { const g = G(45); cielo(g, '#1A1410', 0.4); multitud(g, -820, 320, 13, 130, 1, w(677));
+    const B = [['¿LA VISTE?', -560, -200], ['¡EL HUECO!', -120, -280], ['¿QUIÉN FUE?', 320, -200], ['¡QUÉ ROBO!', 620, -320]]; B.forEach(([s, x, y], i) => bocadillo(g, x, y, 340, s, i % 2 ? AC : CR, w(680) + i * 0.3)); }
+  // 46 · cuando volvió, era el cuadro que todos querían ver
+  { const g = G(46); pared(g); const ml = monalisa(g, 0, -80, 0.6); halo(g, 0, -80, 320); multitud(g, -880, 340, 20, 90, 0.85, w(699));
+    ap(tx(g, 560, -120, 'EL CUADRO QUE', 46, CR), w(697), null); ap(tx(g, 560, -50, 'TODOS QUERÍAN VER', 52, AC), w(701), null); }
+  // 47 · hoy: cristal blindado y millones de visitantes al año
+  { const g = G(47); pared(g); const ml = monalisa(g, -320, -40, 0.5); const cr = ap(mk('rect', { x: -460, y: -260, width: 280, height: 420, fill: 'rgba(160,210,255,.18)', stroke: '#9AD0FF', 'stroke-width': 10 }, g), w(708), null);
+    ap(tx(g, -320, 250, 'CRISTAL BLINDADO', 40, AZ), w(709), null);
+    const c = ap(tarjeta(g, 420, -100, 560, 200, AC), w(712), null); cuenta(c, 0, 10, 80, AC, w(712), w(717), 0, 9, (v) => '≈ ' + Math.round(v) + ' MILLONES'); tx(c, 0, 70, 'DE VISITAS AL AÑO', 30, CR, { f: 'Mono' });
+    multitud(g, 140, 340, 9, 70, 0.7, w(713)); }
+  // 48 · quería devolverla a Italia… y la hizo famosa en todo el planeta
+  { const g = G(48); cielo(g, '#0A1020', 0.7); estrellas(g, 70, 540); const gl = globo(g, 200, 40, 280);
+    const it = ap(mk('g', { transform: 'translate(-560 -80)' }, g), w(720), null); ['#2A8A4A', '#F3EEE6', '#C83A3A'].forEach((col, i) => mk('rect', { x: -150 + i * 100, y: -70, width: 100, height: 140, fill: col }, it)); tachar(g, -560, -80, 150, w(724));
+    for (let i = 0; i < 10; i++) { const a = i * Math.PI / 5; const s = ap(mk('circle', { cx: 200 + Math.cos(a) * 360, cy: 40 + Math.sin(a) * 300, r: 14, fill: ORO }, g), w(728) + i * 0.08, null); halo(g, 200 + Math.cos(a) * 360, 40 + Math.sin(a) * 300, 40); }
+    ap(tx(g, -560, 140, 'QUERÍA DEVOLVERLA', 36, CR), w(720), null); ap(tx(g, 200, -330, 'FAMOSA EN TODO EL PLANETA', 52, ORO, { keep: 1 }), w(729), null); }
+  // 49 · ¿habrías ido a ver el hueco? + suscríbete
+  { const g = G(49); pared(g); ganchos(g, -480, -80, 110, 0.6); mk('rect', { x: -580, y: -210, width: 200, height: 260, fill: 'none', stroke: RO, 'stroke-width': 5, 'stroke-dasharray': '18 10' }, g);
+    ap(tx(g, 120, -300, '¿TÚ HABRÍAS IDO', 60, CR, { keep: 1 }), w(734), null); ap(tx(g, 120, -220, 'A VER EL HUECO?', 64, AC, { keep: 1 }), w(738), null);
+    const a = ap(tarjeta(g, -60, -80, 400, 140, VE), w(740), null); tx(a, 0, 20, '👀 SÍ', 64, VE); const b = ap(tarjeta(g, 380, -80, 400, 140, RO), w(742), null); tx(b, 0, 20, '🙅 NO', 64, RO);
+    const co = ap(tarjeta(g, 160, 65, 620, 96, AZ), w(744), null); tx(co, 0, 14, 'TE LEO EN LOS COMENTARIOS 💬', 34, AZ);
+    const sus = ap(mk('g', { transform: 'translate(160 190)' }, g), w(746), null); mk('rect', { x: -200, y: -50, width: 400, height: 100, rx: 50, fill: '#E5252A' }, sus); tx(sus, 0, 18, 'SUSCRÍBETE', 50, '#fff');
+    frame.push((t) => { const k = Math.sin(Math.PI * S(t, w(747), w(747) + 0.4)); sus.setAttribute('transform', `translate(160 190) scale(${(1 - 0.08 * k).toFixed(3)})`); }); X.sonido(w(747) + 0.1, 'click', 0.6); }
+
+  // ===== cámara =====
+  const SCN = [0, 12, 44, 66, 85, 104, 121, 136, 155, 167, 179, 193, 213, 228, 244, 265, 284, 304, 312, 317, 331, 341, 349, 361, 368, 383, 401, 408, 426, 435, 443, 469, 490, 508, 520, 526, 540, 554, 562, 593, 601, 615, 633, 640, 649, 677, 689, 704, 718, 734];
+  const ORD = SCN.map((s, i) => [i, s ? w(s) - 0.4 : 0]);
+  const cam = [{ t: 0, x: CX(0), y: 560, z: 1.14, r: -0.3, rx: 2, ry: -3 }];
+  const DET = [[-130, 0, 1.28], [130, 0, 1.28], [0, -10, 1.24], [-110, 10, 1.3], [110, 10, 1.3]];
+  ORD.forEach(([i, a], n) => {
+    const b = n + 1 < ORD.length ? ORD[n + 1][1] : X.dur;
+    if (n) { cam.push({ t: a, x: CX(i), y: 540, z: 1.14, r: n % 2 ? 0.8 : -0.8, rx: 2, ry: n % 2 ? 3 : -3, dur: 0.9 }); X.sonido(a - 0.4, n % 2 ? 'whoosh' : 'swoosh', 0.35); }
+    let k = 0; for (let t = a + 2.9; t < b - 1.6; t += 2.8, k++) {
+      const d = DET[(i + k) % DET.length]; const ab = k % 2 === 1;
+      cam.push({ t, x: CX(i) + (ab ? 0 : d[0]), y: 540 + (ab ? 0 : d[1]), z: ab ? 1.12 : d[2], r: ab ? 0 : (d[0] > 0 ? 1.3 : -1.3), rx: 1, ry: 0, dur: 0.6, q: 1 });
+      X.sonido(t - 0.3, 'swoosh', 0.22);
+    }
+  });
+  cam.sort((p, q) => p.t - q.t);
+  const FIN = w(734);
+  const BOLT = [{ a: 0, b: ORD[3][1] + 0.2, x: 1720, s: 0.9, ex: 'picaro', pose: 'senala' }];
+  for (let n = 3; n < ORD.length; n += 2) { const a = ORD[n][1] + 0.5; if (a >= FIN - 1.5) break; let b = n + 2 < ORD.length ? ORD[n + 2][1] + 0.2 : FIN - 0.3; b = Math.min(b, FIN - 0.3); BOLT.push({ a, b, x: 1745, s: 0.82, ex: n % 4 === 1 ? 'sorpresa' : 'contento', pose: 'explica' }); }
+  BOLT.push({ a: FIN, b: X.dur, x: 1720, s: 0.95, ex: 'contento', pose: 'celebra', adios: w(745) });
+  const GOLPES = [11, 38, 51, 84, 98, 135, 154, 166, 172, 208, 241, 257, 276, 283, 303, 311, 316, 330, 348, 354, 367, 382, 400, 407, 418, 434, 468, 483, 507, 519, 539, 553, 561, 584, 614, 639, 664, 703, 733];
+  const GOLPES_T = GOLPES.map(w); const base = K.base({ cam, golpes: GOLPES.map(w), color: AC, semilla: 311,
+    claves: ['1911.', 'Louvre', 'Mona', 'Lisa.', 'famoso', 'robo', 'centímetros,', 'Leonardo', 'álamo', 'Francia', 'Cuadrado', 'cristal', 'lunes', 'plan.', 'Peruggia,', 'italiano', 'cristales', 'almacén.', 'noche', 'bata', 'ganchos', 'marco', 'cerrada', 'llave.', 'fontanero.', 'calle', 'increíble', 'vacía.', 'fotografiar.', 'alarma.', 'semana', 'mundo.', 'periódicos', 'cola', 'hueco', 'hierro.', 'Apollinaire,', 'libre', 'calles.', 'huella', 'reconocieron.', 'baúl', 'doble', 'Florencia,', 'Leonardo.', 'Uffizi,', 'hotel', 'estaba.', 'sellos', 'auténtica.', 'detuvo', 'patriotismo:', 'Napoleón', 'simpático.', 'siete', 'Roma', 'Milán,', '1914', 'respuesta', 'estrella.', 'blindado', 'millones', 'planeta.', 'comentarios.', 'Lisa!', 'auténtica!', 'comentarios!', 'estaba!', 'estrella!', 'fontanero!', 'reconocieron!'],
+    titular: [0, w(12) - 0.4],
+    callouts: [],
+    bolt: BOLT });
+  const cerca = (i) => { const a = ORD[i][1] - 1.4, b = i + 1 < ORD.length ? ORD[i + 1][1] + 1.0 : 1e9; return (i === 0 ? true : false) && _t < b || (_t >= a && _t < b); }; let _t = 0;
+  return (t) => { _t = t; base(t); GS.forEach((g, i) => { g.style.display = cerca(i) ? '' : 'none'; }); V.frame(t, cerca); V.lineas(t, GOLPES_T); frame.forEach((f) => f(t)); };
+});
+
+</script>
+</body></html>
