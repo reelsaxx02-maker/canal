@@ -19,7 +19,7 @@ cola = json.loads(COLA.read_text()) if COLA.exists() else {'videos': []}
 hechos = {v['carpeta'] for v in cola['videos']}
 dirs = sorted(d for d in BASE.iterdir() if (d / 'resultados/video-final.mp4').exists() and (d / 'leyenda.txt').exists())
 for d in dirs:
-    if d.name in hechos:
+    if d.name in hechos or (d / 'sin_cola').exists():   # sin_cola: versión nueva de un vídeo que ya está en la cola
         continue
     n = len(cola['videos']) + 1
     nombre = f'{n:03d}-{slug(d.name.split(" · ", 1)[-1])}.mp4'
