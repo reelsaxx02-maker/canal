@@ -1,0 +1,18 @@
+[
+{"id":"monalisa-l03","n":116,"arte":"monalisa","fmt":"h","t":["ROBADA","POR UN OBRERO"],"col":["#FF2E63","#7A0BC0"],"ac":"#FFE12B","bolt":["sorpresa","celebra"],"chapa":"1911 · HISTORIA REAL"},
+{"id":"022","n":22,"arte":"gato","t":["¿POR QUÉ","SIEMPRE","CAE DE PIE?"],"col":["#22C7FF","#0B4BD8"],"ac":"#FFE12B","bolt":["sorpresa","senala"]},
+{"id":"024","n":24,"arte":"iman","t":["LO QUE","ESCONDE","UN IMÁN"],"col":["#FFD21F","#FF7A00"],"ac":"#fff","bolt":["sorpresa","lupa"]},
+{"id":"026","n":26,"arte":"mar","t":["¿QUIÉN","SALÓ","EL MAR?"],"col":["#FF9D2E","#FF2E63"],"ac":"#FFE12B","bolt":["duda","piensa"]},
+{"id":"028","n":28,"arte":"nariz","t":["NO SON","LOS","MOCOS"],"col":["#7CF03A","#079E5A"],"ac":"#FFE12B","bolt":["enfadado","senala"]},
+{"id":"030","n":30,"arte":"palomitas","t":["¡ES UNA","BOMBA!"],"col":["#FF2E45","#8B0AA8"],"ac":"#FFE12B","bolt":["sorpresa","celebra"]},
+{"id":"032","n":32,"arte":"refresco","t":["¡NO ES","QUÍMICA!"],"col":["#19D3C5","#0B4BD8"],"ac":"#FFE12B","bolt":["sorpresa","celebra"]},
+{"id":"034","n":34,"arte":"cabeza","t":["LLEVAS UN","RELOJ","DENTRO"],"col":["#B14BFF","#3B13B8"],"ac":"#FFE12B","bolt":["sorpresa","senala"]},
+{"id":"036","n":36,"arte":"salhielo","t":["LA SAL","NO CALIENTA","EL HIELO"],"col":["#FF4FA3","#6A11CB"],"ac":"#FFE12B","bolt":["duda","explica"]},
+{"id":"038","n":38,"arte":"cafe","t":["TU CAFÉ","TE","ENGAÑA"],"col":["#FFC21F","#F0470F"],"ac":"#fff","bolt":["guino","senala"]},
+{"id":"040","n":40,"arte":"sandia","t":["¿CUÁNTO","AZÚCAR","TIENE?"],"col":["#3FE0FF","#0A6BE8"],"ac":"#FFE12B","bolt":["duda","lupa"]},
+{"id":"042","n":42,"arte":"ajo","t":["NO SALE","DE TU","BOCA"],"col":["#A33BFF","#4A0A8F"],"ac":"#B6FF2E","bolt":["enfadado","explica"]},
+{"id":"044","n":44,"arte":"tiburon","t":["SI SE PARA…","SE","AHOGA"],"col":["#1FE0D0","#0353A4"],"ac":"#FF4B5C","bolt":["sorpresa","celebra"]},
+{"id":"046","n":46,"arte":"mosquito","t":["¿POR QUÉ","SIEMPRE","A TI?"],"col":["#C6FF2E","#12A84B"],"ac":"#FFE12B","bolt":["enfadado","senala"]},
+{"id":"048","n":48,"arte":"cal","t":["DEJA DE","FROTAR","ASÍ"],"col":["#FF8A1F","#E0125C"],"ac":"#FFE12B","bolt":["enfadado","senala"]},
+{"id":"050","n":50,"arte":"oido","t":["ESE PITIDO","ES UN","AVISO"],"col":["#2FA8FF","#4313C9"],"ac":"#FFE12B","bolt":["triste","senala"]}
+]
