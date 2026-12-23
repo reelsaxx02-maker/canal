@@ -3798,12 +3798,32 @@
    "url": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/videos/117-f09-avion.mp4",
    "titulo": "Un avión de 400 toneladas no flota: empuja el aire. ✈️",
    "leyenda": "Un avión de 400 toneladas no flota: empuja el aire. ✈️\nSu ala desvía toneladas de aire hacia el suelo y el aire la empuja hacia arriba. Por eso necesita tanta velocidad para despegar.\n\n¿Lo sabías? 👇\n\n#fyp #ciencia #aviones #fisica #sabiasque",
-   "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
-   "facebook": null,
-   "fecha": null
+   "estado": "programado",
+   "youtube": {
+    "id": 481660473,
+    "fecha": "2027-02-04 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": 481660473,
+    "fecha": "2027-02-04 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 481660473,
+    "fecha": "2027-02-04 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "facebook": {
+    "id": 481660473,
+    "fecha": "2027-02-04 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "fecha": "2027-02-04 18:00"
   },
   {
    "n": 118,
@@ -3812,12 +3832,32 @@
    "url": "https://raw.githubusercontent.com/reelsaxx02-maker/canal/main/videos/118-f10-columna-de-fuego.mp4",
    "titulo": "La Biblia dice que una columna de fuego guió a un pueblo entero. 🔥",
    "leyenda": "La Biblia dice que una columna de fuego guió a un pueblo entero. 🔥\nDe día era una nube y de noche, fuego. Nunca se apartaba de ellos. Hay quien buscó explicaciones… pero el texto dice otra cosa.\n\n¿Tú qué crees que era? 👇\n\n#fyp #biblia #exodo #historiasbiblicas #fe",
-   "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
-   "facebook": null,
-   "fecha": null
+   "estado": "programado",
+   "youtube": {
+    "id": 481660749,
+    "fecha": "2027-02-04 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": 481660749,
+    "fecha": "2027-02-04 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 481660749,
+    "fecha": "2027-02-04 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "facebook": {
+    "id": 481660749,
+    "fecha": "2027-02-04 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "fecha": "2027-02-04 21:00"
   }
  ]
 }

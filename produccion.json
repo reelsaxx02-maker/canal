@@ -116,7 +116,7 @@
   {
    "titulo": "La columna de nube y de fuego",
    "caps": "Éx 13",
-   "hecho": false
+   "hecho": true
   },
   {
    "titulo": "Los brazos en alto de Moisés contra Amalec",
@@ -273,11 +273,8 @@
  ],
  "nota_largos": "16-dic: el usuario paró los largos de la Biblia (quedan 'pausado', NO borrar, por si los vuelve a pedir). Los largos nuevos son de temas interesantes (largos_temas_interesantes), mismo estilo, voz y Bolt, ENTRE 4 Y 5 MINUTOS (~650-800 palabras; cambio pedido el 18-dic), y salen UNO CADA 3 DÍAS.",
  "ideas_nicho_ganador": [
-  "Por qué un avión de 400 toneladas no se cae",
   "Nunca has visto una estrella como es ahora",
   "Así sabe tu GPS dónde estás (con relojes en el espacio)",
-  "Por qué el hielo flota (y casi nada más lo hace)",
-  "Tu cremallera es un invento de 100 piezas",
-  "Por qué la Luna parece más grande en el horizonte"
+  "Tu cremallera es un invento de 100 piezas"
  ]
 }
