@@ -1,0 +1,4 @@
+// node planos.js <proyecto> <salida> <k> <n> [f=0.8] [lista]  -> foto por plano
+const {chromium}=require('playwright'),fs=require('fs');const [,,P,O,k,n,f='0.8',L]=process.argv;(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1920,height:1080},deviceScaleFactor:.42});p.on('pageerror',e=>console.log('ERR',e.message));
+await p.goto('file://'+encodeURI(P+'/escena.html'));await p.waitForFunction(()=>window.seek);const S=JSON.parse(fs.readFileSync(P+'/voz2/escenas.json')),W=JSON.parse(fs.readFileSync(P+'/voz/timeline.json')).palabras;
+const I=L?L.split(',').map(Number):S.map((_,i)=>i);for(const i of I.filter((_,q)=>q%n==k)){const a=W[S[i]].s,z=i+1<S.length?W[S[i+1]].s:W[W.length-1].e;await p.evaluate(async t=>{await window.seek(t)},a+(z-a)*+f);await p.screenshot({path:`${O}/${String(i).padStart(2,'0')}.jpg`,type:'jpeg',quality:80});}await b.close()})();

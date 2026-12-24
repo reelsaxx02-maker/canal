@@ -1,4 +1,5 @@
 [
+{"id":"coche-l04","n":119,"arte":"coche","fmt":"h","t":["100","EXPLOSIONES"],"col":["#FF8A1F","#E0125C"],"ac":"#FFE12B","bolt":["sorpresa","celebra"],"chapa":"TU COCHE · CADA SEGUNDO"},
 {"id":"monalisa-l03","n":116,"arte":"monalisa","fmt":"h","t":["ROBADA","POR UN OBRERO"],"col":["#FF2E63","#7A0BC0"],"ac":"#FFE12B","bolt":["sorpresa","celebra"],"chapa":"1911 · HISTORIA REAL"},
 {"id":"022","n":22,"arte":"gato","t":["¿POR QUÉ","SIEMPRE","CAE DE PIE?"],"col":["#22C7FF","#0B4BD8"],"ac":"#FFE12B","bolt":["sorpresa","senala"]},
 {"id":"024","n":24,"arte":"iman","t":["LO QUE","ESCONDE","UN IMÁN"],"col":["#FFD21F","#FF7A00"],"ac":"#fff","bolt":["sorpresa","lupa"]},
