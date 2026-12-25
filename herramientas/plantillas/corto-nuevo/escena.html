@@ -6,7 +6,9 @@
 #fl{position:absolute;inset:0;background:#fff;opacity:0}</style></head><body><div id="lienzo"><svg id="m" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg><div id="fl"></div><div id="sub"></div></div>
 <script>
 X.listo(() => {
-const { persona, brazo, gas, humo, bacteria, bolt, pildora, sello, rayos, lineas, luces, tunel, L, cl, f, osc } = R, S = Math.sin, C = Math.cos;
+const { persona, brazo, gas, humo, bacteria, pildora, sello, rayos, lineas, luces, tunel, L, cl, f, osc } = R, S = Math.sin, C = Math.cos;
+const bolt = () => ''; // Bolt solo sale el primer segundo (firma del canal)
+const firma = (t) => t > 1 ? '' : R.bolt({ x: 850 + 520 * X.C.in(cl((t - .75) / .25)), y: 1640, s: 1.75, t, ex: t < .5 ? 'picaro' : 'guino', pose: 'saluda' });
 const e = (w, n = 1) => X.debe(X.en(w, n), w), g = (t, a, b) => cl((t - a) / (b - a)), O = X.C.out, B = X.C.blando, IO = X.C.inOut;
 const habla = (t) => Bolt.hablaEn(t);
 // reparto propio
@@ -144,7 +146,7 @@ const P = X.TL.palabras, T = []; let cur = []; P.forEach((p, i) => { cur.push(p)
 const M = document.getElementById('m'), sb = document.getElementById('sub'), D = R.defs() + Bolt.defs();
 return (t) => {
   let i = E.length - 1; while (i > 0 && t < E[i][0]) i--; const [t0, fn, o] = E[i], t1 = E[i + 1] ? E[i + 1][0] : X.dur, u = cl((t - t0) / (t1 - t0));
-  M.innerHTML = D + fn(t) + `<rect width="1080" height="1920" fill="url(#r-vin)"/><rect width="1080" height="560" fill="url(#r-top)"/>`;
+  M.innerHTML = D + fn(t) + firma(t) + `<rect width="1080" height="1920" fill="url(#r-vin)"/><rect width="1080" height="560" fill="url(#r-top)"/>`;
   const en = i ? 1 - O(cl((t - t0) / .3)) : 0, sal = i < E.length - 1 ? X.C.in(cl((t - t1 + .1) / .1)) : 0, gp = o.golpe && t > o.golpe ? Math.exp(-(t - o.golpe) * 9) : 0, z = X.lerp(o.z[0], o.z[1], X.C.suave(u)) * (1 + .22 * en + .07 * gp + .1 * sal) + .02;
   const mx = 7 * X.ruidoF(t * 1.1, 1) + 20 * gp * S(t * 95), my = 7 * X.ruidoF(t * 1.1, 5) + 16 * gp * C(t * 80), dir = i % 2 ? 1 : -1;
   M.style.transformOrigin = `${o.fx || 540}px ${o.fy || 960}px`; M.style.transform = `translate(${f(mx + dir * 120 * en * en)}px,${f(my)}px) scale(${z.toFixed(4)}) rotate(${(.5 * X.ruidoF(t * .8, 9) + dir * 2.5 * en).toFixed(3)}deg)`;

@@ -15,7 +15,7 @@ Humor adulto sin groserías. Cada dato con su URL en fuentes.md; el gancho tiene
 **Imagen:** contorno grueso, degradados, noche con luces de color, viñeta. Caras muy expresivas (parpadeo, cejas, boca, sudor). Objetos con cara. Metáforas visuales, carteles, sellos, contadores, manómetros.
 **Ritmo:** escena nueva cada 2–4 s (mínimo 14 en 50 s), entrada con barrido y desenfoque, zoom que no para, golpe de cámara en la palabra fuerte, 2+ cosas moviéndose siempre.
 **Subtítulos:** arriba (y≈205), máx. 4 palabras, la palabra viva en caja rosa. Ningún cartel por encima de y=520.
-**Bolt:** visible y sin tapar en TODAS las escenas, reaccionando. Desde el segundo 0.
+**Bolt (cambio pedido el 25-dic: «que bolt salga un segundo al principio nada mas»):** solo en el primer segundo, grande y saludando, desde el fotograma 0, y se va por el lado (función `firma` en escena.html). Después NO vuelve a salir en todo el vídeo, ni en cortos ni en largos nuevos.
 **Voz:** Enzo `4L2A19qwD3pMcNlt484F`, eleven_v4, etiquetas [mischievously] [excited] [laughs softly] [curious]; `atempo=1.07`.
 **Pasos:** voz en `voz/tomas/orig.mp3` → ffmpeg atempo → `fw_words.py voz/tomas/toma1.mp3 voz/fw.json` → `alinea_corto.py .` → `hacer_timeline.py . voz/pal.txt` → escena → `render.mjs . comprobar | hoja 24 | gancho` (mirar y corregir) → `video --calidad final --mb 3`.
 **Portada:** `portada.html` con los mismos personajes: UNA cara enorme en el peor momento, fondo oscuro con luz de color, 2–3 líneas que dejan la pregunta abierta. Sin rayos de colores ni borde de pegatina (el usuario los llamó infantiles). `node portadas/foto.js <proyecto>/portada.html miniaturas/nNN-<tema>.jpg` (rutas de motor/ absolutas; ver el sed en este archivo).
