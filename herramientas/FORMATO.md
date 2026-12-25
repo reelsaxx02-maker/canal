@@ -22,3 +22,16 @@ Humor adulto sin groserías. Cada dato con su URL en fuentes.md; el gancho tiene
 `sed 's#"motor/#"/root/.claude/skills/videos-explicativos-claude/motor/#g' portada.html > pa.html`
 **Largos:** mismo reparto, mismo humor y mismas reglas, en horizontal, 4–5 min.
 **Carpeta:** `<AAAA-MM-DD> · Nnn <tema>` (N01, N02…) para que prepara_cola.py lo trate como corto.
+
+# JUEGOS (pedido el 25-dic: «haz juegos que interactúen con la audiencia, por cada dos vídeos un juego… tres niveles de velocidad»)
+Orden de cortos: vídeo, vídeo, JUEGO. Si en cola.json hay 2 o más cortos Nnn hechos después del último JUEGOnn, toca juego. Cuenta como el corto del día.
+Carpeta `<AAAA-MM-DD> · JUEGOnn <tema>` (no usar «Jnn»: prepara_cola lo trataría como largo). Mismo reparto, humor, subtítulos y Bolt solo el primer segundo.
+**Siempre 3 niveles**, cada uno más rápido o difícil, con carta de nivel, velocímetro, barra de tiempo, cambio de color (morado → naranja → rojo) y música `chiptune-1`. 40–50 s. Primera frase = reto («¿A que no puedes…?»). Antes del nivel 1, un ejemplo de cómo se juega. Final: puntuación 0/3–3/3, «comenta cuántos» y «mándaselo a…».
+**Tipos, ir alternando:**
+1. TOCA EN EL MOMENTO JUSTO (`plantillas/juego-toca`): al tocar, el vídeo se para y se ve si acertaste. En la leyenda: «En Instagram, mantén el dedo pulsado».
+2. PREGUNTAS con cuenta atrás: 3 preguntas de 3 opciones; 4, 3 y 2 segundos; respuesta con explicación corta. Temas del nicho y datos con URL en fuentes.md.
+3. ¿VERDAD O MENTIRA?: igual, con dos lados de la pantalla.
+4. ¿DÓNDE ESTÁ?: seguir al personaje escondido entre tarros que se mezclan (la solución tiene que ser cierta fotograma a fotograma).
+5. ENCUENTRA AL DIFERENTE: 9, 16 y 25 caras, una distinta.
+**Voz con huecos:** una toma con «¡Ya!» delante de cada partida → ffmpeg atempo a `voz/tomas/orig.wav` → fw_words.py → alinea_corto.py → mover pal.txt a pal0.txt → `huecos_juego.py . 7,5.8,6.1` → hacer_timeline.py. En la escena, `HUECOS` da el inicio y el fin de cada partida.
+Durante la partida: cámara quieta, sin subtítulos, nada delante de la zona de juego.

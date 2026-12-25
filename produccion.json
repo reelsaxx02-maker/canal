@@ -373,5 +373,56 @@
    "titulo": "Por qué tu gato te trae animales muertos",
    "hecho": false
   }
- ]
+ ],
+ "juegos": [
+  {
+   "id": "JUEGO01",
+   "titulo": "¿Atrapas el pedo? Toca en el momento justo",
+   "tipo": "toca",
+   "hecho": true
+  },
+  {
+   "id": "JUEGO02",
+   "titulo": "¿Aciertas las 3? Preguntas sobre tu cuerpo",
+   "tipo": "preguntas",
+   "hecho": false
+  },
+  {
+   "id": "JUEGO03",
+   "titulo": "¿Verdad o mentira? Edición gatos",
+   "tipo": "verdad o mentira",
+   "hecho": false
+  },
+  {
+   "id": "JUEGO04",
+   "titulo": "Para el coche justo en la línea",
+   "tipo": "toca",
+   "hecho": false
+  },
+  {
+   "id": "JUEGO05",
+   "titulo": "¿En qué tarro está?",
+   "tipo": "donde esta",
+   "hecho": false
+  },
+  {
+   "id": "JUEGO06",
+   "titulo": "Encuentra al que miente",
+   "tipo": "diferente",
+   "hecho": false
+  },
+  {
+   "id": "JUEGO07",
+   "titulo": "3 preguntas sobre tu perro",
+   "tipo": "preguntas",
+   "hecho": false
+  },
+  {
+   "id": "JUEGO08",
+   "titulo": "Salta antes de que caiga el jarrón del gato",
+   "tipo": "toca",
+   "hecho": false
+  }
+ ],
+ "nota_juegos": "Los titulares tipo «casi todos fallan» solo si se puede demostrar; si no, cambiarlo por un reto («¿aciertas las 3?»)."
 }
