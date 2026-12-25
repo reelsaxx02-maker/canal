@@ -1,4 +1,5 @@
 [
+{"id":"gato-l05","n":120,"arte":"gatocaza","fmt":"h","t":["¿TE QUIERE","TU GATO?"],"col":["#8A4BFF","#1B0B8C"],"ac":"#FFE12B","bolt":["sorpresa","senala"],"chapa":"LO QUE DICE LA CIENCIA"},
 {"id":"coche-l04","n":119,"arte":"coche","fmt":"h","t":["100","EXPLOSIONES"],"col":["#FF8A1F","#E0125C"],"ac":"#FFE12B","bolt":["sorpresa","celebra"],"chapa":"TU COCHE · CADA SEGUNDO"},
 {"id":"monalisa-l03","n":116,"arte":"monalisa","fmt":"h","t":["ROBADA","POR UN OBRERO"],"col":["#FF2E63","#7A0BC0"],"ac":"#FFE12B","bolt":["sorpresa","celebra"],"chapa":"1911 · HISTORIA REAL"},
 {"id":"022","n":22,"arte":"gato","t":["¿POR QUÉ","SIEMPRE","CAE DE PIE?"],"col":["#22C7FF","#0B4BD8"],"ac":"#FFE12B","bolt":["sorpresa","senala"]},
@@ -15,5 +16,15 @@
 {"id":"044","n":44,"arte":"tiburon","t":["SI SE PARA…","SE","AHOGA"],"col":["#1FE0D0","#0353A4"],"ac":"#FF4B5C","bolt":["sorpresa","celebra"]},
 {"id":"046","n":46,"arte":"mosquito","t":["¿POR QUÉ","SIEMPRE","A TI?"],"col":["#C6FF2E","#12A84B"],"ac":"#FFE12B","bolt":["enfadado","senala"]},
 {"id":"048","n":48,"arte":"cal","t":["DEJA DE","FROTAR","ASÍ"],"col":["#FF8A1F","#E0125C"],"ac":"#FFE12B","bolt":["enfadado","senala"]},
-{"id":"050","n":50,"arte":"oido","t":["ESE PITIDO","ES UN","AVISO"],"col":["#2FA8FF","#4313C9"],"ac":"#FFE12B","bolt":["triste","senala"]}
+{"id":"050","n":50,"arte":"oido","t":["ESE PITIDO","ES UN","AVISO"],"col":["#2FA8FF","#4313C9"],"ac":"#FFE12B","bolt":["triste","senala"]},
+{"id":"051","n":51,"arte":"candado","t":["TU CANDADO","NO AGUANTA","NADA"],"col":["#FF4F8B","#7A0BC0"],"ac":"#FFE12B","bolt":["sorpresa","senala"]},
+{"id":"052","n":52,"arte":"tostada","t":["EL SECRETO","DE UNA","TOSTADA"],"col":["#22C7FF","#0B4BD8"],"ac":"#FFE12B","bolt":["contento","lupa"]},
+{"id":"053","n":53,"arte":"arca","t":["¿CUÁNTO","MEDÍA","EL ARCA?"],"col":["#FFD21F","#FF7A00"],"ac":"#FFE12B","bolt":["duda","piensa"]},
+{"id":"054","n":54,"arte":"templo","t":["AQUÍ SOLO","ENTRABA","UNO"],"col":["#A855F7","#3B0B9C"],"ac":"#FFE12B","bolt":["sorpresa","senala"]},
+{"id":"055","n":55,"arte":"rollos","t":["TIRÓ UNA","PIEDRA:","¡TESORO!"],"col":["#14C8C8","#0B5FA5"],"ac":"#FFE12B","bolt":["sorpresa","celebra"]},
+{"id":"056","n":56,"arte":"cruz","t":["¿PARA","QUIÉN ERA","LA CRUZ?"],"col":["#5B6CFF","#1E1470"],"ac":"#FFE12B","bolt":["duda","piensa"]},
+{"id":"057","n":57,"arte":"honda","t":["DAVID NO","ERA EL","DÉBIL"],"col":["#22C55E","#0B5A3B"],"ac":"#FFE12B","bolt":["picaro","senala"]},
+{"id":"058","n":58,"arte":"jerico","t":["MÁS VIEJA","QUE LAS","PIRÁMIDES"],"col":["#1FA2FF","#1247D8"],"ac":"#FFE12B","bolt":["sorpresa","senala"]},
+{"id":"059","n":59,"arte":"pluma","t":["CONTABAN","CADA","LETRA"],"col":["#FF5A4F","#A5113F"],"ac":"#FFE12B","bolt":["contento","lupa"]},
+{"id":"060","n":60,"arte":"zigurat","t":["¿EXISTIÓ","LA TORRE","DE BABEL?"],"col":["#A855F7","#3B0B9C"],"ac":"#FFE12B","bolt":["duda","piensa"]}
 ]
