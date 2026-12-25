@@ -1,3 +1,5 @@
+> **CAMBIO DEL 25-DIC: FORMATO NUEVO. Leer primero `FORMATO.md`; manda sobre todo lo de este archivo.**
+
 > **CAMBIO DEL 23-DIC, MÁS LLAMATIVO (manda sobre todo lo de abajo; el usuario: «más dinámico, más llamativo al ojo, que no aburran y se queden hasta el final»):**
 > - **Largos a color:** partir de `plantillas/largo-color/` + `viva/viva.js` (fondos vivos con rayos que cambian de color en cada escena, personajes de colores con ojos y borde negro). Nada de fondos negros o marrones.
 > - **Movimiento:** plano nuevo cada 3 s aprox., rebote en cada entrada, líneas de cómic en los `golpes`, Bolt grande y visible desde el segundo 0. Primer segundo = la acción más fuerte ya en marcha (el protagonista haciendo lo del título). Zoom máximo 1,3 para no cortar carteles. Ningún plano vacío: dibujo grande + rótulo.

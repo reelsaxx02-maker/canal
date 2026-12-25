@@ -306,5 +306,72 @@
   "Así sabe tu GPS dónde estás (con relojes en el espacio)",
   "Tu cremallera es un invento de 100 piezas"
  ],
- "ritmo": "1 corto al día (18:00, 4 redes) + 1 largo al día (12:00, YouTube, TikTok y Facebook)"
+ "ritmo": "1 corto al día (18:00, 4 redes) + 1 largo al día (12:00, YouTube, TikTok y Facebook)",
+ "cortos_formato_nuevo": [
+  {
+   "id": "N01",
+   "titulo": "Si te aguantas un pedo, te puede salir por la boca",
+   "hecho": true
+  },
+  {
+   "id": "N02",
+   "titulo": "Por qué tu gato te mira fijamente mientras duermes",
+   "hecho": false
+  },
+  {
+   "id": "N03",
+   "titulo": "Qué te pasa si te arrancas los pelos de la nariz",
+   "hecho": false
+  },
+  {
+   "id": "N04",
+   "titulo": "Por qué tu perro huele el culo a otros perros",
+   "hecho": false
+  },
+  {
+   "id": "N05",
+   "titulo": "Qué hay de verdad en tu almohada",
+   "hecho": false
+  },
+  {
+   "id": "N06",
+   "titulo": "Por qué se te escapa el pis al oír agua",
+   "hecho": false
+  },
+  {
+   "id": "N07",
+   "titulo": "Antes de sentarte en un baño público, mira esto",
+   "hecho": false
+  },
+  {
+   "id": "N08",
+   "titulo": "Por qué te huelen los pies (y a tu amigo más)",
+   "hecho": false
+  },
+  {
+   "id": "N09",
+   "titulo": "Qué hacer si se te va el freno del coche",
+   "hecho": false
+  },
+  {
+   "id": "N10",
+   "titulo": "Por qué roncas y cómo saber si es peligroso",
+   "hecho": false
+  },
+  {
+   "id": "N11",
+   "titulo": "Un cuervo recuerda tu cara durante años (voz e imágenes ya hechas en 2026-12-25 · cuervo recuerda tu cara)",
+   "hecho": false
+  },
+  {
+   "id": "N12",
+   "titulo": "Qué pasa si te tragas un chicle",
+   "hecho": false
+  },
+  {
+   "id": "N13",
+   "titulo": "Por qué tu gato te trae animales muertos",
+   "hecho": false
+  }
+ ]
 }

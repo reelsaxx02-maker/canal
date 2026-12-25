@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="motor/explica.css"><script src="motor/explica.js"></script><script src="bolt.js"></script><script src="reparto.js"></script>
+<style>body{margin:0;background:#120828}</style><svg id="m" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg><script>
+const { persona, gas, humo, bolt, rayos, luces, L } = R, t = 1.0;
+const TONI = { piel: '#E3A074', pelo: 'rizos', cpelo: '#3A1D2E', cceja: '#3A1D2E', bigote: 1, ropa: '#F0742B', hojas: '#FFD34D', botones: 1, id: 1 };
+let q = R.defs() + Bolt.defs() + `<rect width="1080" height="1920" fill="#0D0620"/><circle cx="640" cy="1100" r="620" fill="#5B21B6" opacity=".75" filter="url(#r-b50)"/><circle cx="200" cy="1420" r="420" fill="#5FAF1E" opacity=".45" filter="url(#r-b50)"/>` + luces(t, 16, ['#FF2F7E', '#29D3C2', '#FFD34D'], 700, 1700, .4);
+q += persona({ ...TONI, x: 620, y: 1130, s: 1.5, t, infla: .75, rojo: .85, sudor: 1, boca: 'o', ab: .9, ceja: -1, cejaY: 14, ojo: 54, pup: 14, mx: -.9, my: .4, rot: -5 });
+for (let i = 0; i < 5; i++) q += humo(560 - 70 * i, 1330 + 22 * i, 50 + 26 * i, t, i, .95);
+q += gas({ x: 255, y: 1420, s: 1.25, t, ex: 'pillo', brazos: 'arriba' }) + bolt({ x: 915, y: 1690, s: 1.15, t, ex: 'sorpresa', pose: 'celebra' });
+q += `<rect width="1080" height="1920" fill="url(#r-vin)" opacity=".8"/>`;
+q += `<rect width="1080" height="900" fill="url(#r-top)"/>`;
+const T = (y, s, z, c, b) => `<g transform="rotate(-3 540 ${y})">${b ? `<rect x="${540 - b / 2}" y="${y - z * .86}" width="${b}" height="${z * 1.12}" rx="26" fill="#FF2F7E" stroke="${L}" stroke-width="12"/>` : ''}<text x="540" y="${y}" text-anchor="middle" font-family="Bricolage" font-weight="700" font-size="${z}" letter-spacing="-3" fill="${c}" stroke="${L}" stroke-width="${b ? 0 : 30}" stroke-linejoin="round" paint-order="stroke">${s}</text></g>`;
+q += T(395, 'SI TE LO', 150, '#fff') + T(545, 'AGUANTAS…', 150, '#FFD34D') + T(720, 'SALE POR AQUÍ', 122, '#fff', 930);
+document.getElementById('m').innerHTML = q; document.fonts.ready.then(() => Promise.all(['700 80px Bricolage'].map((f) => document.fonts.load(f)))).then(() => document.title = 'ok');
+</script>

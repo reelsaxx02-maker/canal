@@ -1,3 +1,5 @@
+> Los vídeos del FORMATO NUEVO (carpetas Nnn) NO usan foto: llevan `portada.html` con sus propios personajes (ver ../FORMATO.md). Lo de abajo es para los cortos y largos antiguos.
+
 # Portadas (estilo en vigor desde el 25-dic-2026: «cine»)
 
 El usuario dijo que las portadas de dibujo eran «demasiado infantiles». Prohibido: fondos de rayos, borde de pegatina, colores chillones, dibujos y corazones.
