@@ -3989,10 +3989,30 @@
    "titulo": "¿Atrapas el pedo? Solo tienes que tocar la pantalla 👆💨",
    "leyenda": "¿Atrapas el pedo? Solo tienes que tocar la pantalla 👆💨\n\nToca justo cuando esté DENTRO del tarro. Tres niveles, cada uno más rápido: fácil, rápido y modo locura.\n\nEn Instagram, mantén el dedo pulsado para pararlo.\n\n¿Cuántos has hecho: 0, 1, 2 o 3? Comenta y reta a ese amigo que siempre llega tarde 👇\n\n#fyp #juego #reto #reflejos #humor",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
-   "facebook": null,
+   "youtube": {
+    "id": 485806474,
+    "fecha": "2026-12-28 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": 485806474,
+    "fecha": "2026-12-28 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 485806474,
+    "fecha": "2026-12-28 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "facebook": {
+    "id": 485806474,
+    "fecha": "2026-12-28 18:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null,
    "miniatura": "miniaturas/j01-atrapa.jpg"
   }
