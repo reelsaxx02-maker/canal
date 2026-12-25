@@ -6,6 +6,7 @@
 | Nicho | Pruebas |
 |---|---|
 | Coche | Freno: 5.907 Facebook, 3.700 y 3.611 YouTube · Desempañar: 1.661 YouTube, 1.097 TikTok |
+| Animales (nuevo, 25-dic) | Cebra: 8.955 y 5.403 Facebook, 526 Instagram · Gato que gira: 7.466 Facebook, 440 TikTok |
 | Cuerpo humano | Hipo: 6.931 Facebook, 2.989 YouTube · Oídos: 3.398 YouTube, 1.443 Instagram · Bostezo: 1.333 Instagram · Nudillos: 728 Facebook |
 | Cielo, espacio y «cómo funciona» | Cielo: 4.233 y 2.910 YouTube, 1.472 Instagram · Candado 1.724, Luna 1.520, barco 1.393 (Instagram) |
 | Casa y cocina | Pan 3.053 y termo 2.519 YouTube · Cebolla: 865 vistas y 74 likes en TikTok |
