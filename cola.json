@@ -875,7 +875,7 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "miniatura": "miniaturas/v2-026.jpg"
+   "miniatura": "miniaturas/v3-026.jpg"
   },
   {
    "n": 27,
@@ -944,7 +944,7 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "miniatura": "miniaturas/v2-028.jpg"
+   "miniatura": "miniaturas/v3-028.jpg"
   },
   {
    "n": 29,
@@ -1013,7 +1013,7 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "miniatura": "miniaturas/v2-030.jpg"
+   "miniatura": "miniaturas/v3-030.jpg"
   },
   {
    "n": 31,
@@ -1082,7 +1082,7 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "miniatura": "miniaturas/v2-032.jpg"
+   "miniatura": "miniaturas/v3-032.jpg"
   },
   {
    "n": 33,
@@ -1151,7 +1151,7 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "miniatura": "miniaturas/v2-034.jpg"
+   "miniatura": "miniaturas/v3-034.jpg"
   },
   {
    "n": 35,
@@ -1220,7 +1220,7 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "miniatura": "miniaturas/v2-036.jpg"
+   "miniatura": "miniaturas/v3-036.jpg"
   },
   {
    "n": 37,
@@ -1289,7 +1289,7 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "miniatura": "miniaturas/v2-038.jpg"
+   "miniatura": "miniaturas/v3-038.jpg"
   },
   {
    "n": 39,
@@ -1358,7 +1358,7 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "miniatura": "miniaturas/v2-040.jpg"
+   "miniatura": "miniaturas/v3-040.jpg"
   },
   {
    "n": 41,
@@ -3913,7 +3913,7 @@
    },
    "fecha": null,
    "largo": true,
-   "miniatura": "miniaturas/v2-coche-l04.jpg"
+   "miniatura": "miniaturas/v3-119.jpg"
   },
   {
    "n": 120,
@@ -3944,7 +3944,7 @@
    },
    "fecha": null,
    "largo": true,
-   "miniatura": "miniaturas/v2-gato-l05.jpg"
+   "miniatura": "miniaturas/v3-120.jpg"
   }
  ]
 }

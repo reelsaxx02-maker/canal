@@ -1,0 +1,91 @@
+[
+ {
+  "id": "120",
+  "fmt": "h",
+  "t": [
+   "¿TU GATO",
+   "TE QUIERE",
+   "DE VERDAD?"
+  ],
+  "f": 2
+ },
+ {
+  "id": "119",
+  "fmt": "h",
+  "t": [
+   "100 EXPLOSIONES",
+   "POR SEGUNDO",
+   "EN TU COCHE"
+  ],
+  "f": 0
+ },
+ {
+  "id": "026",
+  "t": [
+   "¿DE DÓNDE SALE",
+   "LA SAL",
+   "DEL MAR?"
+  ],
+  "f": 1
+ },
+ {
+  "id": "028",
+  "t": [
+   "NARIZ TAPADA:",
+   "NO SON",
+   "LOS MOCOS"
+  ],
+  "f": 2
+ },
+ {
+  "id": "030",
+  "t": [
+   "LO QUE PASA",
+   "DENTRO DE UNA",
+   "PALOMITA"
+  ],
+  "f": 2
+ },
+ {
+  "id": "032",
+  "t": [
+   "NO ES",
+   "QUÍMICA"
+  ],
+  "f": 1
+ },
+ {
+  "id": "034",
+  "t": [
+   "TIENES UN",
+   "RELOJ",
+   "EN LA CABEZA"
+  ],
+  "f": 1
+ },
+ {
+  "id": "036",
+  "t": [
+   "LA SAL",
+   "NO CALIENTA",
+   "EL HIELO"
+  ],
+  "f": 1
+ },
+ {
+  "id": "038",
+  "t": [
+   "TU CAFÉ",
+   "TE ENGAÑA"
+  ],
+  "f": 1
+ },
+ {
+  "id": "040",
+  "t": [
+   "ESTO ES",
+   "91 % AGUA"
+  ],
+  "f": 1
+ }
+]

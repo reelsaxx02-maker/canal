@@ -1,3 +1,4 @@
+if (!process.env.ESTILO_VIEJO) { console.error('ESTILO RETIRADO el 25-dic (el usuario: «demasiado infantiles»). Lee LEEME.md y usa cine.js'); process.exit(1); }
 // uso: node haz.js [id…]  → miniaturas/v2-<id>.jpg (vertical 1080×1920; "fmt":"h" = 1280×720)
 const { chromium } = require('playwright'); const fs = require('fs'), path = require('path');
 const { ARTE } = require('./arte.js'); global.window = global; require('../personaje/bolt.js'); const Bolt = global.Bolt || window.Bolt;

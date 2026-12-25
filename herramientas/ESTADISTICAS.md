@@ -1,4 +1,19 @@
-# Estadísticas y nichos (se actualiza cada lunes)
+# Estadísticas y nichos (se actualiza cada 3 días)
+
+## Revisión del 25 de diciembre de 2026 (4 redes, 4 al 25-dic)
+
+| Red | Seguidores | Lo mejor desde el 19-dic | Lo peor |
+|---|---|---|---|
+| YouTube | 169 (13-dic) → 184 (18-dic) → 184 (24-dic) | Cebra 79 | Todo lo nuevo: 0–79 |
+| TikTok | 58 (10-dic) → 83 (21-dic) → 83 | Cebolla 865, hielo 654, gato 615, nudillos 544 | Mona Lisa 120, QR 128 |
+| Facebook | 1 (12-dic) → 43 (24-dic) | Cebra 8.971 + 5.409, gato 7.547, nudillos 5.288 | Luna 202, Mona Lisa 209 |
+| Instagram | 2 | Candado 1.725, Luna 1.520, imán 613, cebra 526 | Hielo 126, QR 131 |
+
+- **Nicho ganador ahora: animales** (Facebook) y cuerpo humano; después coche y casa/cocina. Historia larga: 120–425, no despega.
+- **YouTube se paró el 19-dic**: 2.071 visitas el 18, 26 el 19 y 7 el 20, también en los vídeos viejos. Es un freno del canal entero, anterior a las portadas v2 (23-dic). Causa sin confirmar; mirar avisos en YouTube Studio.
+- El 96 % de las visitas de YouTube viene del feed de Shorts: ahí manda el primer segundo, no la portada. La portada cuenta en largos, búsqueda y perfil.
+- Público de YouTube: México 30 %, Argentina 10 %, España 9 %, EE. UU. 8 %, Colombia 7 %, Perú 7 %.
+- Decisión: portadas estilo «cine» (herramientas/portadas/LEEME.md) y temas nuevos de animales y cuerpo humano primero.
 
 ## Análisis del 23 de diciembre de 2026 (Metricool del 9 al 23-dic + página pública de YouTube)
 
