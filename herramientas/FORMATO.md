@@ -3,6 +3,9 @@ El usuario mandó 4 vídeos de referencia y pidió: «Vamos a cambiar el formato
 
 Partir de `plantillas/corto-nuevo/` (escena.html, portada.html y `reparto.js` con el reparto propio: Toni, Luna, la Doctora, Paco, el Gas y Bolt). Añadir a reparto.js los personajes y objetos que pida cada tema y guardarlo de vuelta.
 
+**Reparto añadido el 26-dic:** `R.gato` (Don Croqueta: ex fijo|pillo|tierno|triste|feliz|harto, ab, pup, cuerpo:false, lagrima) y `R.bol`. Ejemplo completo en `plantillas/ejemplo-gato/`. Sonido nuevo: `ronroneo`.
+**Cuidado:** si una palabra ancla se repite, `X.en` coge la primera; `comprobar` lo avisa (usar el 2.º argumento). Textos de `pildora` de más de 16 letras: tamaño 60 como máximo.
+
 **Tema:** algo que le puede pasar al espectador hoy: su cuerpo, su casa, su coche, su mascota, un peligro cotidiano o un truco útil. Un poco tabú o incómodo mejor.
 **Guion (45–60 s, 145–180 palabras, 2,9–3,1 palabras/s):**
 1. Primera frase = la consecuencia rara: «Si haces X, te pasa Y» / «Antes de X, mira esto».

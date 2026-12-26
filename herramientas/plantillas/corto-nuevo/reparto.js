@@ -93,6 +93,38 @@
     if (o.flotador) q += `<ellipse cy="104" rx="170" ry="46" fill="none" stroke="${L}" stroke-width="54"/><ellipse cy="104" rx="170" ry="46" fill="none" stroke="#FF4F7B" stroke-width="38"/><ellipse cy="104" rx="170" ry="46" fill="none" stroke="#fff" stroke-width="38" stroke-dasharray="62 62"/>`;
     return q + '</g>';
   }
+  // ---------- el gato (Don Croqueta) · cabeza en 0,0, unos 380 de ancho; cuerpo sentado hasta y≈640 ----------
+  // ex: fijo|pillo|tierno|triste|feliz|harto · ab: apertura del ojo 0–1 · pup: 0 rendija – 1 redonda · cuerpo:false para solo cabeza
+  function gato(o) {
+    const t = o.t, k = o.k || 0, P = o.pelo || '#F08A2C', PO = osc(P, -.28), CL = o.claro || '#FFE9CF', ex = o.ex || 'fijo', ab = (o.ab ?? 1) * (o.sinParpadeo ? 1 : parpadeo(t * .7, k)), pu = o.pup ?? .5, lx = (o.mx || 0) * 15, ly = (o.my || 0) * 13, h = o.habla || 0, iris = o.iris || '#B8F55A', id = 'g' + (o.id || 0);
+    let q = `<g transform="translate(${f(o.x)} ${f(o.y)}) rotate(${f(o.rot || 0)}) scale(${(o.s || 1) * (o.flip ? -1 : 1)} ${o.s || 1})"><defs><linearGradient id="${id}" x1="0" x2="1" y2=".5"><stop offset="0" stop-color="${osc(P, .2)}"/><stop offset=".55" stop-color="${P}"/><stop offset="1" stop-color="${PO}"/></linearGradient></defs>`;
+    if (o.cuerpo !== false) {
+      const w = 26 * s(t * 2.4 + k); q += `<path d="M150 590 Q360 ${f(600 + w)} ${f(330 + w)} ${f(400 - w)} Q${f(320 + w)} ${f(320 - w)} ${f(270 + w * 1.4)} ${f(300 - w)}" stroke="${L}" stroke-width="82" fill="none" stroke-linecap="round"/><path d="M150 590 Q360 ${f(600 + w)} ${f(330 + w)} ${f(400 - w)} Q${f(320 + w)} ${f(320 - w)} ${f(270 + w * 1.4)} ${f(300 - w)}" stroke="${PO}" stroke-width="62" fill="none" stroke-linecap="round"/>`;
+      q += `<path d="M-130 110 Q-250 330 -225 560 Q-210 645 -100 645 L100 645 Q210 645 225 560 Q250 330 130 110 Z" fill="url(#${id})" stroke="${L}" stroke-width="11"/><path d="M-80 190 Q-130 400 -70 610 L70 610 Q130 400 80 190 Q0 250 -80 190 Z" fill="${CL}"/>`;
+      [[-215, 330], [-226, 410], [-222, 490]].forEach(([x, y]) => q += `<path d="M${x} ${y} q52 -8 78 22 M${-x} ${y} q-52 -8 -78 22" stroke="${PO}" stroke-width="20" fill="none" stroke-linecap="round"/>`);
+      [-1, 1].forEach((d) => q += `<path d="M${d * 118} 400 Q${d * 128} 560 ${d * 110} 612 Q${d * 100} 660 ${d * 62} 660 Q${d * 18} 660 ${d * 24} 612 L${d * 34} 400" fill="${P}" stroke="${L}" stroke-width="10" stroke-linejoin="round"/><ellipse cx="${d * 66}" cy="632" rx="52" ry="32" fill="${CL}" stroke="${L}" stroke-width="9"/><path d="M${d * 66 - 16} 640 v18 M${d * 66 + 16} 640 v18" stroke="${L}" stroke-width="6" stroke-linecap="round"/>`);
+      q += `<path d="M-112 152 Q0 226 112 152" stroke="${L}" stroke-width="42" fill="none" stroke-linecap="round"/><path d="M-112 152 Q0 226 112 152" stroke="#E8204F" stroke-width="26" fill="none" stroke-linecap="round"/><circle cy="204" r="27" fill="#FFC928" stroke="${L}" stroke-width="8"/><path d="M0 204 v16 M-14 200 h28" stroke="${L}" stroke-width="6"/>`;
+    }
+    const oj = (ex === 'triste' ? 16 : ex === 'harto' ? 12 : 0) + 4 * s(t * 3 + k);
+    [-1, 1].forEach((d) => q += `<g transform="scale(${d} 1) rotate(${f(oj)} 110 -110)"><path d="M48 -132 L120 -272 Q142 -292 156 -262 L186 -70 Z" fill="${P}" stroke="${L}" stroke-width="11" stroke-linejoin="round"/><path d="M86 -138 L128 -232 L156 -98 Z" fill="#FF9DB0"/></g>`);
+    q += `<path d="M-196 0 Q-206 -168 0 -172 Q206 -168 196 0 Q214 62 160 116 Q96 168 0 168 Q-96 168 -160 116 Q-214 62 -196 0 Z" fill="url(#${id})" stroke="${L}" stroke-width="11"/>`;
+    q += `<path d="M0 -166 V-104 M-44 -160 L-34 -112 M44 -160 L34 -112 M-196 12 l52 8 M-190 58 l50 -4 M196 12 l-52 8 M190 58 l-50 -4" stroke="${PO}" stroke-width="20" stroke-linecap="round"/><path d="M-92 82 Q-88 34 0 42 Q88 34 92 82 Q88 158 0 160 Q-88 158 -92 82 Z" fill="${CL}"/>`;
+    const RX = o.ojo || 58;
+    [-80, 80].forEach((x) => {
+      const ry = Math.max(4, RX * 1.05 * ab), c0 = `${id}c${x < 0 ? 0 : 1}`;
+      if (ab < .12) q += `<path d="M${x - RX} -22 Q${x} 14 ${x + RX} -22" stroke="${L}" stroke-width="12" fill="none" stroke-linecap="round"/>`;
+      else q += `<clipPath id="${c0}"><ellipse cx="${x}" cy="-20" rx="${RX}" ry="${f(ry)}"/></clipPath><g clip-path="url(#${c0})"><rect x="${x - 80}" y="-110" width="160" height="180" fill="${iris}"/><circle cx="${x}" cy="8" r="52" fill="#fff" opacity=".25"/><ellipse cx="${f(x + lx * (o.flip ? -1 : 1))}" cy="${f(-20 + ly)}" rx="${f(8 + 34 * pu)}" ry="${f(40 + 4 * pu)}" fill="#0B0614"/><circle cx="${f(x + 15 + lx * .6)}" cy="${f(-40 + ly)}" r="12" fill="#fff"/><circle cx="${f(x - 14 + lx * .6)}" cy="${f(2 + ly)}" r="6" fill="#fff" opacity=".8"/></g><ellipse cx="${x}" cy="-20" rx="${RX}" ry="${f(ry)}" fill="none" stroke="${L}" stroke-width="10"/>`;
+      const d = x < 0 ? -1 : 1; if (ex === 'pillo' || ex === 'harto') q += `<path d="M${d * 146} -96 L${d * 26} -58" stroke="${L}" stroke-width="17" stroke-linecap="round"/>`; if (ex === 'triste') q += `<path d="M${d * 140} -70 L${d * 46} -108" stroke="${L}" stroke-width="15" stroke-linecap="round"/>`;
+    });
+    q += `<path d="M-24 56 Q0 46 24 56 Q16 82 0 86 Q-16 82 -24 56 Z" fill="#FF7F9C" stroke="${L}" stroke-width="7" stroke-linejoin="round"/>`;
+    if (h > .12 || ex === 'feliz') q += `<path d="M-40 100 Q0 ${f(112)} 40 100 Q34 ${f(128 + h * 34)} 0 ${f(130 + h * 36)} Q-34 ${f(128 + h * 34)} -40 100 Z" fill="#5A0E22" stroke="${L}" stroke-width="8" stroke-linejoin="round"/><path d="M-28 106 l8 18 l9 -15 M28 106 l-8 18 l-9 -15" fill="#fff" stroke="${L}" stroke-width="3"/>`;
+    else if (ex === 'triste') q += `<path d="M-34 124 Q0 92 34 124" stroke="${L}" stroke-width="9" fill="none" stroke-linecap="round"/>`;
+    else q += `<path d="M0 86 V100 Q-20 126 -48 106 M0 100 Q20 126 48 106" stroke="${L}" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+    const b = 5 * s(t * 5 + k); [-1, 1].forEach((d) => [[-14, 74], [6, 92], [26, 112]].forEach(([dy, y0]) => q += `<path d="M${d * 92} ${y0} L${d * 250} ${f(y0 + dy * 1.6 + b)}" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".9"/>`));
+    if (o.lagrima) { const u = (t * .8) % 1; q += `<path transform="translate(-112 ${f(40 + u * 90)})" d="M0 -26 Q22 8 0 20 Q-22 8 0 -26 Z" fill="#9BE4FF" stroke="${L}" stroke-width="5" opacity="${f(1 - u * .6)}"/>`; }
+    return q + '</g>';
+  }
+  const bol = (x, y, sc, lleno, t) => `<g transform="translate(${x} ${y}) scale(${sc})">${lleno ? Array.from({ length: 13 }, (_, i) => `<circle cx="${-120 + (i * 41) % 245}" cy="${-46 - (i * 29) % 46}" r="24" fill="${i % 2 ? '#A85A2A' : '#C9773A'}" stroke="${L}" stroke-width="6"/>`).join('') : `<ellipse cy="-46" rx="150" ry="24" fill="#5A0E22" stroke="${L}" stroke-width="8"/>`}<path d="M-165 -46 L165 -46 L132 52 Q0 74 -132 52 Z" fill="#29B6D8" stroke="${L}" stroke-width="10" stroke-linejoin="round"/><path d="M-26 6 q26 -26 52 0 q-26 26 -52 0 l-22 -14 v28 Z" fill="#fff"/></g>`;
   const humo = (x, y, r, t, k, op = .8) => { let q = `<g opacity="${f(op * 10) / 10}">`; for (let i = 0; i < 6; i++) { const a = i / 6 * 2 * PI + k + t * .4; q += `<circle cx="${f(x + c(a) * r * .55)}" cy="${f(y + s(a) * r * .5)}" r="${f(r * (.5 + .1 * s(t * 3 + i)))}" fill="${i % 2 ? '#9BE33F' : '#C4F56B'}"/>`; } return q + '</g>'; };
 
   function bacteria(o) {
@@ -118,5 +150,5 @@
     D.forEach(([z, n]) => { const r = 1500 / Math.pow(Math.max(.35, z), .92), ox = cx + 5 * z * s(t * .8 + z * .22), oy = cy + 5 * z * c(t * .6 + z * .2), k = cl(z / N); let d = ''; const M = 40; for (let i = 0; i <= M; i++) { const a = i / M * 2 * PI, rr = r * (1 + .055 * s(a * 6 + n * 1.7) + .03 * s(t * 3 + a * 3)); d += `${i ? 'L' : 'M'}${f(ox + c(a) * rr)} ${f(oy + s(a) * rr * 1.12)}`; } const mix = n % 2 ? cols[0] : cols[1]; q += `<path d="${d}Z" fill="${osc(mix, -.72 * k)}" stroke="${osc(mix, .22 - k * .9)}" stroke-width="${f(Math.max(2, 26 / z))}"/>`; });
     return q;
   }
-  window.R = { defs, persona, brazo, gas, humo, bacteria, bolt, pildora, sello, rayos, lineas, luces, tunel, L, cl, f, osc };
+  window.R = { gato, bol, defs, persona, brazo, gas, humo, bacteria, bolt, pildora, sello, rayos, lineas, luces, tunel, L, cl, f, osc };
 })();

@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="motor/explica.css"><script src="motor/explica.js"></script><script src="bolt.js"></script><script src="reparto.js"></script>
+<style>body{margin:0;background:#120828}</style><svg id="m" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg><script>
+const { gato, persona, gas, humo, bolt, rayos, luces, L } = R, t = 1.0;
+const TONI = { piel: '#E3A074', pelo: 'rizos', cpelo: '#3A1D2E', cceja: '#3A1D2E', bigote: 1, ropa: '#F0742B', hojas: '#FFD34D', botones: 1, id: 1 };
+let q = R.defs() + `<rect width="1080" height="1920" fill="#0D0620"/><circle cx="540" cy="1150" r="640" fill="#5B21B6" opacity=".8" filter="url(#r-b50)"/>` + luces(t, 14, ['#FF2F7E', '#29D3C2', '#FFD34D'], 700, 1500, .35);
+q += gato({ x: 540, y: 1165, s: 2, t, ex: 'pillo', sinParpadeo: 1, pup: .95, my: .7, rot: -4, ojo: 64 });
+q += `<path d="M90 1590 Q540 1500 990 1590 Q1040 1720 1000 1900 H80 Q40 1720 90 1590 Z" fill="#F4F0FF" stroke="${L}" stroke-width="14"/>` + persona({ ...TONI, ropa: '#5B7BE8', x: 540, y: 1720, s: .85, t, ojoAb: 0, boca: 'o', ab: .5, cuerpo: false });
+q += `<rect width="1080" height="1920" fill="url(#r-vin)" opacity=".8"/><rect width="1080" height="900" fill="url(#r-top)"/>`;
+const T = (y, s, z, c, b) => `<g transform="rotate(-3 540 ${y})">${b ? `<rect x="${540 - b / 2}" y="${y - z * .86}" width="${b}" height="${z * 1.12}" rx="26" fill="#FF2F7E" stroke="${L}" stroke-width="12"/>` : ''}<text x="540" y="${y}" text-anchor="middle" font-family="Bricolage" font-weight="700" font-size="${z}" letter-spacing="-3" fill="${c}" stroke="${L}" stroke-width="${b ? 0 : 30}" stroke-linejoin="round" paint-order="stroke">${s}</text></g>`;
+q += T(350, 'TE MIRA', 150, '#fff') + T(500, 'MIENTRAS DUERMES', 100, '#FFD34D') + T(655, '¿QUÉ QUIERE?', 122, '#fff', 880);
+document.getElementById('m').innerHTML = q; document.fonts.ready.then(() => Promise.all(['700 80px Bricolage'].map((f) => document.fonts.load(f)))).then(() => document.title = 'ok');
+</script>

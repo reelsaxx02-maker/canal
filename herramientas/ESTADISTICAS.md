@@ -86,6 +86,12 @@
 - Desde el 20-dic: 5 hashtags por vídeo (#fyp + 4 del tema).
 - No volver a subir vídeos repetidos a ninguna red.
 
+## Apunte del 26 de diciembre (vídeos del 19 al 25)
+- Facebook manda y manda con ANIMALES: cebra 8.971 y 5.409, gato que gira 7.547; después cuerpo humano (nudillos 5.288). El resto, 200–640.
+- TikTok: cebolla 865, hielo del congelador 654, gato 615, nudillos 544. Instagram: candado 1.725 y Luna 1.520.
+- YouTube Shorts sigue parado (0–79 vistas).
+- Elegido por esto: N02, el gato que te mira dormir.
+
 ## Semana 1 · datos del 4 al 18 de diciembre de 2026 (Metricool)
 
 ### Lo que más funciona
