@@ -1,3 +1,5 @@
+> **CAMBIO DEL 26-DIC (manda sobre todo lo de abajo):** los LARGOS están PARADOS, todos: no se hacen ni se programan ni se borran, hasta que el usuario los pida. Se publican 2 CORTOS al día en las 4 redes: 12 del mediodía y 9 de la noche (hora de España).
+
 > **CAMBIO DEL 25-DIC: FORMATO NUEVO. Leer primero `FORMATO.md`; manda sobre todo lo de este archivo.**
 
 > **CAMBIO DEL 23-DIC, MÁS LLAMATIVO (manda sobre todo lo de abajo; el usuario: «más dinámico, más llamativo al ojo, que no aburran y se queden hasta el final»):**
