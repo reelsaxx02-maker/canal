@@ -86,6 +86,11 @@
 - Desde el 20-dic: 5 hashtags por vídeo (#fyp + 4 del tema).
 - No volver a subir vídeos repetidos a ninguna red.
 
+## Apunte del 27 de diciembre
+- Facebook: cebra 8.978, gato que gira 7.568, nudillos 5.290; imanes 575, ríos y sal 270.
+- Instagram: ríos y sal 1.680, imanes 1.495. TikTok: ríos y sal 760 (54 me gusta), imanes 185, largo de la Mona Lisa 122.
+- Los animales siguen muy por delante. Elegido por esto: N04, el perro y el DNI. (Aún sin datos del formato nuevo.)
+
 ## Apunte del 26 de diciembre (vídeos del 19 al 25)
 - Facebook manda y manda con ANIMALES: cebra 8.971 y 5.409, gato que gira 7.547; después cuerpo humano (nudillos 5.288). El resto, 200–640.
 - TikTok: cebolla 865, hielo del congelador 654, gato 615, nudillos 544. Instagram: candado 1.725 y Luna 1.520.

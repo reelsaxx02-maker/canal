@@ -4,6 +4,8 @@ El usuario mandó 4 vídeos de referencia y pidió: «Vamos a cambiar el formato
 Partir de `plantillas/corto-nuevo/` (escena.html, portada.html y `reparto.js` con el reparto propio: Toni, Luna, la Doctora, Paco, el Gas y Bolt). Añadir a reparto.js los personajes y objetos que pida cada tema y guardarlo de vuelta.
 
 **Reparto añadido el 26-dic:** `R.gato` (Don Croqueta: ex fijo|pillo|tierno|triste|feliz|harto, ab, pup, cuerpo:false, lagrima) y `R.bol`. Ejemplo completo en `plantillas/ejemplo-gato/`. Sonido nuevo: `ronroneo`.
+**Reparto añadido el 27-dic:** `R.perro` (Choped, de frente: ex normal|feliz|pillo|miedo|serio, gafas, olfatea, lengua, sudor, colores con pelo/mancha/claro/collar) y `R.perroLado` (de perfil: rabo 1…-1, anda, cy/cab para bajar la cabeza). Amigos: Nata (blanca) y el gris tímido. Ejemplo en `plantillas/ejemplo-perro/`.
+**Bolt tapa** lo que haya en x 650–1080 durante el primer segundo: colocar lo importante a la izquierda.
 **Cuidado:** si una palabra ancla se repite, `X.en` coge la primera; `comprobar` lo avisa (usar el 2.º argumento). Textos de `pildora` de más de 16 letras: tamaño 60 como máximo.
 
 **Tema:** algo que le puede pasar al espectador hoy: su cuerpo, su casa, su coche, su mascota, un peligro cotidiano o un truco útil. Un poco tabú o incómodo mejor.
