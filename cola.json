@@ -1196,27 +1196,27 @@
    "leyenda": "La sal no calienta el hielo: le impide volver a formarse 🧂🧊\n\nSe disuelve en la fina capa de agua que hay sobre el hielo y no deja que sus moléculas se ordenen en hexágonos. Esa agua sigue líquida y derrite más hielo… hasta unos −10 °C. Más frío, y toca usar arena.\n\n#fyp #ciencia #hielo #invierno #carreteras",
    "estado": "pendiente",
    "youtube": {
-    "id": 485622992,
-    "fecha": "2026-12-30 18:00",
+    "id": 487955487,
+    "fecha": "2026-12-30 12:00",
     "via": "metricool",
     "estado": "programado"
    },
    "instagram": {
-    "id": 485622992,
-    "fecha": "2026-12-30 18:00",
+    "id": 487955487,
+    "fecha": "2026-12-30 12:00",
     "via": "metricool",
     "estado": "programado"
    },
    "tiktok": {
-    "id": 485622992,
-    "fecha": "2026-12-30 18:00",
+    "id": 487955487,
+    "fecha": "2026-12-30 12:00",
     "via": "metricool",
     "estado": "programado"
    },
    "fecha": null,
    "facebook": {
-    "id": 485622992,
-    "fecha": "2026-12-30 18:00",
+    "id": 487955487,
+    "fecha": "2026-12-30 12:00",
     "via": "metricool",
     "estado": "programado"
    },
@@ -3466,7 +3466,8 @@
     "via": "metricool",
     "estado": "programado"
    },
-   "fecha": null
+   "fecha": null,
+   "miniatura": "miniaturas/v3-105.jpg"
   },
   {
    "n": 106,
@@ -4046,10 +4047,30 @@
    "titulo": "Tu perro le lee el DNI a otro perro… por el culo 🐶👃",
    "leyenda": "Tu perro le lee el DNI a otro perro… por el culo 🐶👃\n\nAhí detrás tienen dos bolsitas con un olor propio de cada perro. Con un olfateo se entera de quién es, si está sano, de qué humor viene y hasta qué ha comido.\n\n¿Tu perro baja el rabo? Puede que tenga miedo y esté tapando su olor.\n\nY no te rías mucho: en un estudio, la gente se olía más la mano después de saludar 😳\n\nMándaselo a ese amigo que saluda a todo el mundo 👇\n\nFuentes: Live Science, PBS NOVA, Psychology Today, Frumin 2015 (eLife).\n\n#fyp #perros #perrosdetiktok #perrosgraciosos #comportamientocanino",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
-   "facebook": null,
+   "youtube": {
+    "id": 487955477,
+    "fecha": "2026-12-29 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": 487955477,
+    "fecha": "2026-12-29 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": 487955477,
+    "fecha": "2026-12-29 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "facebook": {
+    "id": 487955477,
+    "fecha": "2026-12-29 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null,
    "miniatura": "miniaturas/n04-perro-dni.jpg"
   }
