@@ -1,3 +1,5 @@
+> **CAMBIO DEL 27-DIC (manda sobre todo lo de abajo; el usuario: «los antiguos sácalos una vez a la semana, solo quiero que saques los del nuevo estilo»):** se publican solo cortos del estilo nuevo (Nnn y JUEGOnn), 2 al día (12 del mediodía y 9 de la noche), y UN antiguo por semana, el lunes a las 12 del mediodía. Se producen 2 cortos nuevos cada noche. Si falta un nuevo, el hueco se queda vacío: no se rellena con antiguos.
+
 > **CAMBIO DEL 26-DIC (manda sobre todo lo de abajo):** los LARGOS están PARADOS, todos: no se hacen ni se programan ni se borran, hasta que el usuario los pida. Se publican 2 CORTOS al día en las 4 redes: 12 del mediodía y 9 de la noche (hora de España).
 
 > **CAMBIO DEL 25-DIC: FORMATO NUEVO. Leer primero `FORMATO.md`; manda sobre todo lo de este archivo.**
