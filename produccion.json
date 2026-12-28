@@ -385,7 +385,7 @@
    "id": "JUEGO02",
    "titulo": "¿Aciertas las 3? Preguntas sobre tu cuerpo",
    "tipo": "preguntas",
-   "hecho": false
+   "hecho": true
   },
   {
    "id": "JUEGO03",
