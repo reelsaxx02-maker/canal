@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="motor/explica.css"><script src="motor/explica.js"></script><script src="bolt.js"></script><script src="reparto.js"></script>
+<style>body{margin:0;background:#0D0620}</style><svg id="m" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg><script>
+const { persona, brazo, luces, rayos, L, cl, f, osc } = R, S = Math.sin, C = Math.cos, t = 1.05;
+const TONI = { piel: '#E3A074', pelo: 'rizos', cpelo: '#3A1D2E', cceja: '#3A1D2E', bigote: 1, ropa: '#F0742B', hojas: '#FFD34D', botones: 1, id: 1 };
+const txt = (x, y, s, z, c = '#fff', a = 'middle') => `<text x="${x}" y="${y}" text-anchor="${a}" font-family="Bricolage" font-weight="700" font-size="${z}" fill="${c}">${s}</text>`;
+
+let q = R.defs() + `<rect width="1080" height="1920" fill="#0D0620"/><circle cx="540" cy="1250" r="640" fill="#3A2BD6" opacity=".8" filter="url(#r-b50)"/>` + luces(t, 16, ['#FF2F7E', '#29D3C2', '#FFD34D'], 700, 1700, .4);
+q += persona({ ...TONI, x: 540, y: 1200, s: 1.75, t, boca: 'mueca', ceja: -1, sudor: 1, ojo: 52, pup: 13, mx: .7, my: .5, rot: -4 });
+[['A', '#2F7BFF'], ['B', '#FF2F7E'], ['C', '#16A05A']].forEach(([l, c], i) => q += `<g transform="translate(${230 + i * 310} ${1700 - (i === 1 ? 20 : 0)}) rotate(${-8 + i * 8})"><circle r="140" fill="${c}" stroke="#fff" stroke-width="18"/>${txt(0, 72, l, 205)}</g>`);
+q += `<rect width="1080" height="900" fill="url(#r-top)"/>`;
+const T = (y, s, z, c, b) => `<g transform="rotate(-3 540 ${y})">${b ? `<rect x="${540 - b / 2}" y="${y - z * .86}" width="${b}" height="${z * 1.12}" rx="26" fill="#FF2F7E" stroke="${L}" stroke-width="12"/>` : ''}<text x="540" y="${y}" text-anchor="middle" font-family="Bricolage" font-weight="700" font-size="${z}" letter-spacing="-3" fill="${c}" stroke="${L}" stroke-width="${b ? 0 : 30}" stroke-linejoin="round" paint-order="stroke">${s}</text></g>`;
+q += T(380, '¿ACIERTAS', 170, '#fff') + T(545, 'LAS 3?', 190, '#FFD34D') + T(710, 'SOBRE TU CUERPO', 96, '#fff', 900);
+document.getElementById('m').innerHTML = q; document.fonts.load('700 80px Bricolage').then(() => document.title = 'ok');
+</script>
