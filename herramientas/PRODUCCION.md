@@ -102,7 +102,7 @@ Lo pidió el usuario: «que los vídeos largos sean más dinámicos y ricos a la
 - **Rigor**: una fuente con URL por dato. Sucesos con víctimas: rótulo «recreación», figuras genéricas sin cara, sin morbo.
 
 ## Nichos prioritarios (según estadísticas · ver herramientas/ESTADISTICAS.md)
-Al elegir cortos nuevos, prioriza en este orden (semana 2, 21-dic): física y espacio de «cómo funciona» (candado, Luna, barco), cuerpo humano, coche, casa y cocina (1 de cada 4 cortos de cocina: es lo que mejor va en TikTok); y 1 de cada 4, un corto bíblico con gancho de misterio («La Biblia dice… pero…»). Gancho en segunda persona tipo «lo estás haciendo mal», «nunca has visto…» o «dato que sorprende de tu cuerpo». Nunca subir dos veces el mismo vídeo a una red. Cada lunes se revisan las estadísticas y se actualiza este orden.
+Orden desde el 28-dic (revisión de las 4 redes): **1) cuerpo humano con humor** (el único que funciona en las 4 redes), **2) juegos** (1 de cada 3; mejor arranque en Instagram y Facebook), **3) animales** (muy fuerte en Facebook, sobre todo gatos), 4) física sencilla y coche. Flojos: tecnología (QR) y casa/cocina fuera de TikTok. Gancho en segunda persona con algo que da un poco de vergüenza o sorprende de tu cuerpo. **Horario a prueba:** vídeo de cuerpo o animales a las 12:00 y juego a las 21:00, porque en YouTube el segundo corto del día casi no se reparte. Nunca subir dos veces el mismo vídeo a una red. Se revisa cada 3 días.
 
 ## Redes de los cortos (18-dic)
 - TODOS los cortos, también los de la Biblia, se publican en las 4 redes: Instagram, YouTube, TikTok y Facebook. Nunca marcar un corto como «solo YouTube y Facebook».

@@ -1,5 +1,41 @@
 # Estadísticas y nichos (se actualiza cada 3 días)
 
+## Revisión del 28 de diciembre de 2026 (4 redes · comparada con la del 25-dic)
+
+| Red | Seguidores | Cambio desde el 25-dic | Dato |
+|---|---|---|---|
+| YouTube | 185 | +1 | Pedo 1.100: el mejor corto desde el parón del 19-dic |
+| TikTok | 85 (dato del 26) | +2 | Pedo 771 y 76 likes; faltan los datos del 27 |
+| Facebook | 63 (27-dic) | +20 (43 → 63) | Juego del pedo 3.000 y 111 likes |
+| Instagram | 4 (27-dic) | +2 | Juego del pedo 2.263, 54 likes, 6 comentarios: el mejor reel de la cuenta |
+
+Vistas de la cuenta, 22–24 dic → 25–27 dic: Instagram 1.909 → 6.724. Facebook 17.895 → 8.618 (el pico anterior eran cebra y gato).
+
+### Cortos desde el 20-dic, media de vistas por vídeo (pocos vídeos por casilla: orientativo)
+| Nicho | YouTube | TikTok | Instagram | Facebook |
+|---|---|---|---|---|
+| Cuerpo humano (pedo, nudillos, caspa, nariz) | 422 | 535 | 748 | 1.945 |
+| Animales (cebra, gato gira, gato mira) | 101 | 377 | 256 | 5.560 |
+| Juego (1 solo) | 13 | — | 2.263 | 3.000 |
+| Física/tecnología (mar, imán, QR) | 108 | 359 | 1.104 | 387 |
+| Casa y cocina (hielo, cebolla) | 3 | 762 | 131 | 224 |
+
+### Estilo nuevo (N01, N02, JUEGO01) frente al antiguo (cortos desde el 20-dic)
+| Red | Nuevo | Antiguo | Likes por 100 vistas (nuevo / antiguo) |
+|---|---|---|---|
+| TikTok | 562 | 468 | 10,7 / 6,8 |
+| Instagram | 1.200 | 599 | 2,1 / 1,4 |
+| Facebook | 1.373 | 2.773 (mediana 649) | 2,9 / 1,1 |
+| YouTube | 371 | 100 | sin likes por vídeo |
+
+- **Claro:** el nuevo gusta más (más likes por vista) en las tres redes con ese dato. **No claro:** solo son 3 vídeos y llevan 1–2 días; en Facebook pesan mucho los virales de cebra y gato.
+- **Juego frente a vídeo:** 71 % pasó de los 3 s en Instagram y lo vieron 23 s de media (los otros dos nuevos, 14–15 s). Un solo juego: hay que repetir. En YouTube, 13.
+- **Gato que mira (N02):** flojo en Instagram (89), Facebook (254) y YouTube (1), con 12,5 likes por 100 vistas en TikTok.
+- **YouTube, segundo corto del día:** desde el 19-dic los segundos hacen 1–13 (juego 13, gato 1, hielo 3, nudillos 2) y los primeros 52–1.100. Es un patrón, no una causa demostrada. Prueba: lo mejor a las 12:00.
+- Público de YouTube: el 95 % de las visitas viene del feed de Shorts. TikTok no da retención.
+- Largos (parados): «Tu coche por dentro» 3.258 en Facebook, el mejor largo hasta ahora; Mona Lisa 123–213.
+- **Decisiones:** cuerpo humano primero, juegos 1 de cada 3, animales después; 6 ideas nuevas de cuerpo (N14–N19) y 2 juegos (JUEGO09–10). Los antiguos de los lunes se quedan igual: ya empiezan por tiburón, mosquitos y oído.
+
 ## Revisión del 25 de diciembre de 2026 (4 redes, 4 al 25-dic)
 
 | Red | Seguidores | Lo mejor desde el 19-dic | Lo peor |
