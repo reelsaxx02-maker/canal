@@ -4082,10 +4082,30 @@
    "titulo": "¿Aciertas las 3? Preguntas sobre TU cuerpo 🧠⏱️",
    "leyenda": "¿Aciertas las 3? Preguntas sobre TU cuerpo 🧠⏱️\n\nTres niveles: 4 segundos, 3 segundos… y 2 en modo locura. Di A, B o C antes de que acabe el tiempo.\n\n¿Cuántas has acertado: 0, 1, 2 o 3? Comenta sin trampas y reta a ese amigo que se cree médico 👇\n\nFuentes: Cleveland Clinic, NCBI.\n\n#fyp #cuerpohumano #trivia #preguntas #reto",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
-   "facebook": null,
+   "youtube": {
+    "id": "489635488",
+    "fecha": "2026-12-29 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": "489635488",
+    "fecha": "2026-12-29 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "489635488",
+    "fecha": "2026-12-29 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "facebook": {
+    "id": "489635488",
+    "fecha": "2026-12-29 21:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null,
    "miniatura": "miniaturas/j02-cuerpo.jpg"
   },
@@ -4097,10 +4117,30 @@
    "titulo": "Si te arrancas un pelo de la nariz, le abres la puerta a las bacterias 👃😱",
    "leyenda": "Si te arrancas un pelo de la nariz, le abres la puerta a las bacterias 👃😱\n\nTienes unos 120 en cada agujero y hacen de porteros. Al arrancarlos queda una herida diminuta, y si se infecta… estás en el «triángulo de la muerte». Que llegue a algo grave es rarísimo, pero mejor recortar que arrancar.\n\nSi duele, se hincha o tienes fiebre, ve al médico. Información general, no consejo médico.\n\nMándaselo a ese amigo que lleva el bigote por dentro 👇\n\nFuentes: Healthline, Marie Claire, Medical Daily (estudio de UC Irvine).\n\n#fyp #cuerpohumano #nariz #salud #sabiasque",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
-   "facebook": null,
+   "youtube": {
+    "id": "489635424",
+    "fecha": "2026-12-29 12:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "id": "489635424",
+    "fecha": "2026-12-29 12:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "id": "489635424",
+    "fecha": "2026-12-29 12:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "facebook": {
+    "id": "489635424",
+    "fecha": "2026-12-29 12:00",
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null,
    "miniatura": "miniaturas/n03-pelos-nariz.jpg"
   }
