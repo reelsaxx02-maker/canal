@@ -427,7 +427,7 @@
    "id": "JUEGO10",
    "titulo": "Caza al mosquito antes de que te pique (3 velocidades)",
    "tipo": "toca",
-   "hecho": false
+   "hecho": true
   },
   {
    "id": "JUEGO03",
