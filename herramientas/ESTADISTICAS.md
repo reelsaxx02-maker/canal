@@ -49,7 +49,7 @@ Vistas de la cuenta, 22–24 dic → 25–27 dic: Instagram 1.909 → 6.724. Fac
 - **YouTube se paró el 19-dic**: 2.071 visitas el 18, 26 el 19 y 7 el 20, también en los vídeos viejos. Es un freno del canal entero, anterior a las portadas v2 (23-dic). Causa sin confirmar; mirar avisos en YouTube Studio.
 - El 96 % de las visitas de YouTube viene del feed de Shorts: ahí manda el primer segundo, no la portada. La portada cuenta en largos, búsqueda y perfil.
 - Público de YouTube: México 30 %, Argentina 10 %, España 9 %, EE. UU. 8 %, Colombia 7 %, Perú 7 %.
-- Decisión: portadas estilo «cine» (herramientas/portadas/LEEME.md) y temas nuevos de animales y cuerpo humano primero.
+- Decisión: portadas estilo «cine» (herramientas/portadas/LEEME.md) y temas nuevos de animales y cuerpo humano primero.  (ANULADO el 29-dic: el usuario no quiere portadas realistas; todas dibujadas.)
 
 ## Análisis del 23 de diciembre de 2026 (Metricool del 9 al 23-dic + página pública de YouTube)
 
