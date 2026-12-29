@@ -1,4 +1,7 @@
 # FORMATO NUEVO (desde el 25-dic-2026, manda sobre todo lo demás)
+
+> **29-DIC:** 1 vídeo + 1 juego al día (antes, 1 juego por cada 2 vídeos). Más juegos de tocar la pantalla como el del pedo.
+
 El usuario mandó 4 vídeos de referencia y pidió: «Vamos a cambiar el formato… para comenzar a hacer videos así». Se copia la MANERA de contar, nunca sus personajes, dibujos, logo, textos ni chistes. Nada sexualizado.
 
 Partir de `plantillas/corto-nuevo/` (escena.html, portada.html y `reparto.js` con el reparto propio: Toni, Luna, la Doctora, Paco, el Gas y Bolt). Añadir a reparto.js los personajes y objetos que pida cada tema y guardarlo de vuelta.

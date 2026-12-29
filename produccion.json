@@ -306,7 +306,7 @@
   "Así sabe tu GPS dónde estás (con relojes en el espacio)",
   "Tu cremallera es un invento de 100 piezas"
  ],
- "ritmo": "2 cortos al día en las 4 redes (12:00 y 21:00), solo estilo nuevo, lunes incluido; antiguos parados como borradores; largos parados. Producción: 2 cortos nuevos cada noche",
+ "ritmo": "2 cortos al día en las 4 redes, solo estilo nuevo: 12:00 un vídeo (Nnn), 21:00 un juego (JUEGOnn, casi todos de tocar la pantalla). Antiguos parados como borradores; largos parados. Producción: 1 vídeo + 1 juego cada noche",
  "cortos_formato_nuevo": [
   {
    "id": "N01",
@@ -430,8 +430,50 @@
    "hecho": true
   },
   {
+   "id": "JUEGO11",
+   "titulo": "¿Encestas la caca? (váter que se mueve; señuelo: la maceta)",
+   "tipo": "toca",
+   "hecho": false
+  },
+  {
+   "id": "JUEGO12",
+   "titulo": "Para el estornudo: pon el pañuelo justo a tiempo (señuelo: la corbata)",
+   "tipo": "toca",
+   "hecho": false
+  },
+  {
+   "id": "JUEGO13",
+   "titulo": "Pilla al gato justo antes de que tire el vaso (señuelo: el perro)",
+   "tipo": "toca",
+   "hecho": false
+  },
+  {
    "id": "JUEGO03",
    "titulo": "¿Verdad o mentira? Edición gatos",
+   "tipo": "verdad o mentira",
+   "hecho": false
+  },
+  {
+   "id": "JUEGO14",
+   "titulo": "Abre la puerta del baño cuando esté libre (señuelo: ocupado)",
+   "tipo": "toca",
+   "hecho": false
+  },
+  {
+   "id": "JUEGO15",
+   "titulo": "Atrapa el eructo antes de que lo oiga la suegra (señuelo: la burbuja)",
+   "tipo": "toca",
+   "hecho": false
+  },
+  {
+   "id": "JUEGO16",
+   "titulo": "Quítale el calcetín al perro (señuelo: su juguete)",
+   "tipo": "toca",
+   "hecho": false
+  },
+  {
+   "id": "JUEGO09",
+   "titulo": "¿Verdad o mentira? Tu cuerpo hace cosas raras",
    "tipo": "verdad o mentira",
    "hecho": false
   },
@@ -442,9 +484,9 @@
    "hecho": false
   },
   {
-   "id": "JUEGO09",
-   "titulo": "¿Verdad o mentira? Tu cuerpo hace cosas raras",
-   "tipo": "verdad o mentira",
+   "id": "JUEGO04",
+   "titulo": "Para el coche justo en la línea",
+   "tipo": "toca",
    "hecho": false
   },
   {
@@ -460,12 +502,6 @@
    "hecho": false
   },
   {
-   "id": "JUEGO04",
-   "titulo": "Para el coche justo en la línea",
-   "tipo": "toca",
-   "hecho": false
-  },
-  {
    "id": "JUEGO06",
    "titulo": "Encuentra al que miente",
    "tipo": "diferente",
@@ -473,5 +509,12 @@
   }
  ],
  "nota_juegos": "Los titulares tipo «casi todos fallan» solo si se puede demostrar; si no, cambiarlo por un reto («¿aciertas las 3?»).",
- "horario_por_tema": "Desde el 28-dic, a prueba: el vídeo de cuerpo humano o animales a las 12:00 (en YouTube, el segundo corto del día casi no se reparte) y el juego a las 21:00 (JUEGO01 funcionó a esa hora en Facebook e Instagram). Revisar el 31-dic."
+ "horario_por_tema": "Desde el 28-dic, a prueba: el vídeo de cuerpo humano o animales a las 12:00 (en YouTube, el segundo corto del día casi no se reparte) y el juego a las 21:00 (JUEGO01 funcionó a esa hora en Facebook e Instagram). Revisar el 31-dic.",
+ "ideas_pendientes": [
+  {
+   "idea": "Play quest de 9 min en YouTube (horizontal, pedido el 29-dic)",
+   "cuando": "cuando el usuario diga que se renovaron los créditos de Claude; no hacerlo antes ni en la tarea nocturna",
+   "plan": "aventura por mundos con preguntas y juegos de tocar que suben de dificultad, vidas y puntuación, premio anunciado al principio que se ve al final; montar primero un episodio y medir retención antes de repetir"
+  }
+ ]
 }
