@@ -433,7 +433,7 @@
    "id": "JUEGO11",
    "titulo": "¿Encestas la caca? (váter que se mueve; señuelo: la maceta)",
    "tipo": "toca",
-   "hecho": false
+   "hecho": true
   },
   {
    "id": "JUEGO12",
