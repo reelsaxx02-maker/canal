@@ -1,5 +1,8 @@
 # Estadísticas y nichos (se actualiza cada 3 días)
 
+> **PARA LA REVISIÓN DEL 31-DIC (el usuario, 29-dic: «el de los juegos en Instagram tienen buena interacción»):** compara JUEGO02 (29-dic, 9 de la noche) y JUEGO10 (30-dic) con JUEGO01 (Instagram 2.263 vistas, 54 likes = 2,4 %, 6 comentarios; los vídeos, 1,0–1,7 % y 1 comentario). Si los dos superan en likes por vista y comentarios a los vídeos, pasa de 1 juego cada 3 cortos a 1 de cada 2: cambia PRODUCCION.md, FORMATO.md y el prompt de la tarea de producción (trig_01WJWv84sBsTW8f3rnDD5hAh) y díselo al usuario.
+
+
 ## Revisión del 28 de diciembre de 2026 (4 redes · comparada con la del 25-dic)
 
 | Red | Seguidores | Cambio desde el 25-dic | Dato |
