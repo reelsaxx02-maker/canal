@@ -1,4 +1,4 @@
-> **CAMBIO DEL 30-DIC (manda; el usuario: «vamos a publicar 4 videos diarios»):** cada día 4 en las 4 redes: 12:00 vídeo, 15:00 juego, 18:00 PLAY QUEST de 8–9 min (ver PLAYQUEST.md) y 21:00 juego. Los demás largos siguen parados.
+> **CAMBIO DEL 30-DIC (manda; el usuario: «bajémoslo a 3, dos cortos y un largo»):** cada día 3 en las 4 redes: 12:00 vídeo, 18:00 PLAY QUIZ de 8–9 min (ver PLAYQUEST.md) y 21:00 juego. Los demás largos siguen parados.
 
 > **CAMBIO DEL 28-DIC (manda sobre todo lo de abajo; el usuario: «saca solo los videos nuevos»):** no se publica NINGÚN corto antiguo, tampoco los lunes. 2 cortos nuevos al día (12 del mediodía y 9 de la noche). Los antiguos se quedan como borradores en Metricool, sin borrar, hasta que el usuario los pida.
 
