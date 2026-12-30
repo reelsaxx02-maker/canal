@@ -1,5 +1,7 @@
 # FORMATO NUEVO (desde el 25-dic-2026, manda sobre todo lo demás)
 
+> **CAMBIO DEL 30-DIC (manda; el usuario: «vamos a publicar 4 videos diarios»):** cada día 4 en las 4 redes: 12:00 vídeo, 15:00 juego, 18:00 PLAY QUEST de 8–9 min (ver PLAYQUEST.md) y 21:00 juego. Los demás largos siguen parados.
+
 > **29-DIC:** 1 vídeo + 1 juego al día (antes, 1 juego por cada 2 vídeos). Más juegos de tocar la pantalla como el del pedo.
 
 El usuario mandó 4 vídeos de referencia y pidió: «Vamos a cambiar el formato… para comenzar a hacer videos así». Se copia la MANERA de contar, nunca sus personajes, dibujos, logo, textos ni chistes. Nada sexualizado.

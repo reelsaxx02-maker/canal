@@ -306,7 +306,7 @@
   "Así sabe tu GPS dónde estás (con relojes en el espacio)",
   "Tu cremallera es un invento de 100 piezas"
  ],
- "ritmo": "2 cortos al día en las 4 redes, solo estilo nuevo: 12:00 un vídeo (Nnn), 21:00 un juego (JUEGOnn, casi todos de tocar la pantalla). Antiguos parados como borradores; largos parados. Producción: 1 vídeo + 1 juego cada noche",
+ "ritmo": "4 al día en las 4 redes (pedido el 30-dic): 12:00 vídeo Nnn, 15:00 juego, 18:00 play quest QUESTnn de 8-9 min, 21:00 juego. Antiguos en borrador; otros largos parados.",
  "cortos_formato_nuevo": [
   {
    "id": "N01",
@@ -510,11 +510,28 @@
  ],
  "nota_juegos": "Los titulares tipo «casi todos fallan» solo si se puede demostrar; si no, cambiarlo por un reto («¿aciertas las 3?»).",
  "horario_por_tema": "Desde el 28-dic, a prueba: el vídeo de cuerpo humano o animales a las 12:00 (en YouTube, el segundo corto del día casi no se reparte) y el juego a las 21:00 (JUEGO01 funcionó a esa hora en Facebook e Instagram). Revisar el 31-dic.",
- "ideas_pendientes": [
+ "ideas_pendientes": [],
+ "preguntas_usadas": [],
+ "playquest": [
   {
-   "idea": "Play quest de 9 min en YouTube (horizontal, pedido el 29-dic)",
-   "cuando": "cuando el usuario diga que se renovaron los créditos de Claude; no hacerlo antes ni en la tarea nocturna",
-   "plan": "aventura por mundos con preguntas y juegos de tocar que suben de dificultad, vidas y puntuación, premio anunciado al principio que se ve al final; montar primero un episodio y medir retención antes de repetir"
+   "id": "QUEST01",
+   "titulo": "Tu cuerpo contra ti: 24 preguntas y una imposible",
+   "hecho": false
+  },
+  {
+   "id": "QUEST02",
+   "titulo": "¿Sabes más que tu gato? Animales",
+   "hecho": false
+  },
+  {
+   "id": "QUEST03",
+   "titulo": "Tu casa te engaña: cocina, baño y nevera",
+   "hecho": false
+  },
+  {
+   "id": "QUEST04",
+   "titulo": "¿Verdad o mentira? Edición cosas que te dijo tu madre",
+   "hecho": false
   }
  ]
 }
