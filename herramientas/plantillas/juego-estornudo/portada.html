@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="motor/explica.css"><script src="motor/explica.js"></script><script src="bolt.js"></script><script src="reparto.js"></script><script src="piezas.js"></script>
+<style>body{margin:0;background:#0D0620}</style><svg id="m" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg><script>
+const t = 1.05;
+let q = R.defs() + oficina('#1C0A3E', '#7A4BE0') + `<circle cx="540" cy="1200" r="640" fill="#C2452A" opacity=".8" filter="url(#r-b50)"/>` + luces(t, 14, ['#FF2F7E', '#29D3C2', '#FFD34D'], 700, 1800, .35);
+q += picor(PACO, 440, 1230, 1.85, 1.31, .55) + gotaV(250, 1650, 40) + gotaV(640, 1700, 54) + gotaV(420, 1770, 34) + cuerda(985, t) + panuelo({ x: 900, y: 985, s: 1.15, t, r: 9, mx: -1, ex: 'susto', hab: 1 }) + `<rect width="1080" height="860" fill="url(#r-top)"/>`;
+const T = (y, s, z, c, b) => `<g transform="rotate(-3 540 ${y})">${b ? `<rect x="${540 - b / 2}" y="${y - z * .86}" width="${b}" height="${z * 1.12}" rx="26" fill="#FF2F7E" stroke="${L}" stroke-width="12"/>` : ''}<text x="540" y="${y}" text-anchor="middle" font-family="Bricolage" font-weight="700" font-size="${z}" letter-spacing="-3" fill="${c}" stroke="${L}" stroke-width="${b ? 0 : 30}" stroke-linejoin="round" paint-order="stroke">${s}</text></g>`;
+q += T(380, '¿LO PARAS?', 168, '#fff') + T(545, '¡QUE ESTORNUDA!', 112, '#FFD34D') + T(700, 'JUEGO · 3 NIVELES', 84, '#fff', 800);
+document.getElementById('m').innerHTML = q; document.fonts.load('700 80px Bricolage').then(() => document.title = 'ok');
+</script>

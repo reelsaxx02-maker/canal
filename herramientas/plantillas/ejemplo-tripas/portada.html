@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="motor/explica.css"><script src="motor/explica.js"></script><script src="bolt.js"></script><script src="reparto.js"></script><script src="piezas.js"></script>
+<style>body{margin:0;background:#0D0620}</style><svg id="m" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg><script>
+const t = 1.05;
+let q = R.defs() + F('#1B0A35') + `<circle cx="540" cy="1250" r="640" fill="#A81E5A" opacity=".85" filter="url(#r-b50)"/>` + luces(t, 14, ['#4CC3FF', RS, AM], 760, 1800, .35);
+q += `<path d="M-20 1660 H1100 V1940 H-20 Z" fill="#7A1F3E" stroke="${L}" stroke-width="18"/>` + tripa({ x: 440, y: 1290, s: 1.35, t, gorra: 1, ex: 'pillo', hab: .6, mx: .2, my: -.1, r: -5 }) + escoba(860, 1590, 20, 1.1) + trazo('M700 1390 Q850 1430 930 1290', 40, '#FF8E86') + polvo(760, 1700, t, -1) + `<rect width="1080" height="900" fill="url(#r-top)"/>`;
+const T = (y, s, z, c, b) => `<g transform="rotate(-3 540 ${y})">${b ? `<rect x="${540 - b / 2}" y="${y - z * .86}" width="${b}" height="${z * 1.12}" rx="26" fill="#FF2F7E" stroke="${L}" stroke-width="12"/>` : ''}<text x="540" y="${y}" text-anchor="middle" font-family="Bricolage" font-weight="700" font-size="${z}" letter-spacing="-3" fill="${c}" stroke="${L}" stroke-width="${b ? 0 : 30}" stroke-linejoin="round" paint-order="stroke">${s}</text></g>`;
+q += T(380, '¿TE RUGEN?', 172, '#fff') + T(545, 'NO SIEMPRE ES HAMBRE', 88, AM) + T(700, 'ESTÁN BARRIENDO', 90, '#fff', 810);
+document.getElementById('m').innerHTML = q; document.fonts.load('700 80px Bricolage').then(() => document.title = 'ok');
+</script>
