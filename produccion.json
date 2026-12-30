@@ -439,7 +439,7 @@
    "id": "JUEGO12",
    "titulo": "Para el estornudo: pon el pañuelo justo a tiempo (señuelo: la corbata)",
    "tipo": "toca",
-   "hecho": false
+   "hecho": true
   },
   {
    "id": "JUEGO13",
