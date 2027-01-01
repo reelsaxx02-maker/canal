@@ -541,12 +541,36 @@
  "nota_juegos": "Los titulares tipo «casi todos fallan» solo si se puede demostrar; si no, cambiarlo por un reto («¿aciertas las 3?»).",
  "horario_por_tema": "Desde el 28-dic, a prueba: el vídeo de cuerpo humano o animales a las 12:00 (en YouTube, el segundo corto del día casi no se reparte) y el juego a las 21:00 (JUEGO01 funcionó a esa hora en Facebook e Instagram). Revisar el 31-dic.",
  "ideas_pendientes": [],
- "preguntas_usadas": [],
+ "preguntas_usadas": [
+  "Un chicle tragado se queda siete años dentro de ti.",
+  "Por la mañana eres más alto que por la noche.",
+  "Solo usas el diez por ciento de tu cerebro.",
+  "Los gemelos idénticos tienen las mismas huellas.",
+  "¿Cuál es tu hueso más largo?",
+  "¿Dónde está tu hueso más pequeño?",
+  "Tienes doscientos seis huesos. ¿Cuántos están en manos y pies?",
+  "Crujirte los dedos te da artritis.",
+  "¿Cuántas veces late tu corazón en un día?",
+  "¿Qué pulmón es más pequeño?",
+  "¿Cuánta energía se come tu cerebro?",
+  "Si te quitan un trozo, ¿qué órgano vuelve a crecer?",
+  "¿Cuántas veces parpadeas por minuto?",
+  "¿Qué uñas crecen más rápido?",
+  "Si te afeitas, el pelo sale más grueso.",
+  "¿Cuál es tu órgano más grande?",
+  "¿Por qué se te arrugan los dedos en el agua?",
+  "¿Qué te pone la piel de gallina?",
+  "El picante es…",
+  "¿Qué parte de ti no siente dolor?",
+  "Puedes estornudar mientras sueñas.",
+  "¿Quién parpadea menos?",
+  "¿Qué hueso no se une a ningún otro?"
+ ],
  "playquest": [
   {
    "id": "QUEST01",
-   "titulo": "Tu cuerpo contra ti: 24 preguntas y una imposible",
-   "hecho": false
+   "titulo": "Tu cuerpo contra ti: 22 preguntas y una imposible",
+   "hecho": true
   },
   {
    "id": "QUEST02",
@@ -572,6 +596,18 @@
     "VERA",
     "KENIA (doctora)",
     "NILO"
+   ]
+  },
+  {
+   "id": "QUEST01",
+   "personajes": [
+    "LOLA",
+    "KALO",
+    "DANTE",
+    "ZOE",
+    "NURIA",
+    "ALMA",
+    "MIREN"
    ]
   }
  ]
