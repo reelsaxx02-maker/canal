@@ -4436,10 +4436,30 @@
    "titulo": "¿Pillas al gato antes de que tire el vaso? 🐱🥛",
    "leyenda": "¿Pillas al gato antes de que tire el vaso? 🐱🥛\n\nToca la pantalla justo cuando la pata roce el vaso. Son 3 niveles y cada uno va más rápido. Ojo con el perro: ese solo quiere mimos.\n\n¿Cuántos vasos has salvado? Ponlo en los comentarios 👇\nY mándaselo a quien vive con un gato así.\n\n#fyp #juego #gatos #reflejos #reto",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
-   "facebook": null,
+   "youtube": {
+    "fecha": "2027-01-02 21:00",
+    "id": 497370715,
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "fecha": "2027-01-02 21:00",
+    "id": 497370715,
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "fecha": "2027-01-02 21:00",
+    "id": 497370715,
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "facebook": {
+    "fecha": "2027-01-02 21:00",
+    "id": 497370715,
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null,
    "miniatura": "miniaturas/juego13-gato-vaso.jpg"
   }
