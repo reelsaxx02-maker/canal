@@ -1,7 +1,26 @@
 # Estadísticas y nichos (se actualiza cada 3 días)
 
-> **PARA LA REVISIÓN DEL 31-DIC (el usuario, 29-dic: «el de los juegos en Instagram tienen buena interacción»):** compara JUEGO02 (29-dic, 9 de la noche) y JUEGO10 (30-dic) con JUEGO01 (Instagram 2.263 vistas, 54 likes = 2,4 %, 6 comentarios; los vídeos, 1,0–1,7 % y 1 comentario). El usuario ya pidió más juegos el 29-dic (1 vídeo + 1 juego al día): mira si aguantan y qué tipo gana, tocar o preguntas, y díselo.
+## Revisión del 1 de enero de 2027 (tocaba el 31-dic; 4 redes)
 
+| Red | Seguidores | Desde el 28-dic | Lo mejor del estilo nuevo (vistas · likes) |
+|---|---|---|---|
+| YouTube | 187 | +2 | Gases retenidos 1.196 · 9; pelos de la nariz 851 · 10 |
+| TikTok | 87 | +1 | Gases retenidos 781 · 76; perros 711 · 59; grifo y pis 640 · 61 |
+| Facebook | 69 | +5 | Juego del tarro 3.307 · 129; preguntas del cuerpo 620 · 8 |
+| Instagram | 5 | +1 | Juego del tarro 2.290 · 56; mosquito 1.773 · 28; preguntas 1.335 · 36 |
+
+**Juegos frente a vídeos del estilo nuevo, media de vistas (27–31 dic; los del 31 aún suben y no cuentan):**
+| Red | Juegos (tarro, preguntas, mosquito) | Vídeos (gases, gato, perro, pelos, grifo) |
+|---|---|---|
+| Instagram | 1.799 | 380 |
+| Facebook | 1.428 | 422 |
+| TikTok | 168 | 592 |
+| YouTube | 14 (2 con dato) | 513 (4 con dato) |
+
+- **Claro:** los juegos ganan en Instagram y Facebook; los vídeos del cuerpo ganan en TikTok y YouTube. Tocar y preguntas funcionan las dos en Instagram.
+- **Claro como patrón, causa no demostrada:** en YouTube el segundo corto del día hace 0–28 vistas y el primero 229–1.196.
+- **Ojo:** los vídeos del 29–31 dic tienen menos vistas en Facebook e Instagram que los del 25–27. Pueden ser las fiestas, el tema o el tiempo que llevan: no está claro.
+- **Decisiones:** seguimos con cuerpo humano a las 12:00 y juego a las 21:00; personajes nuevos con estilo y sin humor de váter (usuario, 1-ene); se prueban secretos y seguridad (N20–N24). Comparar en la próxima revisión los personajes nuevos (desde N08) con los de antes.
 
 ## Revisión del 28 de diciembre de 2026 (4 redes · comparada con la del 25-dic)
 

@@ -26,6 +26,14 @@ Partir de `plantillas/corto-nuevo/` (escena.html, portada.html y `reparto.js` co
 **Cuidado:** si una palabra ancla se repite, `X.en` coge la primera; `comprobar` lo avisa (usar el 2.º argumento). Textos de `pildora` de más de 16 letras: tamaño 60 como máximo.
 
 **Tema:** algo que le puede pasar al espectador hoy: su cuerpo, su casa, su coche, su mascota, un peligro cotidiano o un truco útil. Un poco tabú o incómodo mejor.
+**Estructura de los guiones que le gustan al usuario (sus 4 vídeos de referencia, transcritos; 1-ene). Copiar la ESTRUCTURA, nunca las frases ni los dibujos:**
+1. Aviso directo que te afecta, en la 1.ª frase («X te puede decir que no aunque sí»; «antes de apagar la luz, revisa esto»). Verdadero.
+2. «Mira lo que pasa dentro»: el mecanismo en 2–4 frases cortas.
+3. Un dato fuerte con número, lugar o estudio (con URL), y su comparación fácil («es como…»).
+4. Qué hacer: 2–4 pasos concretos, en orden, que se puedan guardar. Con su «ojo» (límite o excepción).
+5. Remate con humor + «Mándaselo a ese amigo que…» con una situación reconocible.
+Temas que eligió: cuerpo y sueño, salud útil, peligros reales, trucos de seguridad. 150–180 palabras en 50–64 s, de tú a tú.
+
 **Guion (45–60 s, 145–180 palabras, 2,9–3,1 palabras/s):**
 1. Primera frase = la consecuencia rara: «Si haces X, te pasa Y» / «Antes de X, mira esto».
 2. «Suena a broma, pero…» + quién lo dice.
