@@ -16,3 +16,5 @@ const ELENCO = {
 };
 Object.keys(ELENCO).forEach((k, i) => { ELENCO[k].id = 20 + i; ELENCO[k].k = i * .7; });
 if (typeof window !== 'undefined') window.ELENCO = ELENCO;
+ELENCO.BIANCA = { look: 'vestido', piel: '#F0BE9A', pelo: 'ondas', cpelo: '#F4E3BE', cpelo2: '#fff', cceja: '#A87A4A', ropa: '#E8204F', tela: 'brillo', escote: 'hombro', zapato: '#FFC93C', cinturon: '#FFC93C', aros: 1, cadena: 1, colgante: 'estrella', labios: '#C2183A', sombra: '#FFB3C7', pestanas: 1, iris: '#3A8AC0', unas: '#E8204F', id: 60, k: .4 };
+ELENCO.LEO = { look: 'calle', piel: '#B97A4E', pelo: 'rizos', cpelo: '#2A1626', cceja: '#1F1018', ropa: '#F4F3FA', chaqueta: '#2E6FD0', manga2: 1, pantalon: '#1E1A30', zapato: '#F4F3FA', cadena: 1, cadena2: 1, colgante: 'disco', brillante: 1, barba: 1, id: 61, k: 1.1 };

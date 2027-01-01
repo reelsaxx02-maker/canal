@@ -575,7 +575,8 @@
   {
    "id": "QUEST02",
    "titulo": "¿Sabes más que tu gato? Animales",
-   "hecho": false
+   "hecho": false,
+   "nota": "Para el 2-ene a las 18:00. Es lo PRIMERO de la noche del 2-ene (corto N20 y JUEGO13 de ese día ya están hechos). Usar voz_fija/quiz y no pasar de 1.300 créditos nuevos. Personajes distintos de QUEST01."
   },
   {
    "id": "QUEST03",

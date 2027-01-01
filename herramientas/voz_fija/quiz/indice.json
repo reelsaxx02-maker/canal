@@ -1,0 +1,374 @@
+{
+ "vidas": {
+  "texto": "Tienes tres vidas. Un punto por acierto. Y si las pierdes todas… sigues jugando, pero sin presumir.",
+  "dur": 6.286,
+  "palabras": [
+   {
+    "w": "Tienes",
+    "s": 0.11,
+    "e": 0.377
+   },
+   {
+    "w": "tres",
+    "s": 0.457,
+    "e": 0.617
+   },
+   {
+    "w": "vidas.",
+    "s": 0.697,
+    "e": 1.337
+   },
+   {
+    "w": "Un",
+    "s": 1.417,
+    "e": 1.497
+   },
+   {
+    "w": "punto",
+    "s": 1.577,
+    "e": 1.817
+   },
+   {
+    "w": "por",
+    "s": 1.897,
+    "e": 1.977
+   },
+   {
+    "w": "acierto.",
+    "s": 2.057,
+    "e": 2.777
+   },
+   {
+    "w": "Y",
+    "s": 2.817,
+    "e": 2.857
+   },
+   {
+    "w": "si",
+    "s": 2.937,
+    "e": 2.977
+   },
+   {
+    "w": "las",
+    "s": 3.017,
+    "e": 3.177
+   },
+   {
+    "w": "pierdes",
+    "s": 3.257,
+    "e": 3.577
+   },
+   {
+    "w": "todas…",
+    "s": 3.657,
+    "e": 4.297
+   },
+   {
+    "w": "sigues",
+    "s": 4.377,
+    "e": 4.617
+   },
+   {
+    "w": "jugando,",
+    "s": 4.697,
+    "e": 5.257
+   },
+   {
+    "w": "pero",
+    "s": 5.377,
+    "e": 5.577
+   },
+   {
+    "w": "sin",
+    "s": 5.657,
+    "e": 5.817
+   },
+   {
+    "w": "presumir.",
+    "s": 5.897,
+    "e": 6.697
+   }
+  ]
+ },
+ "listo": {
+  "texto": "¿Listo? ¡Empezamos!",
+  "dur": 1.634,
+  "palabras": [
+   {
+    "w": "¿Listo?",
+    "s": 0.064,
+    "e": 0.757
+   },
+   {
+    "w": "¡Empezamos!",
+    "s": 0.837,
+    "e": 1.757
+   }
+  ]
+ },
+ "prueba": {
+  "texto": "¡Ojo! Encuentra el diferente.",
+  "dur": 2.053,
+  "palabras": [
+   {
+    "w": "¡Ojo!",
+    "s": -0.016,
+    "e": 0.704
+   },
+   {
+    "w": "Encuentra",
+    "s": 0.864,
+    "e": 1.264
+   },
+   {
+    "w": "el",
+    "s": 1.304,
+    "e": 1.344
+   },
+   {
+    "w": "diferente.",
+    "s": 1.424,
+    "e": 2.304
+   }
+  ]
+ },
+ "mundo1_verdad_o_mentira": {
+  "texto": "Mundo uno: ¿verdad o mentira? Ocho segundos.",
+  "dur": 3.675,
+  "palabras": [
+   {
+    "w": "Mundo",
+    "s": 0.067,
+    "e": 0.387
+   },
+   {
+    "w": "uno:",
+    "s": 0.467,
+    "e": 1.027
+   },
+   {
+    "w": "¿verdad",
+    "s": 1.067,
+    "e": 1.587
+   },
+   {
+    "w": "o",
+    "s": 1.747,
+    "e": 1.787
+   },
+   {
+    "w": "mentira?",
+    "s": 1.827,
+    "e": 2.707
+   },
+   {
+    "w": "Ocho",
+    "s": 2.787,
+    "e": 2.947
+   },
+   {
+    "w": "segundos.",
+    "s": 3.027,
+    "e": 3.987
+   }
+  ]
+ },
+ "mundo5_locura": {
+  "texto": "Mundo cinco: ¡modo locura! Cuatro segundos.",
+  "dur": 3.44,
+  "palabras": [
+   {
+    "w": "Mundo",
+    "s": 0.064,
+    "e": 0.384
+   },
+   {
+    "w": "cinco:",
+    "s": 0.464,
+    "e": 1.024
+   },
+   {
+    "w": "¡modo",
+    "s": 1.184,
+    "e": 1.504
+   },
+   {
+    "w": "locura!",
+    "s": 1.624,
+    "e": 2.064
+   },
+   {
+    "w": "Cuatro",
+    "s": 2.464,
+    "e": 2.704
+   },
+   {
+    "w": "segundos.",
+    "s": 2.784,
+    "e": 3.504
+   }
+  ]
+ },
+ "mundo2": {
+  "texto": "Mundo dos:",
+  "dur": 1.044,
+  "palabras": [
+   {
+    "w": "Mundo",
+    "s": 0.134,
+    "e": 0.39
+   },
+   {
+    "w": "dos:",
+    "s": 0.55,
+    "e": 1.03
+   }
+  ]
+ },
+ "mundo3": {
+  "texto": "Mundo tres:",
+  "dur": 1.147,
+  "palabras": [
+   {
+    "w": "Mundo",
+    "s": 0.131,
+    "e": 0.387
+   },
+   {
+    "w": "tres:",
+    "s": 0.467,
+    "e": 1.107
+   }
+  ]
+ },
+ "mundo4": {
+  "texto": "Mundo cuatro:",
+  "dur": 1.22,
+  "palabras": [
+   {
+    "w": "Mundo",
+    "s": 0.08,
+    "e": 0.4
+   },
+   {
+    "w": "cuatro:",
+    "s": 0.48,
+    "e": 1.12
+   }
+  ]
+ },
+ "mentira": {
+  "texto": "¡Mentira!",
+  "dur": 0.874,
+  "palabras": [
+   {
+    "w": "¡Mentira!",
+    "s": -0.006,
+    "e": 0.794
+   }
+  ]
+ },
+ "verdad": {
+  "texto": "¡Verdad!",
+  "dur": 0.845,
+  "palabras": [
+   {
+    "w": "¡Verdad!",
+    "s": 0.005,
+    "e": 0.805
+   }
+  ]
+ },
+ "jefe": {
+  "texto": "Llegó la pregunta imposible. Vale doble y tienes diez segundos.",
+  "dur": 4.297,
+  "palabras": [
+   {
+    "w": "Llegó",
+    "s": 0.054,
+    "e": 0.374
+   },
+   {
+    "w": "la",
+    "s": 0.454,
+    "e": 0.534
+   },
+   {
+    "w": "pregunta",
+    "s": 0.614,
+    "e": 1.014
+   },
+   {
+    "w": "imposible.",
+    "s": 1.094,
+    "e": 1.854
+   },
+   {
+    "w": "Vale",
+    "s": 2.054,
+    "e": 2.294
+   },
+   {
+    "w": "doble",
+    "s": 2.334,
+    "e": 2.614
+   },
+   {
+    "w": "y",
+    "s": 2.654,
+    "e": 2.694
+   },
+   {
+    "w": "tienes",
+    "s": 2.734,
+    "e": 3.094
+   },
+   {
+    "w": "diez",
+    "s": 3.214,
+    "e": 3.374
+   },
+   {
+    "w": "segundos.",
+    "s": 3.414,
+    "e": 4.174
+   }
+  ]
+ },
+ "rango": {
+  "texto": "¿Cuántos puntos llevas? Mira tu rango.",
+  "dur": 2.127,
+  "palabras": [
+   {
+    "w": "¿Cuántos",
+    "s": -0.05,
+    "e": 0.27
+   },
+   {
+    "w": "puntos",
+    "s": 0.35,
+    "e": 0.59
+   },
+   {
+    "w": "llevas?",
+    "s": 0.63,
+    "e": 1.31
+   },
+   {
+    "w": "Mira",
+    "s": 1.35,
+    "e": 1.55
+   },
+   {
+    "w": "tu",
+    "s": 1.59,
+    "e": 1.63
+   },
+   {
+    "w": "rango.",
+    "s": 1.71,
+    "e": 2.35
+   }
+  ]
+ }
+}
