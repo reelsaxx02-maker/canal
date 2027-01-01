@@ -34,6 +34,14 @@ Partir de `plantillas/corto-nuevo/` (escena.html, portada.html y `reparto.js` co
 5. Remate con humor + «Mándaselo a ese amigo que…» con una situación reconocible.
 Temas que eligió: cuerpo y sueño, salud útil, peligros reales, trucos de seguridad. 150–180 palabras en 50–64 s, de tú a tú.
 
+**Imagen de esas referencias (analizadas plano a plano el 1-ene; el usuario insiste en ellas). Aplicar desde el siguiente vídeo:**
+- Cada escena pasa en un LUGAR dibujado (habitación de hotel, calle, tienda, ciudad desde arriba, laboratorio), con suelo, pared, muebles y profundidad. El fondo liso con rayos, como mucho en 1 de cada 6 planos.
+- Luz de ambiente: una fuente visible (linterna, neón, tele, luna), sombras y zonas oscuras.
+- Un solo objeto protagonista, grande, por idea + un cartel corto con el dato («casi 2 km»).
+- El personaje abre y cierra; en medio, el mecanismo por dentro (corte, zoom, recorrido de cámara).
+- El dato se mueve: velocímetro, barras, calendario, mapa, contador.
+- Plano nuevo cada 2–3 s. Nunca copiar sus personajes, logo ni frases; nada de toalla ni escote exagerado.
+
 **Guion (45–60 s, 145–180 palabras, 2,9–3,1 palabras/s):**
 1. Primera frase = la consecuencia rara: «Si haces X, te pasa Y» / «Antes de X, mira esto».
 2. «Suena a broma, pero…» + quién lo dice.

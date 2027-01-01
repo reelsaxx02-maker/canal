@@ -4327,10 +4327,30 @@
    "titulo": "¿Pies o queso? Es el mismo olor, y no es culpa del sudor 🦶🧀",
    "leyenda": "¿Pies o queso? Es el mismo olor, y no es culpa del sudor 🦶🧀\n\nEl sudor casi no huele. Las bacterias de tu piel se lo comen y sueltan ácido isovalérico, el mismo que llevan los quesos más apestosos. El Limburger huele tanto a pies que atrae al mosquito de la malaria.\n\nTruco: jabón, secar bien entre los dedos, calcetines limpios cada día y no repetir zapatos dos días seguidos.\n\nSi no mejora, o pican y se pelan, consulta a tu médico. Información general, no consejo médico.\n\nMándaselo a ese amigo que se descalza en tu sofá 👇\n\nFuentes: PubMed, NHS, Malaria Journal, American Society for Microbiology.\n\n#fyp #cuerpohumano #pies #queso #bacterias",
    "estado": "pendiente",
-   "youtube": null,
-   "instagram": null,
-   "tiktok": null,
-   "facebook": null,
+   "youtube": {
+    "fecha": "2027-01-01 12:00",
+    "id": 497315674,
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "instagram": {
+    "fecha": "2027-01-01 12:00",
+    "id": 497315674,
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "tiktok": {
+    "fecha": "2027-01-01 12:00",
+    "id": 497315674,
+    "via": "metricool",
+    "estado": "programado"
+   },
+   "facebook": {
+    "fecha": "2027-01-01 12:00",
+    "id": 497315674,
+    "via": "metricool",
+    "estado": "programado"
+   },
    "fecha": null,
    "miniatura": "miniaturas/n08-pies-queso.jpg"
   }
