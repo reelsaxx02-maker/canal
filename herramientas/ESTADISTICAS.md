@@ -1,5 +1,13 @@
 # Estadísticas y nichos (se actualiza cada 3 días)
 
+> **Si la última revisión tiene menos de 2 días** (el calendario «cada 3 días» salta del 31 al 1 al cambiar de mes), no repetirla entera: solo mirar lo que cambió.
+
+## Repaso corto del 1 de enero de 2027, 10:30 (horas después de la revisión completa)
+- Seguidores y vistas de los vídeos del 25 al 30: iguales que en la revisión de abajo. Metricool aún no da datos del 31 en todas las redes.
+- Vídeos del 31, primer dato: encestar (juego) Instagram 170, Facebook 273 (11 likes); tripas Instagram 186, Facebook 283 (2 likes). Todavía pueden subir.
+- El tarro hizo 2.290 y 3.307. Con el mismo tipo de juego, encestar va muy por debajo, pero lleva 1 día frente a 4: no comparar aún.
+- Decisiones: 6 ideas nuevas de cuerpo humano (N25–N30); JUEGO15 (eructo) al final de la lista por la norma de no usar humor de váter.
+
 ## Revisión del 1 de enero de 2027 (tocaba el 31-dic; 4 redes)
 
 | Red | Seguidores | Desde el 28-dic | Lo mejor del estilo nuevo (vistas · likes) |

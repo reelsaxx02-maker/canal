@@ -351,25 +351,8 @@
    "nicho": "secretos y seguridad"
   },
   {
-   "id": "N13",
-   "titulo": "Por qué tu gato te trae animales muertos",
-   "hecho": false
-  },
-  {
    "id": "N21",
    "titulo": "Cómo te roban la clave en un cajero sin que lo notes",
-   "hecho": false,
-   "nicho": "secretos y seguridad"
-  },
-  {
-   "id": "N16",
-   "titulo": "Qué pasa si te tragas los mocos (y por qué lo haces todo el día)",
-   "hecho": false,
-   "nicho": "cuerpo humano"
-  },
-  {
-   "id": "N22",
-   "titulo": "Qué hace tu móvil cuando lo cargas toda la noche",
    "hecho": false,
    "nicho": "secretos y seguridad"
   },
@@ -380,10 +363,63 @@
    "nicho": "cuerpo humano"
   },
   {
+   "id": "N25",
+   "titulo": "Por qué tu propio olor no lo notas (y los demás sí)",
+   "hecho": false,
+   "nicho": "cuerpo humano"
+  },
+  {
+   "id": "N22",
+   "titulo": "Qué hace tu móvil cuando lo cargas toda la noche",
+   "hecho": false,
+   "nicho": "secretos y seguridad"
+  },
+  {
+   "id": "N28",
+   "titulo": "Por qué tu voz grabada te suena horrible",
+   "hecho": false,
+   "nicho": "cuerpo humano"
+  },
+  {
+   "id": "N13",
+   "titulo": "Por qué tu gato te trae animales muertos",
+   "hecho": false
+  },
+  {
    "id": "N23",
    "titulo": "Por qué no debes abrir el enlace del paquete que no pediste",
    "hecho": false,
    "nicho": "secretos y seguridad"
+  },
+  {
+   "id": "N26",
+   "titulo": "Por qué te pones rojo cuando pasas vergüenza",
+   "hecho": false,
+   "nicho": "cuerpo humano"
+  },
+  {
+   "id": "N16",
+   "titulo": "Qué pasa si te tragas los mocos (y por qué lo haces todo el día)",
+   "hecho": false,
+   "nicho": "cuerpo humano"
+  },
+  {
+   "id": "N24",
+   "titulo": "Cómo sabe un espejo si te están mirando por detrás",
+   "hecho": false,
+   "nicho": "secretos y seguridad"
+  },
+  {
+   "id": "N30",
+   "titulo": "Por qué te tiembla un ojo solo",
+   "hecho": false,
+   "nicho": "cuerpo humano"
+  },
+  {
+   "id": "N27",
+   "titulo": "Por qué te salen moratones sin acordarte del golpe",
+   "hecho": false,
+   "nicho": "cuerpo humano"
   },
   {
    "id": "N12",
@@ -391,10 +427,10 @@
    "hecho": false
   },
   {
-   "id": "N24",
-   "titulo": "Cómo sabe un espejo si te están mirando por detrás",
+   "id": "N29",
+   "titulo": "Por qué te duele la cabeza al comer helado",
    "hecho": false,
-   "nicho": "secretos y seguridad"
+   "nicho": "cuerpo humano"
   },
   {
    "id": "N10",
@@ -490,12 +526,6 @@
    "hecho": false
   },
   {
-   "id": "JUEGO15",
-   "titulo": "Atrapa el eructo antes de que lo oiga la suegra (señuelo: la burbuja)",
-   "tipo": "toca",
-   "hecho": false
-  },
-  {
    "id": "JUEGO16",
    "titulo": "Quítale el calcetín al perro (señuelo: su juguete)",
    "tipo": "toca",
@@ -535,6 +565,12 @@
    "id": "JUEGO06",
    "titulo": "Encuentra al que miente",
    "tipo": "diferente",
+   "hecho": false
+  },
+  {
+   "id": "JUEGO15",
+   "titulo": "Atrapa el eructo antes de que lo oiga la suegra (señuelo: la burbuja)",
+   "tipo": "toca",
    "hecho": false
   }
  ],
