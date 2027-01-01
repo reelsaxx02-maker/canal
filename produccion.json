@@ -475,7 +475,7 @@
    "id": "JUEGO13",
    "titulo": "Pilla al gato justo antes de que tire el vaso (señuelo: el perro)",
    "tipo": "toca",
-   "hecho": false
+   "hecho": true
   },
   {
    "id": "JUEGO03",
@@ -616,6 +616,15 @@
    "personajes": [
     "BIANCA",
     "LEO"
+   ]
+  },
+  {
+   "id": "JUEGO13",
+   "personajes": [
+    "gato",
+    "perro",
+    "MIREN",
+    "DANTE"
    ]
   }
  ]
