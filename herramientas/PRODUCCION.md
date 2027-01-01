@@ -1,8 +1,17 @@
+> **NORMAS DEL USUARIO DEL 1-ENE-2027 (mandan sobre todo lo demás):**
+> - «no me des siempre los mismos personajes… que parezcan influencers, algunos con cadenas y prendas, otros artistas, que no sean básicos»; «vestidos cortos y joyas». Usar `plantillas/corto-nuevo/elenco.js` con `R.modelo({...ELENCO.LOLA, x, y, s, t, boca, pi, pd})` (cuerpo entero; poses normal, cadera, saluda, movil, senala, tapa). Toni, Luna, la Doctora y Paco ya NO se usan.
+> - En cada vídeo, 3–4 personajes distintos de los del vídeo anterior: mirar y apuntar en `produccion.json → elenco_usado`. Crear 1 personaje nuevo cada 2–3 vídeos (otro peinado, otra ropa, otras joyas).
+> - «caca» y «pedo» le parecen raras: no usarlas en títulos, portadas, guiones, textos ni nombres. Evitar en general el humor de váter; humor de situaciones, sí.
+> - Temas que le gustan (vídeos de referencia): secretos útiles y de seguridad contados con un personaje (cámara escondida en un hotel, cómo funciona una prueba de embarazo, dónde cae una bala perdida).
+> - Nada sexualizado: ni toallas, ni escotes exagerados, ni copiar a la chica de los vídeos de referencia. Vestidos cortos con gusto, sí.
+> - Ejemplo completo: `plantillas/ejemplo-pies/`. Para hacer de médico: `{...ELENCO.X, chaqueta:'#F4F3FA', manga2:1, gafas:'#FFC93C'}`. Si el peinado es alto (afro, cresta), s ≤ 1.2 para no tapar los subtítulos.
+>
+
 > **CAMBIO DEL 30-DIC (manda; el usuario: «bajémoslo a 3, dos cortos y un largo»):** cada día 3 en las 4 redes: 12:00 vídeo, 18:00 PLAY QUIZ de 8–9 min (ver PLAYQUEST.md) y 21:00 juego. Los demás largos siguen parados.
 
 > **CAMBIO DEL 28-DIC (manda sobre todo lo de abajo; el usuario: «saca solo los videos nuevos»):** no se publica NINGÚN corto antiguo, tampoco los lunes. 2 cortos nuevos al día (12 del mediodía y 9 de la noche). Los antiguos se quedan como borradores en Metricool, sin borrar, hasta que el usuario los pida.
 
-> **CAMBIO DEL 29-DIC (manda; el usuario: «haz más juegos como el del pedo»):** cada día 1 vídeo (12:00) y 1 juego (21:00). Juegos casi siempre de tipo «toca»; 1 de cada 4 como mucho de preguntas. Sustituye a «1 juego por cada 2 vídeos» en todo este archivo y en FORMATO.md.
+> **CAMBIO DEL 29-DIC (manda; el usuario: «haz más juegos como el del mosquito»):** cada día 1 vídeo (12:00) y 1 juego (21:00). Juegos casi siempre de tipo «toca»; 1 de cada 4 como mucho de preguntas. Sustituye a «1 juego por cada 2 vídeos» en todo este archivo y en FORMATO.md.
 
 
 > **CAMBIO DEL 27-DIC (manda sobre todo lo de abajo; el usuario: «los antiguos sácalos una vez a la semana, solo quiero que saques los del nuevo estilo»):** se publican solo cortos del estilo nuevo (Nnn y JUEGOnn), 2 al día (12 del mediodía y 9 de la noche), y UN antiguo por semana, el lunes a las 12 del mediodía. Se producen 2 cortos nuevos cada noche. Si falta un nuevo, el hueco se queda vacío: no se rellena con antiguos.

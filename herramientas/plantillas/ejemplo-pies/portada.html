@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="motor/explica.css"><script src="motor/explica.js"></script><script src="bolt.js"></script><script src="reparto.js"></script><script src="elenco.js"></script><script src="piezas.js"></script>
+<style>body{margin:0;background:#0D0620}</style><svg id="m" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg><script>
+const t = 1.05;
+let q = R.defs() + F('#140A33') + `<circle cx="540" cy="1250" r="660" fill="#4E9A1E" opacity=".7" filter="url(#r-b50)"/>` + luces(t, 14, ['#9BE33F', RS, AM], 760, 1800, .35);
+q += modelo({ ...VERA, x: 330, y: 1150, s: 1.15, t, boca: 'mueca', ceja: -1, mx: .9, my: .4, rot: -5, pi: 'normal', pd: 'tapa' }) + vapor(800, 1080, t, 3, '#9BE33F', 200, 130) + pie({ x: 800, y: 1480, s: 1.05, t, ex: 'pillo', mx: -.8, hab: .6, r: 8 }) + `<rect width="1080" height="860" fill="url(#r-top)"/>`;
+const T = (y, s, z, c, b) => `<g transform="rotate(-3 540 ${y})">${b ? `<rect x="${540 - b / 2}" y="${y - z * .86}" width="${b}" height="${z * 1.12}" rx="26" fill="#FF2F7E" stroke="${L}" stroke-width="12"/>` : ''}<text x="540" y="${y}" text-anchor="middle" font-family="Bricolage" font-weight="700" font-size="${z}" letter-spacing="-3" fill="${c}" stroke="${L}" stroke-width="${b ? 0 : 30}" stroke-linejoin="round" paint-order="stroke">${s}</text></g>`;
+q += T(360, '¿PIES O QUESO?', 134, '#fff') + T(525, 'ES EL MISMO OLOR', 104, AM) + T(690, 'Y NO ES EL SUDOR', 88, '#fff', 830);
+document.getElementById('m').innerHTML = q; document.fonts.load('700 80px Bricolage').then(() => document.title = 'ok');
+</script>

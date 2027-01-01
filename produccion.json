@@ -345,9 +345,21 @@
    "hecho": false
   },
   {
+   "id": "N20",
+   "titulo": "Cómo saber si hay una cámara escondida en tu habitación de hotel",
+   "hecho": false,
+   "nicho": "secretos y seguridad"
+  },
+  {
    "id": "N13",
    "titulo": "Por qué tu gato te trae animales muertos",
    "hecho": false
+  },
+  {
+   "id": "N21",
+   "titulo": "Cómo te roban la clave en un cajero sin que lo notes",
+   "hecho": false,
+   "nicho": "secretos y seguridad"
   },
   {
    "id": "N16",
@@ -356,15 +368,33 @@
    "nicho": "cuerpo humano"
   },
   {
+   "id": "N22",
+   "titulo": "Qué hace tu móvil cuando lo cargas toda la noche",
+   "hecho": false,
+   "nicho": "secretos y seguridad"
+  },
+  {
    "id": "N15",
    "titulo": "Por qué das un salto justo cuando te estás durmiendo",
    "hecho": false,
    "nicho": "cuerpo humano"
   },
   {
+   "id": "N23",
+   "titulo": "Por qué no debes abrir el enlace del paquete que no pediste",
+   "hecho": false,
+   "nicho": "secretos y seguridad"
+  },
+  {
    "id": "N12",
    "titulo": "Qué pasa si te tragas un chicle",
    "hecho": false
+  },
+  {
+   "id": "N24",
+   "titulo": "Cómo sabe un espejo si te están mirando por detrás",
+   "hecho": false,
+   "nicho": "secretos y seguridad"
   },
   {
    "id": "N10",
@@ -532,6 +562,17 @@
    "id": "QUEST04",
    "titulo": "¿Verdad o mentira? Edición cosas que te dijo tu madre",
    "hecho": false
+  }
+ ],
+ "elenco_usado": [
+  {
+   "id": "N08",
+   "personajes": [
+    "RICO",
+    "VERA",
+    "KENIA (doctora)",
+    "NILO"
+   ]
   }
  ]
 }
