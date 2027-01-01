@@ -1,3 +1,6 @@
+> **TEMAS (manda sobre «Nichos prioritarios»; el usuario, 1-ene: «No me des solo curiosidades del cuerpo humano, dame otros temas más interesantes, como los videos que yo te mandé»):** cuerpo humano, como mucho 1 de cada 4 vídeos y nunca dos seguidos. El resto: peligros reales y cómo salir, seguridad y timos, secretos de sitios que usas, cómo funciona por dentro algo que impone, cómo investigan. Contados en lugares dibujados, con un personaje y un «qué hacer». Seguir el orden de `produccion.json → cortos_formato_nuevo`. La revisión de redes puede reordenar dentro de esta regla, pero no volver a llenar la lista de cuerpo humano. En seguridad y timos se explica cómo protegerse, nunca cómo hacerlo. Play quiz y juegos, también de temas variados.
+>
+
 # Estadísticas y nichos (se actualiza cada 3 días)
 
 > **Si la última revisión tiene menos de 2 días** (el calendario «cada 3 días» salta del 31 al 1 al cambiar de mes), no repetirla entera: solo mirar lo que cambió.

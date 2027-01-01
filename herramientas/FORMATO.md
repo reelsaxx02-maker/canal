@@ -1,3 +1,6 @@
+> **TEMAS (manda sobre «Nichos prioritarios»; el usuario, 1-ene: «No me des solo curiosidades del cuerpo humano, dame otros temas más interesantes, como los videos que yo te mandé»):** cuerpo humano, como mucho 1 de cada 4 vídeos y nunca dos seguidos. El resto: peligros reales y cómo salir, seguridad y timos, secretos de sitios que usas, cómo funciona por dentro algo que impone, cómo investigan. Contados en lugares dibujados, con un personaje y un «qué hacer». Seguir el orden de `produccion.json → cortos_formato_nuevo`. La revisión de redes puede reordenar dentro de esta regla, pero no volver a llenar la lista de cuerpo humano. En seguridad y timos se explica cómo protegerse, nunca cómo hacerlo. Play quiz y juegos, también de temas variados.
+>
+
 # FORMATO NUEVO (desde el 25-dic-2026, manda sobre todo lo demás)
 > **NORMAS DEL USUARIO DEL 1-ENE-2027 (mandan sobre todo lo demás):**
 > - «no me des siempre los mismos personajes… que parezcan influencers, algunos con cadenas y prendas, otros artistas, que no sean básicos»; «vestidos cortos y joyas». Usar `plantillas/corto-nuevo/elenco.js` con `R.modelo({...ELENCO.LOLA, x, y, s, t, boca, pi, pd})` (cuerpo entero; poses normal, cadera, saluda, movil, senala, tapa). Toni, Luna, la Doctora y Paco ya NO se usan.

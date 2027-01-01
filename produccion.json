@@ -351,10 +351,29 @@
    "nicho": "secretos y seguridad"
   },
   {
+   "id": "N11",
+   "titulo": "Un cuervo recuerda tu cara durante años (voz e imágenes ya hechas en 2026-12-25 · cuervo recuerda tu cara)",
+   "hecho": false
+  },
+  {
    "id": "N21",
    "titulo": "Cómo te roban la clave en un cajero sin que lo notes",
    "hecho": false,
    "nicho": "secretos y seguridad"
+  },
+  {
+   "id": "N31",
+   "titulo": "Tu coche cae al agua: tienes muy poco tiempo para salir",
+   "hecho": false,
+   "nicho": "peligros reales",
+   "nota": "Idea sin comprobar: buscar fuentes y ajustar el gancho a lo que sea verdad"
+  },
+  {
+   "id": "N33",
+   "titulo": "Qué guarda la caja negra de un avión (y por qué no es negra)",
+   "hecho": false,
+   "nicho": "cómo funciona",
+   "nota": "Idea sin comprobar: buscar fuentes y ajustar el gancho a lo que sea verdad"
   },
   {
    "id": "N15",
@@ -363,16 +382,25 @@
    "nicho": "cuerpo humano"
   },
   {
-   "id": "N25",
-   "titulo": "Por qué tu propio olor no lo notas (y los demás sí)",
+   "id": "N36",
+   "titulo": "Cómo saber si te han escondido un rastreador",
    "hecho": false,
-   "nicho": "cuerpo humano"
+   "nicho": "seguridad",
+   "nota": "Idea sin comprobar: buscar fuentes y ajustar el gancho a lo que sea verdad"
   },
   {
-   "id": "N22",
-   "titulo": "Qué hace tu móvil cuando lo cargas toda la noche",
+   "id": "N40",
+   "titulo": "Qué pasaría si alguien intenta abrir la puerta de un avión en vuelo",
    "hecho": false,
-   "nicho": "secretos y seguridad"
+   "nicho": "cómo funciona",
+   "nota": "Idea sin comprobar: buscar fuentes y ajustar el gancho a lo que sea verdad"
+  },
+  {
+   "id": "N39",
+   "titulo": "Los trucos del supermercado para que gastes más",
+   "hecho": false,
+   "nicho": "secretos",
+   "nota": "Idea sin comprobar: buscar fuentes y ajustar el gancho a lo que sea verdad"
   },
   {
    "id": "N28",
@@ -381,15 +409,52 @@
    "nicho": "cuerpo humano"
   },
   {
-   "id": "N13",
-   "titulo": "Por qué tu gato te trae animales muertos",
-   "hecho": false
+   "id": "N43",
+   "titulo": "Te llama tu madre, pero no es ella: voces copiadas con IA",
+   "hecho": false,
+   "nicho": "seguridad",
+   "nota": "Idea sin comprobar: buscar fuentes y ajustar el gancho a lo que sea verdad"
   },
   {
-   "id": "N23",
-   "titulo": "Por qué no debes abrir el enlace del paquete que no pediste",
+   "id": "N32",
+   "titulo": "Cómo funciona un detector de mentiras (y por qué falla)",
    "hecho": false,
-   "nicho": "secretos y seguridad"
+   "nicho": "secretos",
+   "nota": "Idea sin comprobar: buscar fuentes y ajustar el gancho a lo que sea verdad"
+  },
+  {
+   "id": "N34",
+   "titulo": "Arenas movedizas: qué hacer si te atrapan",
+   "hecho": false,
+   "nicho": "peligros reales",
+   "nota": "Idea sin comprobar: buscar fuentes y ajustar el gancho a lo que sea verdad"
+  },
+  {
+   "id": "N25",
+   "titulo": "Por qué tu propio olor no lo notas (y los demás sí)",
+   "hecho": false,
+   "nicho": "cuerpo humano"
+  },
+  {
+   "id": "N37",
+   "titulo": "Cómo reconocer un billete falso en 10 segundos",
+   "hecho": false,
+   "nicho": "seguridad",
+   "nota": "Idea sin comprobar: buscar fuentes y ajustar el gancho a lo que sea verdad"
+  },
+  {
+   "id": "N35",
+   "titulo": "A dónde va tu maleta cuando desaparece en la cinta",
+   "hecho": false,
+   "nicho": "cómo funciona",
+   "nota": "Idea sin comprobar: buscar fuentes y ajustar el gancho a lo que sea verdad"
+  },
+  {
+   "id": "N42",
+   "titulo": "Cómo para una bala un chaleco antibalas",
+   "hecho": false,
+   "nicho": "cómo funciona",
+   "nota": "Idea sin comprobar: buscar fuentes y ajustar el gancho a lo que sea verdad"
   },
   {
    "id": "N26",
@@ -398,10 +463,29 @@
    "nicho": "cuerpo humano"
   },
   {
-   "id": "N16",
-   "titulo": "Qué pasa si te tragas los mocos (y por qué lo haces todo el día)",
+   "id": "N38",
+   "titulo": "Cómo sacan tu huella de un vaso",
    "hecho": false,
-   "nicho": "cuerpo humano"
+   "nicho": "investigación",
+   "nota": "Idea sin comprobar: buscar fuentes y ajustar el gancho a lo que sea verdad"
+  },
+  {
+   "id": "N41",
+   "titulo": "La corriente del mar que te arrastra sin avisar",
+   "hecho": false,
+   "nicho": "peligros reales",
+   "nota": "Idea sin comprobar: buscar fuentes y ajustar el gancho a lo que sea verdad"
+  },
+  {
+   "id": "N23",
+   "titulo": "Por qué no debes abrir el enlace del paquete que no pediste",
+   "hecho": false,
+   "nicho": "secretos y seguridad"
+  },
+  {
+   "id": "N13",
+   "titulo": "Por qué tu gato te trae animales muertos",
+   "hecho": false
   },
   {
    "id": "N24",
@@ -410,8 +494,25 @@
    "nicho": "secretos y seguridad"
   },
   {
+   "id": "N09",
+   "titulo": "Qué hacer si se te va el freno del coche",
+   "hecho": false
+  },
+  {
+   "id": "N22",
+   "titulo": "Qué hace tu móvil cuando lo cargas toda la noche",
+   "hecho": false,
+   "nicho": "secretos y seguridad"
+  },
+  {
    "id": "N30",
    "titulo": "Por qué te tiembla un ojo solo",
+   "hecho": false,
+   "nicho": "cuerpo humano"
+  },
+  {
+   "id": "N16",
+   "titulo": "Qué pasa si te tragas los mocos (y por qué lo haces todo el día)",
    "hecho": false,
    "nicho": "cuerpo humano"
   },
@@ -444,11 +545,6 @@
    "nicho": "cuerpo humano"
   },
   {
-   "id": "N11",
-   "titulo": "Un cuervo recuerda tu cara durante años (voz e imágenes ya hechas en 2026-12-25 · cuervo recuerda tu cara)",
-   "hecho": false
-  },
-  {
    "id": "N17",
    "titulo": "Lo que sacas con el bastoncillo no es suciedad: la cera de tus oídos",
    "hecho": false,
@@ -468,11 +564,6 @@
   {
    "id": "N07",
    "titulo": "Antes de sentarte en un baño público, mira esto",
-   "hecho": false
-  },
-  {
-   "id": "N09",
-   "titulo": "Qué hacer si se te va el freno del coche",
    "hecho": false
   }
  ],
@@ -622,6 +713,11 @@
   {
    "id": "QUEST04",
    "titulo": "¿Verdad o mentira? Edición cosas que te dijo tu madre",
+   "hecho": false
+  },
+  {
+   "id": "QUEST05",
+   "titulo": "¿Sobrevivirías? Peligros, trampas y secretos",
    "hecho": false
   }
  ],

@@ -1,3 +1,6 @@
+> **TEMAS (manda sobre «Nichos prioritarios»; el usuario, 1-ene: «No me des solo curiosidades del cuerpo humano, dame otros temas más interesantes, como los videos que yo te mandé»):** cuerpo humano, como mucho 1 de cada 4 vídeos y nunca dos seguidos. El resto: peligros reales y cómo salir, seguridad y timos, secretos de sitios que usas, cómo funciona por dentro algo que impone, cómo investigan. Contados en lugares dibujados, con un personaje y un «qué hacer». Seguir el orden de `produccion.json → cortos_formato_nuevo`. La revisión de redes puede reordenar dentro de esta regla, pero no volver a llenar la lista de cuerpo humano. En seguridad y timos se explica cómo protegerse, nunca cómo hacerlo. Play quiz y juegos, también de temas variados.
+>
+
 > **PLAN SIN CRÉDITOS, DEL 1 AL 15 DE ENERO DE 2027 (manda sobre el ritmo de 3 al día; el usuario, 1-ene: «Si nos estamos quedando sin créditos en elevenlabs, reparte los videos hasta el 15 de enero»):**
 > - ElevenLabs a cero: principal 9 créditos, reserva 4. La principal se renueva el 15-ene a las 18:00 (España) y la reserva el 19-ene a las 16:40. Hasta entonces NO se genera voz nueva. Nunca comprar créditos ni usar la voz del sistema.
 > - Objetivo: 1 vídeo al día como mucho. Ya fijos en Metricool: 2-ene 12:00 N20; 5-ene 21:00 JUEGO12; 8-ene 18:00 QUEST01; 14-ene 21:00 JUEGO13. NO moverlos ni adelantarlos.
