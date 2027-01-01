@@ -347,7 +347,7 @@
   {
    "id": "N20",
    "titulo": "Cómo saber si hay una cámara escondida en tu habitación de hotel",
-   "hecho": false,
+   "hecho": true,
    "nicho": "secretos y seguridad"
   },
   {
@@ -608,6 +608,13 @@
     "NURIA",
     "ALMA",
     "MIREN"
+   ]
+  },
+  {
+   "id": "N20",
+   "personajes": [
+    "BIANCA",
+    "LEO"
    ]
   }
  ]
