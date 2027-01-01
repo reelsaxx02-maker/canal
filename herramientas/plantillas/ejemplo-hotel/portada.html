@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="motor/explica.css"><script src="motor/explica.js"></script><script src="bolt.js"></script><script src="reparto.js"></script><script src="elenco.js"></script><script src="piezas.js"></script>
+<style>body{margin:0;background:#0D0620}</style><svg id="m" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg><script>
+const t = 1.05;
+let q = R.defs() + cuarto(t, { sin: 1, luz: 0, per: 0, neg: .35 }) + halo(540, 860, 520, '#FF2F4E', .55) + `<path d="M420 900 L60 1920 H1020 L660 900 Z" fill="#FF2F4E" opacity=".28"/>` + modelo({ ...BIANCA, x: 540, y: 1420, s: 1.25, t, boca: 'o', my: -1, mx: 0, ceja: .9, sudor: 1, pi: 'cadera', pd: 'tapa' }) + detector(540, 900, 1.35, t, { cam: 1, my: 1, mx: 0, c: '#E8204F' }) + `<rect width="1080" height="760" fill="url(#r-top)"/>`;
+q += `<g transform="rotate(-3 540 400)">${tlin(540, 350, '¿TE ESTÁN', 168, '#fff', 34)}${tlin(540, 520, 'GRABANDO?', 156, AM, 34)}</g>` + `<g transform="rotate(-2 540 1740)">${rc(110, 1660, 860, 140, '#FF2F7E', 34, 14)}${txt(540, 1757, 'MÍRALO CON TU MÓVIL', 68)}</g>`;
+document.getElementById('m').innerHTML = q; document.fonts.load('700 80px Bricolage').then(() => document.title = 'ok');
+</script>
