@@ -1,3 +1,12 @@
+> **PLAN SIN CRÉDITOS, DEL 1 AL 15 DE ENERO DE 2027 (manda sobre el ritmo de 3 al día; el usuario, 1-ene: «Si nos estamos quedando sin créditos en elevenlabs, reparte los videos hasta el 15 de enero»):**
+> - ElevenLabs a cero: principal 9 créditos, reserva 4. La principal se renueva el 15-ene a las 18:00 (España) y la reserva el 19-ene a las 16:40. Hasta entonces NO se genera voz nueva. Nunca comprar créditos ni usar la voz del sistema.
+> - Objetivo: 1 vídeo al día como mucho. Ya fijos en Metricool: 2-ene 12:00 N20; 5-ene 21:00 JUEGO12; 8-ene 18:00 QUEST01; 14-ene 21:00 JUEGO13. NO moverlos ni adelantarlos.
+> - Días por llenar, en este orden: 3, 4, 6, 7, 9, 10, 11, 12, 13 y 15 de enero. Cada vídeo nuevo va al primer día libre de esa lista (vídeo 12:00, juego 21:00), nunca dos el mismo día.
+> - PRODUCCIÓN: cada noche UN solo vídeo sin voz nueva. Primero N11 (cuervo): la voz está grabada en «2026-12-25 · cuervo recuerda tu cara/voz/», con personajes de elenco.js. Después, juegos «toca» (JUEGO16, JUEGO08, JUEGO04, JUEGO14 y otros sin humor de váter) montados con frases de Enzo YA grabadas en JUEGO11–JUEGO13 y juegos anteriores («Toca la pantalla justo cuando», «Nivel uno: va tranquilo», «¡Ya!», «Nivel dos: más rápido», «¡modo locura!», «¿Tres de tres?», «Comenta cuántos puntos has hecho»), y lo propio de cada juego en texto grande en pantalla, con música y efectos. Cortar solo entre palabras y escuchar los empalmes (volumen igual, sin clics). Si no queda bien, no se entrega y se dice.
+> - PLAY QUIZ: ninguno nuevo hasta que haya créditos. QUEST02 pasa al 16-ene o después.
+> - DESDE LA NOCHE DEL 16-ene (1:13): comprobar account_get_usage y, si la principal se ha renovado, volver a 3 al día y borrar este bloque.
+>
+
 > **NORMAS DEL USUARIO DEL 1-ENE-2027 (mandan sobre todo lo demás):**
 > - «no me des siempre los mismos personajes… que parezcan influencers, algunos con cadenas y prendas, otros artistas, que no sean básicos»; «vestidos cortos y joyas». Usar `plantillas/corto-nuevo/elenco.js` con `R.modelo({...ELENCO.LOLA, x, y, s, t, boca, pi, pd})` (cuerpo entero; poses normal, cadera, saluda, movil, senala, tapa). Toni, Luna, la Doctora y Paco ya NO se usan.
 > - En cada vídeo, 3–4 personajes distintos de los del vídeo anterior: mirar y apuntar en `produccion.json → elenco_usado`. Crear 1 personaje nuevo cada 2–3 vídeos (otro peinado, otra ropa, otras joyas).
