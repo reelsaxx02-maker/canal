@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="motor/explica.css"><script src="motor/explica.js"></script><script src="bolt.js"></script><script src="reparto.js"></script><script src="elenco.js"></script><script src="piezas.js"></script>
+<style>body{margin:0;background:#0D0620}</style><svg id="m" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg><script>
+const t = 1.05;
+let q = R.defs() + calle(t) + halo(540, 1080, 560, '#FF2F4E', .5) + cuervo(540, 1150, 2.15, t, { enf: 1, rojo: 1, mx: 0, my: .5 }) + modelo({ ...KALO, x: 860, y: 1600, s: .8, t, boca: 'mueca', mx: -1, my: -.9, ceja: 1, sudor: 1, pi: 'tapa', pd: 'normal' }) + `<rect width="1080" height="760" fill="url(#r-top)"/>`;
+q += `<g transform="rotate(-3 540 400)">${tlin(540, 340, 'ÉL RECUERDA', 148, '#fff', 34)}${tlin(540, 520, 'TU CARA', 200, AM, 34)}</g>` + `<g transform="rotate(-2 340 1740)">${rc(50, 1660, 560, 140, '#FF2F7E', 34, 14)}${txt(330, 1756, 'DURANTE AÑOS', 62)}</g>`;
+document.getElementById('m').innerHTML = q; document.fonts.load('700 80px Bricolage').then(() => document.title = 'ok');
+</script>

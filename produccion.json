@@ -353,7 +353,7 @@
   {
    "id": "N11",
    "titulo": "Un cuervo recuerda tu cara durante años (voz e imágenes ya hechas en 2026-12-25 · cuervo recuerda tu cara)",
-   "hecho": false
+   "hecho": true
   },
   {
    "id": "N21",
@@ -757,6 +757,15 @@
     "perro",
     "MIREN",
     "DANTE"
+   ]
+  },
+  {
+   "id": "N11",
+   "personajes": [
+    "KALO",
+    "ZOE (científica)",
+    "ALMA (científica)",
+    "cuervo"
    ]
   }
  ]
